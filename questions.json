@@ -2744,5 +2744,916 @@
     "verification": "reference_pending",
     "difficulty": "hard",
     "type": "brainbuster"
+  },
+  {
+    "id": "ct-0176",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who betrayed Jesus for thirty pieces of silver?",
+    "answers": [
+      "Judas Iscariot",
+      "Judas"
+    ],
+    "source": "Matthew 26:14–16",
+    "fact": "Judas approached the chief priests.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0177",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle denied knowing Jesus three times?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "Luke 22:54–62",
+    "fact": "Peter wept after remembering Jesus' words.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0178",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What food did Jesus multiply alongside fish to feed five thousand?",
+    "answers": [
+      "Bread",
+      "Loaves"
+    ],
+    "source": "John 6:9–13",
+    "fact": "Five barley loaves were offered.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0179",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who helped Jesus carry his cross?",
+    "answers": [
+      "Simon of Cyrene"
+    ],
+    "source": "Luke 23:26",
+    "fact": "Simon was coming in from the country.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0180",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was the mother of Jesus?",
+    "answers": [
+      "Mary",
+      "Virgin Mary"
+    ],
+    "source": "Luke 1:30–31",
+    "fact": "Gabriel announced the birth to Mary.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0181",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What did Jesus turn water into at Cana?",
+    "answers": [
+      "Wine"
+    ],
+    "source": "John 2:1–11",
+    "fact": "The sign took place at a wedding.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0182",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "In which river was Jesus baptised?",
+    "answers": [
+      "Jordan",
+      "River Jordan"
+    ],
+    "source": "Mark 1:9",
+    "fact": "Jesus came from Nazareth to be baptised.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0183",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle is known for doubting the Resurrection until he saw Jesus?",
+    "answers": [
+      "Thomas"
+    ],
+    "source": "John 20:24–29",
+    "fact": "Thomas subsequently confessed Jesus as Lord and God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0184",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What animal did Jesus ride into Jerusalem according to John?",
+    "answers": [
+      "Donkey",
+      "Young donkey"
+    ],
+    "source": "John 12:14–15",
+    "fact": "John connects the event with prophecy.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0185",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which woman encountered the risen Jesus near the tomb in John 20?",
+    "answers": [
+      "Mary Magdalene"
+    ],
+    "source": "John 20:11–18",
+    "fact": "She announced the news to the disciples.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0186",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was the first man in Genesis?",
+    "answers": [
+      "Adam"
+    ],
+    "source": "Genesis 2:7;3:17",
+    "fact": "God formed him from the dust.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0187",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was the first woman in Genesis?",
+    "answers": [
+      "Eve"
+    ],
+    "source": "Genesis 3:20",
+    "fact": "Adam named her Eve.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0188",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who killed Goliath?",
+    "answers": [
+      "David"
+    ],
+    "source": "1 Samuel 17:49–50",
+    "fact": "David used a sling and stone.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0189",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who led the Israelites out of Egypt?",
+    "answers": [
+      "Moses"
+    ],
+    "source": "Exodus 12:31–42",
+    "fact": "The departure is commemorated in Passover.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0190",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was the name of Moses' brother?",
+    "answers": [
+      "Aaron"
+    ],
+    "source": "Exodus 4:14",
+    "fact": "Aaron spoke on Moses' behalf.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0191",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was thrown into a lions' den?",
+    "answers": [
+      "Daniel"
+    ],
+    "source": "Daniel 6",
+    "fact": "Daniel continued praying despite the royal decree.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0192",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who lost his strength after his hair was cut?",
+    "answers": [
+      "Samson"
+    ],
+    "source": "Judges 16:17–20",
+    "fact": "His hair was connected with his Nazirite dedication.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0193",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What food appeared in the wilderness for the Israelites?",
+    "answers": [
+      "Manna"
+    ],
+    "source": "Exodus 16:14–35",
+    "fact": "The Israelites gathered it according to instructions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0194",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was the name of Isaac's wife?",
+    "answers": [
+      "Rebekah",
+      "Rebecca"
+    ],
+    "source": "Genesis 24:67",
+    "fact": "Isaac married her after Abraham's servant found her.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0195",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was Abraham's wife and Isaac's mother?",
+    "answers": [
+      "Sarah",
+      "Sarai"
+    ],
+    "source": "Genesis 21:1–3",
+    "fact": "Isaac was born in their old age.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0196",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What prayer is traditionally prayed using five decades of beads?",
+    "answers": [
+      "Rosary",
+      "Holy Rosary"
+    ],
+    "source": "Rosarium Virginis Mariae 2",
+    "fact": "The Rosary centres on meditation on Christ's mysteries.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0197",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of Mary's visit to Elizabeth?",
+    "answers": [
+      "Visitation"
+    ],
+    "source": "Luke 1:39–56",
+    "fact": "Elizabeth greeted Mary with a blessing.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0198",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the event when Gabriel announced Jesus' conception to Mary?",
+    "answers": [
+      "Annunciation"
+    ],
+    "source": "Luke 1:26–38",
+    "fact": "Mary consented to God's message.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0199",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which country is home to the shrine of Our Lady of Lourdes?",
+    "answers": [
+      "France"
+    ],
+    "source": "Sanctuary of Our Lady of Lourdes, history",
+    "fact": "Lourdes is in the Pyrenees.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0200",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which country is home to the shrine of Our Lady of Fatima?",
+    "answers": [
+      "Portugal"
+    ],
+    "source": "Sanctuary of Fatima, history",
+    "fact": "The reported apparitions took place in 1917.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0201",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which country is home to the Basilica of Our Lady of Guadalupe on Tepeyac Hill?",
+    "answers": [
+      "Mexico"
+    ],
+    "source": "Basilica of Guadalupe, history",
+    "fact": "The shrine is in Mexico City.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0202",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which sacrament ordinarily uses water and the Trinitarian formula?",
+    "answers": [
+      "Baptism"
+    ],
+    "source": "CCC 1239–1240",
+    "fact": "Water signifies cleansing and new life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0203",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which sacrament is also called Penance or Reconciliation?",
+    "answers": [
+      "Confession",
+      "Sacrament of Penance",
+      "Reconciliation"
+    ],
+    "source": "CCC 1423–1424",
+    "fact": "It includes confession of sins.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0204",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which sacrament unites a man and woman in a lifelong covenant?",
+    "answers": [
+      "Matrimony",
+      "Marriage"
+    ],
+    "source": "CCC 1601",
+    "fact": "The covenant is ordered to the good of the spouses and children.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0205",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which sacrament is especially intended for those seriously ill or weakened by old age?",
+    "answers": [
+      "Anointing of the Sick",
+      "Anointing"
+    ],
+    "source": "CCC 1514",
+    "fact": "It is not reserved only for the final moments of life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0206",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the cup used for the Precious Blood at Mass?",
+    "answers": [
+      "Chalice"
+    ],
+    "source": "General Instruction of the Roman Missal 327–330",
+    "fact": "It is a sacred vessel.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0207",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the table on which the Eucharistic sacrifice is celebrated?",
+    "answers": [
+      "Altar"
+    ],
+    "source": "General Instruction of the Roman Missal 296",
+    "fact": "The altar is also the table of the Lord.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0208",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the usual name of the ordained minister who celebrates Mass in a parish?",
+    "answers": [
+      "Priest",
+      "Presbyter"
+    ],
+    "source": "CCC 1411",
+    "fact": "Only validly ordained priests can preside at the Eucharist.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0209",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which feast celebrates the birth of Jesus?",
+    "answers": [
+      "Christmas",
+      "Nativity of the Lord"
+    ],
+    "source": "Roman Missal, Christmas",
+    "fact": "The feast celebrates the Incarnation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0210",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Sunday celebrates Jesus' Resurrection?",
+    "answers": [
+      "Easter Sunday",
+      "Easter"
+    ],
+    "source": "Roman Missal, Easter Sunday",
+    "fact": "It is the central celebration of the liturgical year.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0211",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which day commemorates Jesus' crucifixion?",
+    "answers": [
+      "Good Friday"
+    ],
+    "source": "Roman Missal, Friday of the Passion of the Lord",
+    "fact": "The liturgy includes veneration of the cross.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0212",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which day begins Lent in the Roman Rite?",
+    "answers": [
+      "Ash Wednesday"
+    ],
+    "source": "Roman Missal, Ash Wednesday",
+    "fact": "Ashes are imposed as a sign of repentance.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0213",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Sunday commemorates Jesus' entry into Jerusalem before his Passion?",
+    "answers": [
+      "Palm Sunday",
+      "Passion Sunday"
+    ],
+    "source": "Roman Missal, Palm Sunday of the Passion of the Lord",
+    "fact": "The liturgy includes the Passion narrative.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0214",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which feast celebrates the descent of the Holy Spirit upon the disciples?",
+    "answers": [
+      "Pentecost"
+    ],
+    "source": "Acts 2:1–4",
+    "fact": "The disciples received the Holy Spirit.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0215",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which season of preparation precedes Easter?",
+    "answers": [
+      "Lent"
+    ],
+    "source": "Universal Norms on the Liturgical Year and Calendar 27",
+    "fact": "Lent prepares for the Paschal celebration.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0216",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is traditionally called the first bishop of Rome?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "CCC 881–882",
+    "fact": "The Roman pontiff is the successor of Peter.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0217",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle is known as the Apostle to the Gentiles?",
+    "answers": [
+      "Paul"
+    ],
+    "source": "Romans 11:13",
+    "fact": "Paul describes his ministry to the Gentiles.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0218",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was the sister of Benedict of Nursia?",
+    "answers": [
+      "Scholastica"
+    ],
+    "source": "Gregory the Great, Dialogues II, 33–34",
+    "fact": "Gregory recounts their final meeting.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0219",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote the First Apology addressed to Antoninus Pius?",
+    "answers": [
+      "Justin Martyr",
+      "Justin"
+    ],
+    "source": "Justin, First Apology",
+    "fact": "The work describes early Christian worship.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0220",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote Against Heresies?",
+    "answers": [
+      "Irenaeus of Lyons",
+      "Irenaeus"
+    ],
+    "source": "Irenaeus, Against Heresies",
+    "fact": "The work responds to Gnostic teachings.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0221",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is associated with the Franciscan tradition of the Christmas crib at Greccio?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "source": "Thomas of Celano, First Life of Francis 84–87",
+    "fact": "The celebration took place in 1223.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0222",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a king of France and is known as Louis IX?",
+    "answers": [
+      "Louis of France",
+      "Louis IX",
+      "Saint Louis"
+    ],
+    "source": "General Roman Calendar, August 25",
+    "fact": "He is commemorated on 25 August.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0223",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Bridgettine order?",
+    "answers": [
+      "Bridget of Sweden",
+      "Birgitta of Sweden"
+    ],
+    "source": "Benedict XVI, General Audience, 27 October 2010",
+    "fact": "Her order is known as the Order of the Most Holy Saviour.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0224",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Salesians of Don Bosco?",
+    "answers": [
+      "John Bosco",
+      "Don Bosco",
+      "Giovanni Bosco"
+    ],
+    "source": "General Roman Calendar, January 31",
+    "fact": "His ministry focused on young people.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0225",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Congregation of the Most Holy Redeemer?",
+    "answers": [
+      "Alphonsus Liguori",
+      "Alphonsus Maria de Liguori"
+    ],
+    "source": "Benedict XVI, General Audience, 30 March 2011",
+    "fact": "The congregation is known as the Redemptorists.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0226",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Daughters of Charity with Louise de Marillac?",
+    "answers": [
+      "Vincent de Paul"
+    ],
+    "source": "General Roman Calendar, September 27",
+    "fact": "The community serves people in need.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0227",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote the treatise On the Priesthood in six books?",
+    "answers": [
+      "John Chrysostom"
+    ],
+    "source": "John Chrysostom, On the Priesthood",
+    "fact": "The dialogue explores the responsibilities of ordained ministry.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0228",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote the treatise On the Trinity in fifteen books?",
+    "answers": [
+      "Augustine of Hippo",
+      "Augustine"
+    ],
+    "source": "Augustine, De Trinitate",
+    "fact": "The work explores the mystery of the Trinity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0229",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote the work Cur Deus Homo?",
+    "answers": [
+      "Anselm of Canterbury",
+      "Anselm"
+    ],
+    "source": "Anselm, Cur Deus Homo",
+    "fact": "The title asks why God became man.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0230",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote the work The Journey of the Mind into God?",
+    "answers": [
+      "Bonaventure"
+    ],
+    "source": "Bonaventure, Itinerarium Mentis in Deum",
+    "fact": "The work presents stages of contemplation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0231",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote the work The Book of Pastoral Rule?",
+    "answers": [
+      "Gregory the Great",
+      "Gregory I"
+    ],
+    "source": "Gregory the Great, Regula Pastoralis",
+    "fact": "The work addresses pastoral leadership.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0232",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three people Jesus explicitly raises from the dead in Gospel narratives.",
+    "answers": [
+      "Lazarus, Jairus's daughter, Widow of Nain's son"
+    ],
+    "components": [
+      [
+        "Lazarus"
+      ],
+      [
+        "Jairus's daughter"
+      ],
+      [
+        "Widow of Nain's son"
+      ]
+    ],
+    "source": "John 11; Mark 5:22–43; Luke 7:11–17",
+    "fact": "The accounts occur in different Gospel narratives.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0233",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three principal forms of penance listed in CCC 1434.",
+    "answers": [
+      "Fasting, Prayer, Almsgiving"
+    ],
+    "components": [
+      [
+        "Fasting"
+      ],
+      [
+        "Prayer"
+      ],
+      [
+        "Almsgiving"
+      ]
+    ],
+    "source": "CCC 1434",
+    "fact": "They express conversion in relation to self, God and others.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0234",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three Synoptic Gospels.",
+    "answers": [
+      "Matthew, Mark, Luke"
+    ],
+    "components": [
+      [
+        "Matthew"
+      ],
+      [
+        "Mark"
+      ],
+      [
+        "Luke"
+      ]
+    ],
+    "source": "Dei Verbum 18–19; Gospel texts",
+    "fact": "They share substantial narrative material.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0235",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three states of the Church described in CCC 954.",
+    "answers": [
+      "Pilgrims on earth, Dead being purified, Blessed in heaven"
+    ],
+    "components": [
+      [
+        "Pilgrims on earth"
+      ],
+      [
+        "Dead being purified"
+      ],
+      [
+        "Blessed in heaven"
+      ]
+    ],
+    "source": "CCC 954",
+    "fact": "All belong to the one Church.",
+    "points": 3,
+    "verification": "reference_pending"
   }
 ]
