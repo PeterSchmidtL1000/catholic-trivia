@@ -5328,5 +5328,246 @@
     "fact": "The Triduum begins on Holy Thursday evening and ends on Easter Sunday evening.",
     "points": 3,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0334",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which son of Jacob was born to Rachel after Joseph?",
+    "answers": [
+      "Benjamin"
+    ],
+    "source": "Genesis 35:16–18",
+    "fact": "Rachel died following his birth.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0335",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which son of Jacob offered himself in place of Benjamin before Joseph?",
+    "answers": [
+      "Judah"
+    ],
+    "source": "Genesis 44:18–34",
+    "fact": "His plea preceded Joseph revealing his identity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0336",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which king was the father of Solomon?",
+    "answers": [
+      "David"
+    ],
+    "source": "1 Kings 1:28–35",
+    "fact": "David ordered Solomon's anointing.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0337",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which priest anointed Solomon king at Gihon?",
+    "answers": [
+      "Zadok"
+    ],
+    "source": "1 Kings 1:39",
+    "fact": "The prophet Nathan accompanied the procession.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0338",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which king of Israel purchased the hill on which he built Samaria?",
+    "answers": [
+      "Omri"
+    ],
+    "source": "1 Kings 16:24",
+    "fact": "He named the city after Shemer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0339",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Gospel records the parable of the ten virgins?",
+    "answers": [
+      "Matthew"
+    ],
+    "source": "Matthew 25:1–13",
+    "fact": "Five were wise and five were foolish.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0340",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which disciple brought the boy with five loaves and two fish to Jesus' attention?",
+    "answers": [
+      "Andrew"
+    ],
+    "source": "John 6:8–9",
+    "fact": "Andrew was Simon Peter's brother.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0341",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle was freed from prison by an angel in Acts 12?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "Acts 12:6–11",
+    "fact": "He subsequently went to the house of Mary, mother of John Mark.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0342",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was the name of the servant girl who recognised Peter's voice at the gate?",
+    "answers": [
+      "Rhoda"
+    ],
+    "source": "Acts 12:13–14",
+    "fact": "In her excitement she initially left him outside.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0343",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which disciple was nicknamed the Son of Encouragement?",
+    "answers": [
+      "Barnabas"
+    ],
+    "source": "Acts 4:36",
+    "fact": "His given name was Joseph.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0344",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the white garment worn by ordained ministers at Mass beneath other vestments?",
+    "answers": [
+      "Alb"
+    ],
+    "source": "General Instruction of the Roman Missal 336",
+    "fact": "Its name derives from the Latin word for white.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0345",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the outer vestment worn by a priest celebrating Mass?",
+    "answers": [
+      "Chasuble"
+    ],
+    "source": "General Instruction of the Roman Missal 337",
+    "fact": "It is worn over the alb and stole.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0346",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of the outer vestment proper to a deacon at Mass?",
+    "answers": [
+      "Dalmatic"
+    ],
+    "source": "General Instruction of the Roman Missal 338",
+    "fact": "It is worn over the alb and stole.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0347",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the fifth Joyful Mystery of the Rosary?",
+    "answers": [
+      "Finding of Jesus in the Temple",
+      "Finding in the Temple"
+    ],
+    "source": "Luke 2:41–52; Rosarium Virginis Mariae 20",
+    "fact": "Jesus was twelve years old.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0348",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the second Sorrowful Mystery of the Rosary?",
+    "answers": [
+      "Scourging at the Pillar",
+      "Scourging"
+    ],
+    "source": "John 19:1; Rosarium Virginis Mariae 22",
+    "fact": "It recalls Jesus being scourged under Pilate.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0349",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which solemnity is celebrated on 8 December in the General Roman Calendar, subject to transfer?",
+    "answers": [
+      "Immaculate Conception"
+    ],
+    "source": "General Roman Calendar, 8 December",
+    "fact": "It concerns Mary's conception, not Jesus' conception.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0350",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast of the Lord is celebrated on 9 November?",
+    "answers": [
+      "Dedication of the Lateran Basilica",
+      "Dedication of Saint John Lateran"
+    ],
+    "source": "General Roman Calendar, 9 November",
+    "fact": "The Lateran Basilica is the cathedral of the Bishop of Rome.",
+    "points": 1,
+    "verification": "reference_pending"
   }
 ]
