@@ -1,0 +1,152 @@
+[
+  {
+    "category": "Gospels",
+    "question": "In which town was Jesus born?",
+    "answers": [
+      "Bethlehem"
+    ],
+    "source": "Matthew 2:1",
+    "fact": "Matthew places the birth in Bethlehem of Judea.",
+    "points": 1
+  },
+  {
+    "category": "Gospels",
+    "question": "Who baptised Jesus?",
+    "answers": [
+      "John the Baptist",
+      "John"
+    ],
+    "source": "Matthew 3:13–17",
+    "fact": "The Spirit descends like a dove at the baptism.",
+    "points": 1
+  },
+  {
+    "category": "Old Testament",
+    "question": "Who built the ark before the flood?",
+    "answers": [
+      "Noah"
+    ],
+    "source": "Genesis 6:13–22",
+    "fact": "The ark was built according to instructions given to Noah.",
+    "points": 1
+  },
+  {
+    "category": "Old Testament",
+    "question": "Who succeeded Moses as leader of Israel?",
+    "answers": [
+      "Joshua"
+    ],
+    "source": "Joshua 1:1–9",
+    "fact": "Joshua was the son of Nun.",
+    "points": 1
+  },
+  {
+    "category": "Ancient Saints",
+    "question": "Which saint was stoned in Acts chapter 7?",
+    "answers": [
+      "Stephen",
+      "St Stephen"
+    ],
+    "source": "Acts 7:54–60",
+    "fact": "Stephen prayed for those who killed him.",
+    "points": 1
+  },
+  {
+    "category": "Ancient Saints",
+    "question": "Which bishop of Hippo wrote Confessions?",
+    "answers": [
+      "Augustine",
+      "Augustine of Hippo"
+    ],
+    "source": "Augustine, Confessions",
+    "fact": "The work addresses God in the form of a prayer.",
+    "points": 1
+  },
+  {
+    "category": "Modern Saints",
+    "question": "Which saint wrote Story of a Soul?",
+    "answers": [
+      "Thérèse of Lisieux",
+      "Therese",
+      "Little Flower"
+    ],
+    "source": "Thérèse of Lisieux, Story of a Soul",
+    "fact": "The book draws on her autobiographical manuscripts.",
+    "points": 1
+  },
+  {
+    "category": "Modern Saints",
+    "question": "Which saint founded the Missionaries of Charity?",
+    "answers": [
+      "Mother Teresa",
+      "Teresa of Calcutta"
+    ],
+    "source": "Missionaries of Charity, history",
+    "fact": "The congregation was founded in 1950.",
+    "points": 1
+  },
+  {
+    "category": "Popes",
+    "question": "What name did Karol Wojtyła take as pope?",
+    "answers": [
+      "John Paul II",
+      "John Paul 2"
+    ],
+    "source": "Holy See, biography of John Paul II",
+    "fact": "He was elected in 1978.",
+    "points": 1
+  },
+  {
+    "category": "Catechism",
+    "question": "How many sacraments does the Catholic Church recognise?",
+    "answers": [
+      "Seven",
+      "7"
+    ],
+    "source": "CCC 1113",
+    "fact": "The sacraments encompass Christian initiation, healing and service.",
+    "points": 1
+  },
+  {
+    "category": "Marian",
+    "question": "What is the name of the prayer beginning Hail Mary, full of grace?",
+    "answers": [
+      "Hail Mary",
+      "Ave Maria"
+    ],
+    "source": "CCC 2676",
+    "fact": "Its opening draws on Gabriel’s greeting in Luke.",
+    "points": 1
+  },
+  {
+    "category": "Catechism",
+    "question": "Name the three theological virtues.",
+    "answers": [
+      "Faith, hope and charity",
+      "Faith, hope and love"
+    ],
+    "source": "CCC 1813",
+    "fact": "Charity is also translated as love.",
+    "points": 3
+  },
+  {
+    "category": "Gospels",
+    "question": "Name the three disciples who witnessed the Transfiguration according to Matthew.",
+    "answers": [
+      "Peter, James and John"
+    ],
+    "source": "Matthew 17:1–2",
+    "fact": "Jesus led these three up a high mountain.",
+    "points": 3
+  },
+  {
+    "category": "Old Testament",
+    "question": "Name the three men cast into the fiery furnace using their Babylonian names.",
+    "answers": [
+      "Shadrach, Meshach and Abednego"
+    ],
+    "source": "Daniel 3",
+    "fact": "Their Hebrew names were Hananiah, Mishael and Azariah.",
+    "points": 3
+  }
+]
