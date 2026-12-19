@@ -7,7 +7,9 @@
     ],
     "source": "Matthew 2:1",
     "fact": "Matthew places the birth in Bethlehem of Judea.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0001",
+    "verification": "reference_pending"
   },
   {
     "category": "Gospels",
@@ -18,7 +20,9 @@
     ],
     "source": "Matthew 3:13–17",
     "fact": "The Spirit descends like a dove at the baptism.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0002",
+    "verification": "reference_pending"
   },
   {
     "category": "Old Testament",
@@ -28,7 +32,9 @@
     ],
     "source": "Genesis 6:13–22",
     "fact": "The ark was built according to instructions given to Noah.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0003",
+    "verification": "reference_pending"
   },
   {
     "category": "Old Testament",
@@ -38,7 +44,9 @@
     ],
     "source": "Joshua 1:1–9",
     "fact": "Joshua was the son of Nun.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0004",
+    "verification": "reference_pending"
   },
   {
     "category": "Ancient Saints",
@@ -49,7 +57,9 @@
     ],
     "source": "Acts 7:54–60",
     "fact": "Stephen prayed for those who killed him.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0005",
+    "verification": "reference_pending"
   },
   {
     "category": "Ancient Saints",
@@ -60,7 +70,9 @@
     ],
     "source": "Augustine, Confessions",
     "fact": "The work addresses God in the form of a prayer.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0006",
+    "verification": "reference_pending"
   },
   {
     "category": "Modern Saints",
@@ -72,7 +84,9 @@
     ],
     "source": "Thérèse of Lisieux, Story of a Soul",
     "fact": "The book draws on her autobiographical manuscripts.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0007",
+    "verification": "reference_pending"
   },
   {
     "category": "Modern Saints",
@@ -83,10 +97,12 @@
     ],
     "source": "Missionaries of Charity, history",
     "fact": "The congregation was founded in 1950.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0008",
+    "verification": "reference_pending"
   },
   {
-    "category": "Popes",
+    "category": "Popes & Papacy",
     "question": "What name did Karol Wojtyła take as pope?",
     "answers": [
       "John Paul II",
@@ -94,7 +110,9 @@
     ],
     "source": "Holy See, biography of John Paul II",
     "fact": "He was elected in 1978.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0009",
+    "verification": "reference_pending"
   },
   {
     "category": "Catechism",
@@ -105,10 +123,12 @@
     ],
     "source": "CCC 1113",
     "fact": "The sacraments encompass Christian initiation, healing and service.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0010",
+    "verification": "reference_pending"
   },
   {
-    "category": "Marian",
+    "category": "Marian Devotion",
     "question": "What is the name of the prayer beginning Hail Mary, full of grace?",
     "answers": [
       "Hail Mary",
@@ -116,7 +136,9 @@
     ],
     "source": "CCC 2676",
     "fact": "Its opening draws on Gabriel’s greeting in Luke.",
-    "points": 1
+    "points": 1,
+    "id": "ct-0011",
+    "verification": "reference_pending"
   },
   {
     "category": "Catechism",
@@ -127,7 +149,9 @@
     ],
     "source": "CCC 1813",
     "fact": "Charity is also translated as love.",
-    "points": 3
+    "points": 3,
+    "id": "ct-0012",
+    "verification": "reference_pending"
   },
   {
     "category": "Gospels",
@@ -137,7 +161,9 @@
     ],
     "source": "Matthew 17:1–2",
     "fact": "Jesus led these three up a high mountain.",
-    "points": 3
+    "points": 3,
+    "id": "ct-0013",
+    "verification": "reference_pending"
   },
   {
     "category": "Old Testament",
@@ -147,6 +173,1273 @@
     ],
     "source": "Daniel 3",
     "fact": "Their Hebrew names were Hananiah, Mishael and Azariah.",
-    "points": 3
+    "points": 3,
+    "id": "ct-0014",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Which evangelist records the wedding at Cana?",
+    "answers": [
+      "John"
+    ],
+    "source": "John 2:1–11",
+    "fact": "The first sign in John's Gospel takes place at a wedding.",
+    "points": 1,
+    "id": "ct-0015",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Who climbed a sycamore tree to see Jesus?",
+    "answers": [
+      "Zacchaeus"
+    ],
+    "source": "Luke 19:1–10",
+    "fact": "He was a chief tax collector in Jericho.",
+    "points": 1,
+    "id": "ct-0016",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Who asked Pilate for the body of Jesus?",
+    "answers": [
+      "Joseph of Arimathea"
+    ],
+    "source": "Matthew 27:57–60",
+    "fact": "He placed Jesus in his own new tomb.",
+    "points": 1,
+    "id": "ct-0017",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "What was the name of the blind beggar near Jericho in Mark?",
+    "answers": [
+      "Bartimaeus"
+    ],
+    "source": "Mark 10:46–52",
+    "fact": "His name is explained as son of Timaeus.",
+    "points": 1,
+    "id": "ct-0018",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Which disciple was called Didymus?",
+    "answers": [
+      "Thomas"
+    ],
+    "source": "John 11:16",
+    "fact": "Didymus means twin.",
+    "points": 1,
+    "id": "ct-0019",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Who was the father of John the Baptist?",
+    "answers": [
+      "Zechariah",
+      "Zacharias"
+    ],
+    "source": "Luke 1:5–13",
+    "fact": "He was a priest of the division of Abijah.",
+    "points": 1,
+    "id": "ct-0020",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Which sister sat at Jesus' feet while Martha served?",
+    "answers": [
+      "Mary",
+      "Mary of Bethany"
+    ],
+    "source": "Luke 10:38–42",
+    "fact": "Jesus described Mary's choice as the better part.",
+    "points": 1,
+    "id": "ct-0021",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "What was the name of the high priest's servant whose ear Peter cut off?",
+    "answers": [
+      "Malchus"
+    ],
+    "source": "John 18:10",
+    "fact": "John alone names the servant.",
+    "points": 1,
+    "id": "ct-0022",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Which Gospel records the flight into Egypt?",
+    "answers": [
+      "Matthew"
+    ],
+    "source": "Matthew 2:13–15",
+    "fact": "Joseph was warned in a dream.",
+    "points": 1,
+    "id": "ct-0023",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Who interpreted Pharaoh's dreams about cows and ears of grain?",
+    "answers": [
+      "Joseph"
+    ],
+    "source": "Genesis 41",
+    "fact": "The dreams foretold years of plenty and famine.",
+    "points": 1,
+    "id": "ct-0024",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Who was the mother of Samuel?",
+    "answers": [
+      "Hannah",
+      "Anna"
+    ],
+    "source": "1 Samuel 1:20",
+    "fact": "She dedicated Samuel to the Lord.",
+    "points": 1,
+    "id": "ct-0025",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Which prophet confronted David over his treatment of Uriah?",
+    "answers": [
+      "Nathan"
+    ],
+    "source": "2 Samuel 12:1–13",
+    "fact": "Nathan told David a parable about a lamb.",
+    "points": 1,
+    "id": "ct-0026",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Who succeeded Elijah as prophet?",
+    "answers": [
+      "Elisha",
+      "Eliseus"
+    ],
+    "source": "2 Kings 2:9–15",
+    "fact": "Elisha asked for a double portion of Elijah's spirit.",
+    "points": 1,
+    "id": "ct-0027",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Which judge defeated the Midianites with three hundred men?",
+    "answers": [
+      "Gideon"
+    ],
+    "source": "Judges 7",
+    "fact": "The men carried trumpets and jars.",
+    "points": 1,
+    "id": "ct-0028",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "What was the name of Ruth's mother-in-law?",
+    "answers": [
+      "Naomi",
+      "Noemi"
+    ],
+    "source": "Ruth 1:16–22",
+    "fact": "Ruth accompanied her to Bethlehem.",
+    "points": 1,
+    "id": "ct-0029",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Which prophet married Gomer?",
+    "answers": [
+      "Hosea",
+      "Osee"
+    ],
+    "source": "Hosea 1:2–3",
+    "fact": "Their marriage forms part of the prophetic narrative.",
+    "points": 1,
+    "id": "ct-0030",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Which king asked God for an understanding heart?",
+    "answers": [
+      "Solomon"
+    ],
+    "source": "1 Kings 3:5–12",
+    "fact": "He asked for wisdom to govern his people.",
+    "points": 1,
+    "id": "ct-0031",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "Who was chosen to replace Judas Iscariot among the Twelve?",
+    "answers": [
+      "Matthias"
+    ],
+    "source": "Acts 1:15–26",
+    "fact": "The apostles cast lots after praying.",
+    "points": 1,
+    "id": "ct-0032",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "Who was the seller of purple cloth baptised at Philippi?",
+    "answers": [
+      "Lydia"
+    ],
+    "source": "Acts 16:14–15",
+    "fact": "She offered hospitality to Paul and his companions.",
+    "points": 1,
+    "id": "ct-0033",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "Who fell from a third-storey window during Paul's speech?",
+    "answers": [
+      "Eutychus"
+    ],
+    "source": "Acts 20:7–12",
+    "fact": "Paul went down to him and the gathering continued.",
+    "points": 1,
+    "id": "ct-0034",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "On which island was Paul shipwrecked in Acts 28?",
+    "answers": [
+      "Malta"
+    ],
+    "source": "Acts 28:1",
+    "fact": "The islanders showed the survivors hospitality.",
+    "points": 1,
+    "id": "ct-0035",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "Who was the recipient of Paul's letter concerning Onesimus?",
+    "answers": [
+      "Philemon"
+    ],
+    "source": "Philemon 1:1–18",
+    "fact": "Paul appealed to him on behalf of Onesimus.",
+    "points": 1,
+    "id": "ct-0036",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "Which couple instructed Apollos more accurately in the way of God?",
+    "answers": [
+      "Priscilla and Aquila",
+      "Aquila and Priscilla"
+    ],
+    "source": "Acts 18:24–26",
+    "fact": "Apollos was an eloquent speaker from Alexandria.",
+    "points": 1,
+    "id": "ct-0037",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "Which apostle describes faith without works as dead?",
+    "answers": [
+      "James"
+    ],
+    "source": "James 2:26",
+    "fact": "The letter compares faith without works to a body without spirit.",
+    "points": 1,
+    "id": "ct-0038",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "What trade did Paul share with Aquila?",
+    "answers": [
+      "Tentmaking",
+      "Tent maker",
+      "Tentmaking trade"
+    ],
+    "source": "Acts 18:3",
+    "fact": "Paul stayed and worked with Aquila and Priscilla.",
+    "points": 1,
+    "id": "ct-0039",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Catechism",
+    "question": "What is the name for the change of the substance of bread and wine into Christ's body and blood?",
+    "answers": [
+      "Transubstantiation"
+    ],
+    "source": "CCC 1376",
+    "fact": "The appearances of bread and wine remain.",
+    "points": 1,
+    "id": "ct-0040",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Catechism",
+    "question": "How many cardinal virtues are there?",
+    "answers": [
+      "Four",
+      "4"
+    ],
+    "source": "CCC 1805",
+    "fact": "They are prudence, justice, fortitude and temperance.",
+    "points": 1,
+    "id": "ct-0041",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Catechism",
+    "question": "What is the term for the final purification of the elect after death?",
+    "answers": [
+      "Purgatory"
+    ],
+    "source": "CCC 1030–1031",
+    "fact": "It is distinct from the punishment of the damned.",
+    "points": 1,
+    "id": "ct-0042",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Catechism",
+    "question": "What virtue disposes a person to give God and neighbour their due?",
+    "answers": [
+      "Justice"
+    ],
+    "source": "CCC 1807",
+    "fact": "Justice is one of the cardinal virtues.",
+    "points": 1,
+    "id": "ct-0043",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Catechism",
+    "question": "What virtue ensures firmness in difficulties and constancy in pursuing good?",
+    "answers": [
+      "Fortitude",
+      "Courage"
+    ],
+    "source": "CCC 1808",
+    "fact": "Fortitude is a cardinal virtue.",
+    "points": 1,
+    "id": "ct-0044",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Catechism",
+    "question": "What virtue moderates attraction to pleasures?",
+    "answers": [
+      "Temperance"
+    ],
+    "source": "CCC 1809",
+    "fact": "Temperance provides balance in the use of created goods.",
+    "points": 1,
+    "id": "ct-0045",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Marian Devotion",
+    "question": "Which Marian dogma was defined by Pius IX in 1854?",
+    "answers": [
+      "Immaculate Conception"
+    ],
+    "source": "CCC 491",
+    "fact": "It concerns Mary's preservation from original sin.",
+    "points": 1,
+    "id": "ct-0046",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Marian Devotion",
+    "question": "Which Marian dogma was defined by Pius XII in 1950?",
+    "answers": [
+      "Assumption"
+    ],
+    "source": "CCC 966",
+    "fact": "It concerns Mary's being taken body and soul into heavenly glory.",
+    "points": 1,
+    "id": "ct-0047",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Marian Devotion",
+    "question": "What title meaning God-bearer was affirmed at Ephesus?",
+    "answers": [
+      "Theotokos",
+      "Mother of God"
+    ],
+    "source": "CCC 495",
+    "fact": "The title expresses the identity of Mary's Son.",
+    "points": 1,
+    "id": "ct-0048",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Marian Devotion",
+    "question": "Which prayer contains the words My soul magnifies the Lord?",
+    "answers": [
+      "Magnificat"
+    ],
+    "source": "Luke 1:46–55",
+    "fact": "Mary speaks these words during the Visitation.",
+    "points": 1,
+    "id": "ct-0049",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Marian Devotion",
+    "question": "Which angel announced to Mary that she would conceive Jesus?",
+    "answers": [
+      "Gabriel"
+    ],
+    "source": "Luke 1:26–38",
+    "fact": "The Annunciation takes place in Nazareth.",
+    "points": 1,
+    "id": "ct-0050",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Marian Devotion",
+    "question": "What is the first joyful mystery of the Rosary?",
+    "answers": [
+      "Annunciation"
+    ],
+    "source": "Rosarium Virginis Mariae 20",
+    "fact": "The joyful mysteries begin with the angel's greeting.",
+    "points": 1,
+    "id": "ct-0051",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "question": "Which sacrament is described as the gateway to life in the Spirit?",
+    "answers": [
+      "Baptism"
+    ],
+    "source": "CCC 1213",
+    "fact": "Baptism is the basis of Christian life.",
+    "points": 1,
+    "id": "ct-0052",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "question": "Which sacrament completes baptismal grace in the Latin Church?",
+    "answers": [
+      "Confirmation"
+    ],
+    "source": "CCC 1285",
+    "fact": "Confirmation strengthens the baptised with the Holy Spirit.",
+    "points": 1,
+    "id": "ct-0053",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "question": "Which sacrament has three degrees: episcopate, presbyterate and diaconate?",
+    "answers": [
+      "Holy Orders",
+      "Orders"
+    ],
+    "source": "CCC 1554",
+    "fact": "The three degrees belong to ordained ministry.",
+    "points": 1,
+    "id": "ct-0054",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "question": "What is the name for the liturgical book containing the readings for Mass?",
+    "answers": [
+      "Lectionary"
+    ],
+    "source": "General Instruction of the Roman Missal 349",
+    "fact": "The Lectionary contains the appointed Scripture readings.",
+    "points": 1,
+    "id": "ct-0055",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "question": "What is the name for the vessel in which the consecrated host is displayed for adoration?",
+    "answers": [
+      "Monstrance",
+      "Ostensorium"
+    ],
+    "source": "Holy Communion and Worship of the Eucharist Outside Mass 85",
+    "fact": "It is used for solemn exposition.",
+    "points": 1,
+    "id": "ct-0056",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "question": "What is the name of the prayer of praise beginning Glory to God in the highest?",
+    "answers": [
+      "Gloria",
+      "Gloria in excelsis Deo"
+    ],
+    "source": "General Instruction of the Roman Missal 53",
+    "fact": "The hymn is sung or said on prescribed occasions.",
+    "points": 1,
+    "id": "ct-0057",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Ancient Saints",
+    "question": "Which saint wrote the letters to churches while travelling to martyrdom in Rome, including a letter to the Smyrnaeans?",
+    "answers": [
+      "Ignatius of Antioch",
+      "Ignatius"
+    ],
+    "source": "Ignatius, Letter to the Smyrnaeans",
+    "fact": "His letters are early witnesses to Christian belief.",
+    "points": 1,
+    "id": "ct-0058",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Ancient Saints",
+    "question": "Which saint is traditionally associated with the Latin Vulgate translation?",
+    "answers": [
+      "Jerome"
+    ],
+    "source": "Jerome, Preface to the Gospels",
+    "fact": "Jerome revised Latin biblical texts and translated many books from Hebrew.",
+    "points": 1,
+    "id": "ct-0059",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Ancient Saints",
+    "question": "Which saint wrote On the Incarnation of the Word?",
+    "answers": [
+      "Athanasius",
+      "Athanasius of Alexandria"
+    ],
+    "source": "Athanasius, On the Incarnation",
+    "fact": "The work discusses the Word becoming human.",
+    "points": 1,
+    "id": "ct-0060",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Ancient Saints",
+    "question": "Which saint wrote the Rule that begins Listen carefully, my son?",
+    "answers": [
+      "Benedict",
+      "Benedict of Nursia"
+    ],
+    "source": "Rule of St Benedict, Prologue",
+    "fact": "The Rule shaped Western monasticism.",
+    "points": 1,
+    "id": "ct-0061",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Ancient Saints",
+    "question": "Which saint was the mother of Augustine of Hippo?",
+    "answers": [
+      "Monica"
+    ],
+    "source": "Augustine, Confessions IX",
+    "fact": "Augustine describes her final days at Ostia.",
+    "points": 1,
+    "id": "ct-0062",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Medieval Saints",
+    "question": "Which saint founded the Order of Preachers?",
+    "answers": [
+      "Dominic",
+      "Dominic de Guzman"
+    ],
+    "source": "Benedict XVI, General Audience, 3 February 2010",
+    "fact": "The order is commonly called the Dominicans.",
+    "points": 1,
+    "id": "ct-0063",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Medieval Saints",
+    "question": "Which saint founded the Poor Clares?",
+    "answers": [
+      "Clare of Assisi",
+      "Clare"
+    ],
+    "source": "Benedict XVI, General Audience, 15 September 2010",
+    "fact": "Clare followed a life of evangelical poverty.",
+    "points": 1,
+    "id": "ct-0064",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Medieval Saints",
+    "question": "Which saint wrote the Dialogue of Divine Providence?",
+    "answers": [
+      "Catherine of Siena"
+    ],
+    "source": "Catherine of Siena, Dialogue",
+    "fact": "The work is structured as a dialogue with God.",
+    "points": 1,
+    "id": "ct-0065",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Medieval Saints",
+    "question": "Which saint was known as the Poverello of Assisi?",
+    "answers": [
+      "Francis of Assisi",
+      "Francis"
+    ],
+    "source": "Benedict XVI, General Audience, 27 January 2010",
+    "fact": "Poverello means little poor man.",
+    "points": 1,
+    "id": "ct-0066",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Medieval Saints",
+    "question": "Which medieval saint wrote Scivias?",
+    "answers": [
+      "Hildegard of Bingen",
+      "Hildegard"
+    ],
+    "source": "Hildegard, Scivias",
+    "fact": "The work records and interprets visions.",
+    "points": 1,
+    "id": "ct-0067",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Modern Saints",
+    "question": "Which saint wrote Introduction to the Devout Life?",
+    "answers": [
+      "Francis de Sales"
+    ],
+    "source": "Francis de Sales, Introduction to the Devout Life",
+    "fact": "It addresses holiness in ordinary life.",
+    "points": 1,
+    "id": "ct-0068",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Modern Saints",
+    "question": "Which saint wrote The Interior Castle?",
+    "answers": [
+      "Teresa of Avila",
+      "Teresa of Jesus"
+    ],
+    "source": "Teresa of Avila, Interior Castle",
+    "fact": "The work uses the image of a castle with many dwelling places.",
+    "points": 1,
+    "id": "ct-0069",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Modern Saints",
+    "question": "Which saint founded the Society of Jesus with his companions?",
+    "answers": [
+      "Ignatius of Loyola"
+    ],
+    "source": "Ignatius, Autobiography",
+    "fact": "The Jesuits received papal approval in 1540.",
+    "points": 1,
+    "id": "ct-0070",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Modern Saints",
+    "question": "Which saint wrote The Spiritual Exercises?",
+    "answers": [
+      "Ignatius of Loyola"
+    ],
+    "source": "Ignatius, Spiritual Exercises",
+    "fact": "The text guides prayer and discernment.",
+    "points": 1,
+    "id": "ct-0071",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Modern Saints",
+    "question": "Which saint wrote The Dark Night of the Soul?",
+    "answers": [
+      "John of the Cross"
+    ],
+    "source": "John of the Cross, Dark Night",
+    "fact": "The work explores purification and union with God.",
+    "points": 1,
+    "id": "ct-0072",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Popes & Papacy",
+    "question": "Which pope issued Rerum Novarum?",
+    "answers": [
+      "Leo XIII",
+      "Leo 13"
+    ],
+    "source": "Rerum Novarum, 1891",
+    "fact": "The encyclical addresses the condition of workers.",
+    "points": 1,
+    "id": "ct-0073",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Popes & Papacy",
+    "question": "Which pope issued Humanae Vitae?",
+    "answers": [
+      "Paul VI",
+      "Paul 6"
+    ],
+    "source": "Humanae Vitae, 1968",
+    "fact": "The encyclical addresses the regulation of birth.",
+    "points": 1,
+    "id": "ct-0074",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Popes & Papacy",
+    "question": "Which pope opened the Second Vatican Council?",
+    "answers": [
+      "John XXIII",
+      "John 23"
+    ],
+    "source": "Gaudet Mater Ecclesia, 11 October 1962",
+    "fact": "He delivered the opening address.",
+    "points": 1,
+    "id": "ct-0075",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Popes & Papacy",
+    "question": "Which pope promulgated the Catechism of the Catholic Church in 1992?",
+    "answers": [
+      "John Paul II",
+      "John Paul 2"
+    ],
+    "source": "Fidei Depositum, 1992",
+    "fact": "The apostolic constitution accompanied its publication.",
+    "points": 1,
+    "id": "ct-0076",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Popes & Papacy",
+    "question": "Which pope issued Deus Caritas Est?",
+    "answers": [
+      "Benedict XVI",
+      "Benedict 16"
+    ],
+    "source": "Deus Caritas Est, 2005",
+    "fact": "Its title means God is love.",
+    "points": 1,
+    "id": "ct-0077",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Church History",
+    "question": "Which council issued the decree on justification in 1547?",
+    "answers": [
+      "Council of Trent",
+      "Trent"
+    ],
+    "source": "Council of Trent, Session VI",
+    "fact": "The decree addresses grace and justification.",
+    "points": 1,
+    "id": "ct-0078",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Church History",
+    "question": "Which council in 325 condemned Arianism?",
+    "answers": [
+      "First Council of Nicaea",
+      "Nicaea",
+      "Nicea"
+    ],
+    "source": "Council of Nicaea, 325",
+    "fact": "The council affirmed the Son's consubstantiality with the Father.",
+    "points": 1,
+    "id": "ct-0079",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Church History",
+    "question": "Which council in 431 affirmed Mary's title Theotokos?",
+    "answers": [
+      "Council of Ephesus",
+      "Ephesus"
+    ],
+    "source": "Council of Ephesus, 431",
+    "fact": "The controversy concerned the unity of Christ's person.",
+    "points": 1,
+    "id": "ct-0080",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Church History",
+    "question": "Which council in 451 defined Christ as acknowledged in two natures?",
+    "answers": [
+      "Council of Chalcedon",
+      "Chalcedon"
+    ],
+    "source": "Definition of Chalcedon",
+    "fact": "The definition affirms Christ's full divinity and humanity.",
+    "points": 1,
+    "id": "ct-0081",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Church History",
+    "question": "Which council defined papal infallibility under specified conditions in 1870?",
+    "answers": [
+      "First Vatican Council",
+      "Vatican I",
+      "Vatican 1"
+    ],
+    "source": "Pastor Aeternus, chapter 4",
+    "fact": "The definition concerns ex cathedra teaching on faith or morals.",
+    "points": 1,
+    "id": "ct-0082",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "question": "What prayer begins Our Father, who art in heaven?",
+    "answers": [
+      "Our Father",
+      "Lord's Prayer",
+      "Pater Noster"
+    ],
+    "source": "Matthew 6:9–13",
+    "fact": "Jesus teaches this prayer in the Sermon on the Mount.",
+    "points": 1,
+    "id": "ct-0083",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "question": "Which canticle begins Lord, now let your servant depart in peace?",
+    "answers": [
+      "Nunc Dimittis",
+      "Canticle of Simeon"
+    ],
+    "source": "Luke 2:29–32",
+    "fact": "Simeon speaks after seeing the infant Jesus.",
+    "points": 1,
+    "id": "ct-0084",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "question": "Which canticle begins Blessed be the Lord, the God of Israel?",
+    "answers": [
+      "Benedictus",
+      "Canticle of Zechariah"
+    ],
+    "source": "Luke 1:68–79",
+    "fact": "Zechariah speaks after the birth of John.",
+    "points": 1,
+    "id": "ct-0085",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "question": "What is the traditional Latin name for the prayer Hail, Holy Queen?",
+    "answers": [
+      "Salve Regina"
+    ],
+    "source": "Liturgy of the Hours, Marian antiphons",
+    "fact": "It is one of the traditional Marian antiphons.",
+    "points": 1,
+    "id": "ct-0086",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Doctors of the Church",
+    "question": "Which Doctor wrote the Summa Theologiae?",
+    "answers": [
+      "Thomas Aquinas",
+      "Thomas"
+    ],
+    "source": "Thomas Aquinas, Summa Theologiae",
+    "fact": "The work is organised into questions and articles.",
+    "points": 1,
+    "id": "ct-0087",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Doctors of the Church",
+    "question": "Which Doctor is known as the Seraphic Doctor?",
+    "answers": [
+      "Bonaventure"
+    ],
+    "source": "Benedict XVI, General Audience, 3 March 2010",
+    "fact": "He was minister general of the Franciscans.",
+    "points": 1,
+    "id": "ct-0088",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Doctors of the Church",
+    "question": "Which Doctor wrote the Moralia in Job?",
+    "answers": [
+      "Gregory the Great",
+      "Gregory I"
+    ],
+    "source": "Gregory the Great, Moralia in Job",
+    "fact": "The work is an extensive commentary on Job.",
+    "points": 1,
+    "id": "ct-0089",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Doctors of the Church",
+    "question": "Which Doctor wrote On the Holy Spirit, dedicated to Amphilochius?",
+    "answers": [
+      "Basil the Great",
+      "Basil of Caesarea"
+    ],
+    "source": "Basil, On the Holy Spirit",
+    "fact": "The work defends the glory of the Holy Spirit.",
+    "points": 1,
+    "id": "ct-0090",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Doctors of the Church",
+    "question": "Which Doctor wrote the Proslogion?",
+    "answers": [
+      "Anselm of Canterbury",
+      "Anselm"
+    ],
+    "source": "Anselm, Proslogion",
+    "fact": "It includes his famous argument concerning God's existence.",
+    "points": 1,
+    "id": "ct-0091",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "question": "Which season begins the Roman Catholic liturgical year?",
+    "answers": [
+      "Advent"
+    ],
+    "source": "Universal Norms on the Liturgical Year and Calendar 39–40",
+    "fact": "Advent prepares for Christmas and Christ's return.",
+    "points": 1,
+    "id": "ct-0092",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "question": "What is the name of the third Sunday of Advent?",
+    "answers": [
+      "Gaudete Sunday",
+      "Gaudete"
+    ],
+    "source": "Roman Missal, Third Sunday of Advent",
+    "fact": "Its entrance antiphon begins with Rejoice.",
+    "points": 1,
+    "id": "ct-0093",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "question": "What is the name of the fourth Sunday of Lent?",
+    "answers": [
+      "Laetare Sunday",
+      "Laetare"
+    ],
+    "source": "Roman Missal, Fourth Sunday of Lent",
+    "fact": "Its entrance antiphon calls Jerusalem to rejoice.",
+    "points": 1,
+    "id": "ct-0094",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "question": "Which solemnity is celebrated on 1 November in the General Roman Calendar?",
+    "answers": [
+      "All Saints",
+      "All Saints Day"
+    ],
+    "source": "General Roman Calendar, November 1",
+    "fact": "It honours all the saints.",
+    "points": 1,
+    "id": "ct-0095",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "question": "Which commemoration falls on 2 November in the General Roman Calendar?",
+    "answers": [
+      "All Souls",
+      "All Souls Day",
+      "Commemoration of All the Faithful Departed"
+    ],
+    "source": "General Roman Calendar, November 2",
+    "fact": "The Church prays for the faithful departed.",
+    "points": 1,
+    "id": "ct-0096",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Catechism",
+    "question": "Name the four cardinal virtues.",
+    "answers": [
+      "Prudence, Justice, Fortitude, Temperance"
+    ],
+    "components": [
+      [
+        "Prudence"
+      ],
+      [
+        "Justice"
+      ],
+      [
+        "Fortitude"
+      ],
+      [
+        "Temperance"
+      ]
+    ],
+    "source": "CCC 1805",
+    "fact": "The cardinal virtues are the hinges of moral life.",
+    "points": 3,
+    "id": "ct-0097",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Name the three gifts brought by the Magi.",
+    "answers": [
+      "Gold, Frankincense, Myrrh"
+    ],
+    "components": [
+      [
+        "Gold"
+      ],
+      [
+        "Frankincense"
+      ],
+      [
+        "Myrrh"
+      ]
+    ],
+    "source": "Matthew 2:11",
+    "fact": "Matthew does not specify the number of Magi.",
+    "points": 3,
+    "id": "ct-0098",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Name the three patriarchs named in God's introduction to Moses at the burning bush.",
+    "answers": [
+      "Abraham, Isaac, Jacob"
+    ],
+    "components": [
+      [
+        "Abraham"
+      ],
+      [
+        "Isaac"
+      ],
+      [
+        "Jacob"
+      ]
+    ],
+    "source": "Exodus 3:6",
+    "fact": "God identifies himself as the God of these patriarchs.",
+    "points": 3,
+    "id": "ct-0099",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Acts & Epistles",
+    "question": "Name the three virtues Paul says abide in 1 Corinthians 13:13.",
+    "answers": [
+      "Faith, Hope, Love"
+    ],
+    "components": [
+      [
+        "Faith"
+      ],
+      [
+        "Hope"
+      ],
+      [
+        "Love"
+      ]
+    ],
+    "source": "1 Corinthians 13:13",
+    "fact": "Paul calls love the greatest.",
+    "points": 3,
+    "id": "ct-0100",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "question": "Name the three sacraments of Christian initiation.",
+    "answers": [
+      "Baptism, Confirmation, Eucharist"
+    ],
+    "components": [
+      [
+        "Baptism"
+      ],
+      [
+        "Confirmation"
+      ],
+      [
+        "Eucharist"
+      ]
+    ],
+    "source": "CCC 1212",
+    "fact": "These lay the foundations of Christian life.",
+    "points": 3,
+    "id": "ct-0101",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "question": "Name the three degrees of Holy Orders.",
+    "answers": [
+      "Episcopate, Presbyterate, Diaconate"
+    ],
+    "components": [
+      [
+        "Episcopate"
+      ],
+      [
+        "Presbyterate"
+      ],
+      [
+        "Diaconate"
+      ]
+    ],
+    "source": "CCC 1554",
+    "fact": "These correspond to bishops, priests and deacons.",
+    "points": 3,
+    "id": "ct-0102",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Name the three people for whom Peter proposed building tents at the Transfiguration.",
+    "answers": [
+      "Jesus, Moses, Elijah"
+    ],
+    "components": [
+      [
+        "Jesus"
+      ],
+      [
+        "Moses"
+      ],
+      [
+        "Elijah"
+      ]
+    ],
+    "source": "Matthew 17:4",
+    "fact": "Peter proposes one tent for each.",
+    "points": 3,
+    "id": "ct-0103",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Old Testament",
+    "question": "Name the three sons of Noah.",
+    "answers": [
+      "Shem, Ham, Japheth"
+    ],
+    "components": [
+      [
+        "Shem"
+      ],
+      [
+        "Ham"
+      ],
+      [
+        "Japheth"
+      ]
+    ],
+    "source": "Genesis 6:10",
+    "fact": "All three are named before the flood narrative.",
+    "points": 3,
+    "id": "ct-0104",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Gospels",
+    "question": "Name the three women named in Mark 16:1 who brought spices to the tomb.",
+    "answers": [
+      "Mary Magdalene, Mary the mother of James, Salome"
+    ],
+    "components": [
+      [
+        "Mary Magdalene"
+      ],
+      [
+        "Mary the mother of James"
+      ],
+      [
+        "Salome"
+      ]
+    ],
+    "source": "Mark 16:1",
+    "fact": "They came to anoint Jesus.",
+    "points": 3,
+    "id": "ct-0105",
+    "verification": "reference_pending"
+  },
+  {
+    "category": "Catechism",
+    "question": "Name the three conditions required for mortal sin.",
+    "answers": [
+      "Grave matter, Full knowledge, Deliberate consent"
+    ],
+    "components": [
+      [
+        "Grave matter"
+      ],
+      [
+        "Full knowledge"
+      ],
+      [
+        "Deliberate consent"
+      ]
+    ],
+    "source": "CCC 1857",
+    "fact": "All three conditions must be present.",
+    "points": 3,
+    "id": "ct-0106",
+    "verification": "reference_pending"
   }
 ]
