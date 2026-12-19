@@ -9489,5 +9489,305 @@
     "fact": "They earned him the traditional title The Theologian.",
     "points": 1,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0631",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Lord, to whom shall we go? Thou hast the words of eternal life.”?",
+    "answers": [
+      "Peter",
+      "St Peter"
+    ],
+    "source": "John 6:68, Douay-Rheims",
+    "fact": "Peter responds after many disciples depart.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0632",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “My Lord, and my God.”?",
+    "answers": [
+      "Thomas",
+      "St Thomas"
+    ],
+    "source": "John 20:28, Douay-Rheims",
+    "fact": "Thomas addresses the risen Christ.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0633",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint said “Behold the handmaid of the Lord; be it done to me according to thy word.”?",
+    "answers": [
+      "Mary",
+      "St Mary"
+    ],
+    "source": "Luke 1:38, Douay-Rheims",
+    "fact": "Mary responds to Gabriel at the Annunciation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0634",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint said “He must increase, but I must decrease.”?",
+    "answers": [
+      "John the Baptist",
+      "St John the Baptist"
+    ],
+    "source": "John 3:30, Douay-Rheims",
+    "fact": "John describes his relationship to Jesus' ministry.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0635",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “I have fought a good fight, I have finished my course, I have kept the faith.”?",
+    "answers": [
+      "Paul",
+      "St Paul"
+    ],
+    "source": "2 Timothy 4:7, Douay-Rheims",
+    "fact": "The letter uses athletic imagery for perseverance.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0636",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint said “Lord, lay not this sin to their charge.”?",
+    "answers": [
+      "Stephen",
+      "St Stephen"
+    ],
+    "source": "Acts 7:60, Douay-Rheims",
+    "fact": "Stephen prays for those killing him.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0637",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint said “My soul doth magnify the Lord.”?",
+    "answers": [
+      "Mary",
+      "St Mary"
+    ],
+    "source": "Luke 1:46, Douay-Rheims",
+    "fact": "These words open the Magnificat.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0638",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Silver and gold I have none; but what I have, I give thee.”?",
+    "answers": [
+      "Peter",
+      "St Peter"
+    ],
+    "source": "Acts 3:6, Douay-Rheims",
+    "fact": "Peter addresses a man at the Temple gate.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0639",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle said “Can any man forbid water, that these should not be baptized?”?",
+    "answers": [
+      "Peter",
+      "St Peter"
+    ],
+    "source": "Acts 10:47, Douay-Rheims",
+    "fact": "Peter speaks after the Holy Spirit descends on Gentiles.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0640",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle said “I can do all these things in him who strengtheneth me.”?",
+    "answers": [
+      "Paul",
+      "St Paul"
+    ],
+    "source": "Philippians 4:13, Douay-Rheims",
+    "fact": "The context concerns enduring abundance and want.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0641",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Blessed art thou among women, and blessed is the fruit of thy womb.”?",
+    "answers": [
+      "Elizabeth",
+      "St Elizabeth"
+    ],
+    "source": "Luke 1:42, Douay-Rheims",
+    "fact": "Elizabeth greets Mary during the Visitation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0642",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle said “Lord, shew us the Father, and it is enough for us.” (John 14:8)?",
+    "answers": [
+      "Philip",
+      "St Philip"
+    ],
+    "source": "John 14:8, Douay-Rheims",
+    "fact": "Jesus responds by explaining his relationship with the Father.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0643",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which disciple said “Rabbi, thou art the Son of God, thou art the King of Israel.”?",
+    "answers": [
+      "Nathanael",
+      "St Nathanael"
+    ],
+    "source": "John 1:49, Douay-Rheims",
+    "fact": "Nathanael makes this confession after meeting Jesus.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0644",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Lord, now thou dost dismiss thy servant in peace, according to thy word.”?",
+    "answers": [
+      "Simeon",
+      "St Simeon"
+    ],
+    "source": "Luke 2:29, Douay-Rheims",
+    "fact": "The words open the Nunc Dimittis.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0645",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which disciple said “I see the heavens opened, and the Son of man standing on the right hand of God.”?",
+    "answers": [
+      "Stephen",
+      "St Stephen"
+    ],
+    "source": "Acts 7:56, Douay-Rheims",
+    "fact": "Stephen describes his vision before his martyrdom.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0646",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Our heart is restless until it rests in you.”?",
+    "answers": [
+      "Augustine of Hippo",
+      "St Augustine of Hippo"
+    ],
+    "source": "Confessions 1.1, common English rendering",
+    "fact": "Augustine opens his autobiography with a prayer about humanity's longing for God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0647",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Let nothing disturb you, let nothing frighten you.”?",
+    "answers": [
+      "Teresa of Ávila",
+      "St Teresa of Ávila"
+    ],
+    "source": "Nada te turbe, opening lines, English rendering",
+    "fact": "The poem encourages trust in God's constancy.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0648",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope said “The Church proposes; she imposes nothing.”?",
+    "answers": [
+      "John Paul II",
+      "St John Paul II"
+    ],
+    "source": "Redemptoris Missio 39",
+    "fact": "The encyclical discusses missionary activity and respect for conscience.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0649",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope said “Faith and reason are like two wings on which the human spirit rises to the contemplation of truth.”?",
+    "answers": [
+      "John Paul II",
+      "St John Paul II"
+    ],
+    "source": "Fides et Ratio, opening",
+    "fact": "The encyclical examines the relationship between philosophy and revelation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0650",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint said “Late have I loved you, beauty so old and so new.”?",
+    "answers": [
+      "Augustine of Hippo",
+      "St Augustine of Hippo"
+    ],
+    "source": "Confessions 10.27, English rendering",
+    "fact": "The passage reflects on Augustine's conversion.",
+    "points": 1,
+    "verification": "reference_pending"
   }
 ]
