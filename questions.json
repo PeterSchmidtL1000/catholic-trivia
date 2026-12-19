@@ -9789,5 +9789,921 @@
     "fact": "The passage reflects on Augustine's conversion.",
     "points": 1,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0651",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Thou art Christ, the Son of the living God.”?",
+    "answers": [
+      "Peter",
+      "Simon Peter",
+      "Saint Peter"
+    ],
+    "source": "Matthew 16:16, Douay-Rheims",
+    "fact": "Jesus responds by speaking of the rock and the keys.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0652",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Lord, save me.”?",
+    "answers": [
+      "Peter",
+      "Simon Peter",
+      "Saint Peter"
+    ],
+    "source": "Matthew 14:30, Douay-Rheims",
+    "fact": "Peter begins sinking while walking on water.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0653",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Lord, thou knowest all things: thou knowest that I love thee.”?",
+    "answers": [
+      "Peter",
+      "Simon Peter",
+      "Saint Peter"
+    ],
+    "source": "John 21:17, Douay-Rheims",
+    "fact": "Jesus entrusts his sheep to Peter.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0654",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Unless I shall see in his hands the print of the nails”?",
+    "answers": [
+      "Thomas",
+      "Saint Thomas",
+      "Thomas the Apostle"
+    ],
+    "source": "John 20:25, Douay-Rheims",
+    "fact": "Thomas asks for evidence of the Resurrection.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0655",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint said “Do whatsoever he shall say to you.”?",
+    "answers": [
+      "Mary",
+      "Virgin Mary",
+      "Our Lady",
+      "Blessed Virgin Mary"
+    ],
+    "source": "John 2:5, Douay-Rheims",
+    "fact": "Mary speaks to the servants at Cana.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0656",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint said “I am not worthy to bear his shoes.”?",
+    "answers": [
+      "John the Baptist"
+    ],
+    "source": "Matthew 3:11, Douay-Rheims",
+    "fact": "John contrasts his baptism with the coming Messiah.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0657",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which disciple said “Lord, I believe that thou art Christ, the Son of the living God, who art come into this world.”?",
+    "answers": [
+      "Martha"
+    ],
+    "source": "John 11:27, Douay-Rheims",
+    "fact": "Martha makes her profession before Lazarus is raised.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0658",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint said “Lord Jesus, receive my spirit.”?",
+    "answers": [
+      "Stephen"
+    ],
+    "source": "Acts 7:59, Douay-Rheims",
+    "fact": "Stephen's prayer echoes Christ's surrender to the Father.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0659",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “For to me, to live is Christ; and to die is gain.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "Philippians 1:21, Douay-Rheims",
+    "fact": "Paul reflects on his imprisonment.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0660",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Pray without ceasing.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "1 Thessalonians 5:17, Douay-Rheims",
+    "fact": "The exhortation appears among instructions for community life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0661",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Rejoice in the Lord always; again, I say, rejoice.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "Philippians 4:4, Douay-Rheims",
+    "fact": "This verse supplies the traditional name Gaudete Sunday.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0662",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Be not overcome by evil, but overcome evil by good.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "Romans 12:21, Douay-Rheims",
+    "fact": "The passage calls Christians to reject vengeance.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0663",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “For we walk by faith, and not by sight.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "2 Corinthians 5:7, Douay-Rheims",
+    "fact": "Paul discusses hope beyond earthly life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0664",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Bear ye one another's burdens; and so you shall fulfil the law of Christ.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "Galatians 6:2, Douay-Rheims",
+    "fact": "Mutual assistance is presented as fulfilling Christ's law.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0665",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “God loveth a cheerful giver.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "2 Corinthians 9:7, Douay-Rheims",
+    "fact": "The passage concerns a collection for other Christians.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0666",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “If God be for us, who is against us?”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "Romans 8:31, Douay-Rheims",
+    "fact": "The chapter concludes with confidence in divine love.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0667",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “For the wages of sin is death. But the grace of God, life everlasting”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "Romans 6:23, Douay-Rheims",
+    "fact": "Paul contrasts slavery to sin with God's gift.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0668",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “I am become all things to all men, that I might save all.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "1 Corinthians 9:22, Douay-Rheims",
+    "fact": "Paul describes adapting his missionary approach.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0669",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “For by the grace of God, I am what I am.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "1 Corinthians 15:10, Douay-Rheims",
+    "fact": "Paul connects his apostolic work to grace.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0670",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “For I judged not myself to know any thing among you, but Jesus Christ, and him crucified.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "1 Corinthians 2:2, Douay-Rheims",
+    "fact": "Paul contrasts the cross with worldly eloquence.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0671",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Let not the sun go down upon your anger.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "Ephesians 4:26, Douay-Rheims",
+    "fact": "The letter encourages reconciliation and restraint.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0672",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “Put you on the armour of God”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "Ephesians 6:11, Douay-Rheims",
+    "fact": "The passage uses military imagery for spiritual perseverance.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0673",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “I have planted, Apollo watered, but God gave the increase.”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "1 Corinthians 3:6, Douay-Rheims",
+    "fact": "Paul rejects rivalry between Christian teachers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0674",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle said “But we preach Christ crucified”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "1 Corinthians 1:23, Douay-Rheims",
+    "fact": "Paul contrasts the cross with expectations of wisdom and signs.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0675",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people.”?",
+    "answers": [
+      "Zechariah",
+      "Zacharias"
+    ],
+    "source": "Luke 1:68, Douay-Rheims",
+    "fact": "The Benedictus is prayed at Morning Prayer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0676",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical figure said “How can I, unless some man shew me?”?",
+    "answers": [
+      "Ethiopian eunuch"
+    ],
+    "source": "Acts 8:31, Douay-Rheims",
+    "fact": "The official asks Philip for help interpreting Isaiah.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0677",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which disciple said “Lord, I have heard by many of this man, how much evil he hath done to thy saints in Jerusalem.”?",
+    "answers": [
+      "Ananias of Damascus"
+    ],
+    "source": "Acts 9:13, Douay-Rheims",
+    "fact": "Ananias is hesitant to approach Saul.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0678",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical figure said “Sir, give me this water, that I may not thirst”?",
+    "answers": [
+      "Samaritan woman"
+    ],
+    "source": "John 4:15, Douay-Rheims",
+    "fact": "The conversation takes place at Jacob's well.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0679",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical figure said “Lord, I am not worthy that thou shouldst enter under my roof”?",
+    "answers": [
+      "Centurion"
+    ],
+    "source": "Matthew 8:8, Douay-Rheims",
+    "fact": "The words inspired a prayer before Communion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0680",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical figure said “I do believe, Lord: help my unbelief.”?",
+    "answers": [
+      "Father of the possessed boy"
+    ],
+    "source": "Mark 9:24, Douay-Rheims",
+    "fact": "The father asks Jesus to help his son.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0681",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with the words “Thou art a priest for ever according to the order of Melchisedech.”?",
+    "answers": [
+      "David",
+      "King David"
+    ],
+    "source": "Psalm 109:4, traditional attribution, Douay-Rheims",
+    "fact": "Hebrews applies this psalm to Christ's priesthood.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0682",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with the words “The Lord ruleth me: and I shall want nothing.”?",
+    "answers": [
+      "David",
+      "King David"
+    ],
+    "source": "Psalm 22:1, traditional attribution, Douay-Rheims",
+    "fact": "The shepherd psalm is Psalm 23 in Hebrew numbering.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0683",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with the words “Create a clean heart in me, O God”?",
+    "answers": [
+      "David",
+      "King David"
+    ],
+    "source": "Psalm 50:12, traditional attribution, Douay-Rheims",
+    "fact": "The Miserere is a traditional penitential psalm.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0684",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical writer is traditionally associated with the words “I will go in to the altar of God: to God who giveth joy to my youth.”?",
+    "answers": [
+      "Psalmist"
+    ],
+    "source": "Psalm 42:4, Douay-Rheims",
+    "fact": "This verse was used in the traditional Roman Mass's prayers at the foot of the altar.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0685",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical writer is traditionally associated with the words “Vanity of vanities, said Ecclesiastes: vanity of vanities, and all is vanity.”?",
+    "answers": [
+      "Qoheleth",
+      "Ecclesiastes",
+      "Teacher",
+      "Preacher"
+    ],
+    "source": "Ecclesiastes 1:2, Douay-Rheims",
+    "fact": "The book explores the transience of earthly pursuits.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0686",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet said “Here am I, send me.”?",
+    "answers": [
+      "Isaiah"
+    ],
+    "source": "Isaiah 6:8, Douay-Rheims",
+    "fact": "Isaiah volunteers after a vision of God's holiness.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0687",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet said “Speak, Lord, for thy servant heareth.”?",
+    "answers": [
+      "Samuel"
+    ],
+    "source": "1 Samuel 3:9–10, Douay-Rheims",
+    "fact": "Eli teaches Samuel how to respond to God's call.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0688",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet said “I am not a prophet, nor am I the son of a prophet”?",
+    "answers": [
+      "Amos"
+    ],
+    "source": "Amos 7:14, Douay-Rheims",
+    "fact": "Amos describes his former work tending livestock.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0689",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical figure said “The Lord gave, and the Lord hath taken away”?",
+    "answers": [
+      "Job"
+    ],
+    "source": "Job 1:21, Douay-Rheims",
+    "fact": "Job speaks after learning of his losses.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0690",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical figure said “As for me and my house we will serve the Lord.”?",
+    "answers": [
+      "Joshua"
+    ],
+    "source": "Joshua 24:15, Douay-Rheims",
+    "fact": "Joshua renews the covenant at Shechem.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0691",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Thou hast broken my bonds. I will sacrifice to thee the sacrifice of praise.”?",
+    "answers": [
+      "Augustine of Hippo",
+      "Augustine",
+      "Saint Augustine"
+    ],
+    "source": "Confessions 9.1, quoting Psalm 115",
+    "fact": "Augustine uses the psalm in thanksgiving for conversion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0692",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Love, and do what you will.”?",
+    "answers": [
+      "Augustine of Hippo",
+      "Augustine",
+      "Saint Augustine"
+    ],
+    "source": "Homilies on First John 7.8",
+    "fact": "Augustine explains that genuine charity guides action.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0693",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Give me chastity and continence, but not yet.”?",
+    "answers": [
+      "Augustine of Hippo",
+      "Augustine",
+      "Saint Augustine"
+    ],
+    "source": "Confessions 8.7",
+    "fact": "Augustine recalls his divided desires before conversion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0694",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “I am the wheat of God”?",
+    "answers": [
+      "Ignatius of Antioch"
+    ],
+    "source": "Letter to the Romans 4",
+    "fact": "Ignatius uses Eucharistic imagery in discussing martyrdom.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0695",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “The glory of God is a living man”?",
+    "answers": [
+      "Irenaeus of Lyons"
+    ],
+    "source": "Against Heresies 4.20.7",
+    "fact": "The passage connects human life with the vision of God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0696",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which early christian writer said “The blood of Christians is seed.”?",
+    "answers": [
+      "Tertullian"
+    ],
+    "source": "Apology 50",
+    "fact": "The early Christian writer argues that persecution does not extinguish Christianity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0697",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Ignorance of Scripture is ignorance of Christ.”?",
+    "answers": [
+      "Jerome"
+    ],
+    "source": "Commentary on Isaiah, prologue",
+    "fact": "Vatican II quotes this principle in Dei Verbum 25.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0698",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Christ became man that we might become God.”?",
+    "answers": [
+      "Athanasius"
+    ],
+    "source": "On the Incarnation 54.3, rendering",
+    "fact": "The statement concerns participation in divine life by grace.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0699",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Let us prefer nothing to the love of Christ.”?",
+    "answers": [
+      "Benedict of Nursia",
+      "Benedict",
+      "Saint Benedict"
+    ],
+    "source": "Rule of Saint Benedict 4.21, rendering",
+    "fact": "The rule lists instruments of good works.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0700",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said “Preach the word, be instant in season, out of season”?",
+    "answers": [
+      "Paul",
+      "Saint Paul",
+      "Paul the Apostle"
+    ],
+    "source": "2 Timothy 4:2",
+    "fact": "The letter urges Timothy to persevere in preaching.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0701",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope said “We can walk as much as we want, we can build many things, but if we do not profess Jesus Christ, things go wrong.”?",
+    "answers": [
+      "Francis",
+      "Pope Francis"
+    ],
+    "source": "Homily, 14 March 2013",
+    "fact": "Francis emphasised confession of Christ.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0702",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope said “Do not be afraid. Open wide the doors for Christ.”?",
+    "answers": [
+      "John Paul II",
+      "Pope John Paul II",
+      "John Paul 2"
+    ],
+    "source": "Inauguration homily, 22 October 1978",
+    "fact": "The appeal became associated with his pontificate.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0703",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope said “Man is the way for the Church.”?",
+    "answers": [
+      "John Paul II",
+      "Pope John Paul II",
+      "John Paul 2"
+    ],
+    "source": "Redemptor Hominis 14, excerpt",
+    "fact": "His first encyclical stresses the dignity of the human person.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0704",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope said “Being Christian is not the result of an ethical choice or a lofty idea”?",
+    "answers": [
+      "Benedict XVI",
+      "Pope Benedict XVI",
+      "Benedict 16"
+    ],
+    "source": "Deus Caritas Est 1",
+    "fact": "The encyclical describes Christianity as an encounter with a person.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0705",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope said “The joy of the Gospel fills the hearts and lives of all who encounter Jesus.”?",
+    "answers": [
+      "Francis",
+      "Pope Francis"
+    ],
+    "source": "Evangelii Gaudium 1",
+    "fact": "The exhortation focuses on evangelisation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0706",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope said “The future of humanity passes by way of the family.”?",
+    "answers": [
+      "John Paul II",
+      "Pope John Paul II",
+      "John Paul 2"
+    ],
+    "source": "Familiaris Consortio 86",
+    "fact": "The exhortation addresses the Christian family's mission.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0707",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope said “The Church is called to be the house of the Father, with doors always wide open.”?",
+    "answers": [
+      "Francis",
+      "Pope Francis"
+    ],
+    "source": "Evangelii Gaudium 47",
+    "fact": "The passage encourages pastoral openness.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0708",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint said “I believe in order to understand.”?",
+    "answers": [
+      "Anselm of Canterbury",
+      "Anselm",
+      "Saint Anselm"
+    ],
+    "source": "Proslogion 1, rendering",
+    "fact": "Anselm describes faith seeking understanding.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0709",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint said “Let nothing be preferred to the Work of God.”?",
+    "answers": [
+      "Benedict of Nursia",
+      "Benedict",
+      "Saint Benedict"
+    ],
+    "source": "Rule of Saint Benedict 43.3, rendering",
+    "fact": "The Work of God refers to communal liturgical prayer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0710",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint said “I die the King's good servant, but God's first.”?",
+    "answers": [
+      "Thomas More",
+      "Saint Thomas More"
+    ],
+    "source": "Early accounts of More's execution, traditional rendering",
+    "fact": "The words express the priority of conscience and fidelity to God.",
+    "points": 1,
+    "verification": "reference_pending"
   }
 ]
