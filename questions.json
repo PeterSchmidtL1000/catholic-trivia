@@ -4803,5 +4803,530 @@
     "fact": "Silvanus is also known as Silas.",
     "points": 3,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0313",
+    "category": "Ancient Saints",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three Cappadocian Fathers.",
+    "answers": [
+      "Basil the Great, Gregory of Nazianzus, Gregory of Nyssa"
+    ],
+    "components": [
+      [
+        "Basil the Great"
+      ],
+      [
+        "Gregory of Nazianzus"
+      ],
+      [
+        "Gregory of Nyssa"
+      ]
+    ],
+    "source": "Basil, Gregory of Nazianzus and Gregory of Nyssa, patristic writings",
+    "fact": "Their theology helped articulate the doctrine of the Trinity.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0314",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the founder of the Franciscans, the founder of the Dominicans and the founder of the Carthusians, in that order.",
+    "answers": [
+      "Francis of Assisi, Dominic, Bruno"
+    ],
+    "components": [
+      [
+        "Francis of Assisi"
+      ],
+      [
+        "Dominic"
+      ],
+      [
+        "Bruno"
+      ]
+    ],
+    "source": "Franciscan, Dominican and Carthusian order histories",
+    "fact": "Each founded a distinct religious tradition.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0315",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Give the religious names of the three Discalced Carmelite saints who are Doctors of the Church.",
+    "answers": [
+      "Teresa of Ávila, John of the Cross, Thérèse of Lisieux"
+    ],
+    "components": [
+      [
+        "Teresa of Ávila"
+      ],
+      [
+        "John of the Cross"
+      ],
+      [
+        "Thérèse of Lisieux"
+      ]
+    ],
+    "source": "Holy See, Doctors of the Church",
+    "fact": "All three wrote influential works of spirituality.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0316",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three children who witnessed the 1917 Fatima apparitions.",
+    "answers": [
+      "Lucia dos Santos, Francisco Marto, Jacinta Marto"
+    ],
+    "components": [
+      [
+        "Lucia dos Santos"
+      ],
+      [
+        "Francisco Marto"
+      ],
+      [
+        "Jacinta Marto"
+      ]
+    ],
+    "source": "Sanctuary of Fatima, history",
+    "fact": "Francisco and Jacinta were canonised in 2017.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0317",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three items associated with the ark of the covenant in Hebrews 9:4.",
+    "answers": [
+      "Golden jar of manna, Aaron's rod, Tablets of the covenant"
+    ],
+    "components": [
+      [
+        "Golden jar of manna"
+      ],
+      [
+        "Aaron's rod"
+      ],
+      [
+        "Tablets of the covenant"
+      ]
+    ],
+    "source": "Hebrews 9:4",
+    "fact": "Hebrews describes the furnishings of the sanctuary.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0318",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three books immediately following Psalms in the usual Catholic biblical order.",
+    "answers": [
+      "Proverbs, Ecclesiastes, Song of Songs"
+    ],
+    "components": [
+      [
+        "Proverbs"
+      ],
+      [
+        "Ecclesiastes"
+      ],
+      [
+        "Song of Songs"
+      ]
+    ],
+    "source": "Catholic Bible, table of contents",
+    "fact": "Ecclesiastes is also called Qoheleth.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0319",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three people described as passing or approaching the wounded man in the parable of the Good Samaritan.",
+    "answers": [
+      "Priest, Levite, Samaritan"
+    ],
+    "components": [
+      [
+        "Priest"
+      ],
+      [
+        "Levite"
+      ],
+      [
+        "Samaritan"
+      ]
+    ],
+    "source": "Luke 10:30–37",
+    "fact": "Only the Samaritan stopped to help.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0320",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three cities in which Paul and Barnabas appointed elders on their return journey in Acts 14:21–23.",
+    "answers": [
+      "Lystra, Iconium, Antioch"
+    ],
+    "components": [
+      [
+        "Lystra"
+      ],
+      [
+        "Iconium"
+      ],
+      [
+        "Antioch"
+      ]
+    ],
+    "source": "Acts 14:21–23",
+    "fact": "They strengthened the disciples in these communities.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0321",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three New Testament letters traditionally called the Pastoral Epistles.",
+    "answers": [
+      "First Timothy, Second Timothy, Titus"
+    ],
+    "components": [
+      [
+        "First Timothy"
+      ],
+      [
+        "Second Timothy"
+      ],
+      [
+        "Titus"
+      ]
+    ],
+    "source": "1 Timothy; 2 Timothy; Titus",
+    "fact": "They contain instructions about church leadership.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0322",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three popes who reigned during the calendar year 1978.",
+    "answers": [
+      "Paul VI, John Paul I, John Paul II"
+    ],
+    "components": [
+      [
+        "Paul VI"
+      ],
+      [
+        "John Paul I"
+      ],
+      [
+        "John Paul II"
+      ]
+    ],
+    "source": "Holy See, list of supreme pontiffs",
+    "fact": "1978 is known as the year of three popes.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0323",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the popes who promulgated Rerum Novarum, Quadragesimo Anno and Centesimus Annus, respectively.",
+    "answers": [
+      "Leo XIII, Pius XI, John Paul II"
+    ],
+    "components": [
+      [
+        "Leo XIII"
+      ],
+      [
+        "Pius XI"
+      ],
+      [
+        "John Paul II"
+      ]
+    ],
+    "source": "Rerum Novarum (1891); Quadragesimo Anno (1931); Centesimus Annus (1991)",
+    "fact": "The later encyclicals marked anniversaries of Rerum Novarum.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0324",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three mysteries of the Rosary that immediately follow the Annunciation in the Joyful Mysteries.",
+    "answers": [
+      "Visitation, Nativity, Presentation"
+    ],
+    "components": [
+      [
+        "Visitation"
+      ],
+      [
+        "Nativity"
+      ],
+      [
+        "Presentation"
+      ]
+    ],
+    "source": "Rosarium Virginis Mariae 20",
+    "fact": "The fifth Joyful Mystery is the finding in the Temple.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0325",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the first three Glorious Mysteries of the Rosary.",
+    "answers": [
+      "Resurrection, Ascension, Descent of the Holy Spirit"
+    ],
+    "components": [
+      [
+        "Resurrection"
+      ],
+      [
+        "Ascension"
+      ],
+      [
+        "Descent of the Holy Spirit"
+      ]
+    ],
+    "source": "Rosarium Virginis Mariae 23",
+    "fact": "The remaining two concern Mary's Assumption and Coronation.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0326",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three principal acts of the penitent in the sacrament of Penance.",
+    "answers": [
+      "Contrition, Confession, Satisfaction"
+    ],
+    "components": [
+      [
+        "Contrition"
+      ],
+      [
+        "Confession"
+      ],
+      [
+        "Satisfaction"
+      ]
+    ],
+    "source": "CCC 1450–1460",
+    "fact": "These acts accompany the priest's absolution.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0327",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three traditional sacred vestments worn by a priest over ordinary clothing for Mass, excluding the optional amice and cincture.",
+    "answers": [
+      "Alb, Stole, Chasuble"
+    ],
+    "components": [
+      [
+        "Alb"
+      ],
+      [
+        "Stole"
+      ],
+      [
+        "Chasuble"
+      ]
+    ],
+    "source": "General Instruction of the Roman Missal 336–337",
+    "fact": "The chasuble is the outer vestment proper to the celebrating priest.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0328",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the cities of the first three ecumenical councils in chronological order.",
+    "answers": [
+      "Nicaea, Constantinople, Ephesus"
+    ],
+    "components": [
+      [
+        "Nicaea"
+      ],
+      [
+        "Constantinople"
+      ],
+      [
+        "Ephesus"
+      ]
+    ],
+    "source": "First Nicaea (325); First Constantinople (381); Ephesus (431)",
+    "fact": "These councils addressed foundational Christological and Trinitarian questions.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0329",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three patriarchal sees accorded ancient customary jurisdiction in canon 6 of Nicaea I.",
+    "answers": [
+      "Rome, Alexandria, Antioch"
+    ],
+    "components": [
+      [
+        "Rome"
+      ],
+      [
+        "Alexandria"
+      ],
+      [
+        "Antioch"
+      ]
+    ],
+    "source": "First Council of Nicaea, canon 6",
+    "fact": "The canon refers to ancient ecclesiastical customs.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0330",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three opening petitions of the Our Father after the invocation.",
+    "answers": [
+      "Hallowed be thy name, Thy kingdom come, Thy will be done"
+    ],
+    "components": [
+      [
+        "Hallowed be thy name"
+      ],
+      [
+        "Thy kingdom come"
+      ],
+      [
+        "Thy will be done"
+      ]
+    ],
+    "source": "Matthew 6:9–10; CCC 2803–2806",
+    "fact": "These petitions are directed towards God's glory.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0331",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three Doctors known as the Angelic Doctor, Seraphic Doctor and Doctor of Grace, respectively.",
+    "answers": [
+      "Thomas Aquinas, Bonaventure, Augustine of Hippo"
+    ],
+    "components": [
+      [
+        "Thomas Aquinas"
+      ],
+      [
+        "Bonaventure"
+      ],
+      [
+        "Augustine of Hippo"
+      ]
+    ],
+    "source": "Traditional titles of the Doctors of the Church",
+    "fact": "The titles reflect their theological legacies.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0332",
+    "category": "Liturgical Calendar",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three solemnities of the Lord celebrated on 25 December, 25 March and 6 January in the universal calendar, respectively.",
+    "answers": [
+      "Nativity of the Lord, Annunciation of the Lord, Epiphany of the Lord"
+    ],
+    "components": [
+      [
+        "Nativity of the Lord"
+      ],
+      [
+        "Annunciation of the Lord"
+      ],
+      [
+        "Epiphany of the Lord"
+      ]
+    ],
+    "source": "General Roman Calendar",
+    "fact": "Some celebrations may be transferred locally.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0333",
+    "category": "Liturgical Calendar",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three days of the Paschal Triduum by their principal calendar days, beginning with Good Friday.",
+    "answers": [
+      "Good Friday, Holy Saturday, Easter Sunday"
+    ],
+    "components": [
+      [
+        "Good Friday"
+      ],
+      [
+        "Holy Saturday"
+      ],
+      [
+        "Easter Sunday"
+      ]
+    ],
+    "source": "Universal Norms on the Liturgical Year and Calendar 19",
+    "fact": "The Triduum begins on Holy Thursday evening and ends on Easter Sunday evening.",
+    "points": 3,
+    "verification": "reference_pending"
   }
 ]
