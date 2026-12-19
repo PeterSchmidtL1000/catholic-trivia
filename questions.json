@@ -10736,24 +10736,26 @@
     "category": "Catholic Quotes",
     "difficulty": "hard",
     "type": "brainbuster",
-    "question": "St Paul wrote: “And now there remain ______, ______, and ______, these three: but the greatest of these is charity.” Fill in the three blanks.",
+    "question": "St Paul wrote: “Charity is ______, is ______: charity ______ not.” Fill in the three blanks.",
     "answers": [
-      "faith; hope; charity"
+      "patient; kind; envieth"
     ],
     "components": [
       [
-        "faith"
+        "patient"
       ],
       [
-        "hope"
+        "kind"
       ],
       [
-        "charity",
-        "love"
+        "envieth",
+        "envies",
+        "does not envy",
+        "envy"
       ]
     ],
-    "source": "1 Corinthians 13:13, Douay-Rheims",
-    "fact": "Paul's celebrated chapter on charity appears between discussions of spiritual gifts. He presents love as indispensable to the Christian life, even when someone possesses extraordinary gifts.",
+    "source": "1 Corinthians 13:4, Douay-Rheims",
+    "fact": "Paul describes charity through concrete habits rather than mere sentiment. This passage is often proclaimed at weddings, although it originally addressed the Christian community at Corinth.",
     "points": 3,
     "verification": "reference_pending"
   },
