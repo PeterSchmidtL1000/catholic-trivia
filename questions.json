@@ -4205,5 +4205,603 @@
     "fact": "Joseph is honoured as the spouse of Mary.",
     "points": 1,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0274",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which martyr is traditionally associated with a gridiron?",
+    "answers": [
+      "Lawrence",
+      "Laurence"
+    ],
+    "source": "Ambrose, De officiis 1.41",
+    "fact": "Lawrence was a Roman deacon.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0275",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was bishop of Smyrna and a disciple of the apostolic generation?",
+    "answers": [
+      "Polycarp"
+    ],
+    "source": "Irenaeus, Against Heresies 3.3.4",
+    "fact": "His martyrdom is recorded in an early Christian account.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0276",
+    "category": "Ancient Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which bishop of Carthage wrote On the Unity of the Catholic Church?",
+    "answers": [
+      "Cyprian"
+    ],
+    "source": "Cyprian, De unitate ecclesiae",
+    "fact": "Cyprian was martyred in 258.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0277",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which desert father is the subject of a biography by Athanasius?",
+    "answers": [
+      "Anthony the Great",
+      "Anthony of Egypt",
+      "Anthony of the Desert"
+    ],
+    "source": "Athanasius, Life of Anthony",
+    "fact": "The biography influenced Christian monasticism.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0278",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which English archbishop was murdered in Canterbury Cathedral in 1170?",
+    "answers": [
+      "Thomas Becket",
+      "Thomas of Canterbury"
+    ],
+    "source": "General Roman Calendar, 29 December",
+    "fact": "His shrine became a major pilgrimage destination.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0279",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint of Hungary is associated with the miracle of roses and was a landgravine of Thuringia?",
+    "answers": [
+      "Elizabeth of Hungary",
+      "Elizabeth of Thuringia"
+    ],
+    "source": "General Roman Calendar, 17 November",
+    "fact": "She devoted herself to caring for the poor.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0280",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint founded the Carthusian order?",
+    "answers": [
+      "Bruno",
+      "Bruno of Cologne"
+    ],
+    "source": "Carthusian Order, history",
+    "fact": "The first community settled at Chartreuse in 1084.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0281",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Oratory in Rome?",
+    "answers": [
+      "Philip Neri"
+    ],
+    "source": "General Roman Calendar, 26 May",
+    "fact": "He encouraged prayer, fellowship and spiritual formation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0282",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was executed in 1535 after refusing to recognise Henry VIII's ecclesiastical supremacy and had served as Lord Chancellor?",
+    "answers": [
+      "Thomas More"
+    ],
+    "source": "General Roman Calendar, 22 June",
+    "fact": "He wrote Utopia.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0283",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint offered his life in place of another prisoner at Auschwitz?",
+    "answers": [
+      "Maximilian Kolbe"
+    ],
+    "source": "John Paul II, canonisation homily, 10 October 1982",
+    "fact": "He was a Conventual Franciscan.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0284",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was born Francesco Forgione?",
+    "answers": [
+      "Padre Pio",
+      "Pio of Pietrelcina"
+    ],
+    "source": "Holy See, biography of Pio of Pietrelcina",
+    "fact": "He was a Capuchin friar.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0285",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint witnessed the Lourdes apparitions in 1858?",
+    "answers": [
+      "Bernadette Soubirous",
+      "Bernadette"
+    ],
+    "source": "Sanctuary of Lourdes, history",
+    "fact": "She later entered religious life at Nevers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0286",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Marian title is associated with the apparition to Juan Diego?",
+    "answers": [
+      "Our Lady of Guadalupe",
+      "Virgin of Guadalupe"
+    ],
+    "source": "General Roman Calendar, 12 December",
+    "fact": "The shrine is in Mexico City.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0287",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope proclaimed Mary Mother of the Church during Vatican II?",
+    "answers": [
+      "Paul VI"
+    ],
+    "source": "Paul VI, address closing the third session, 21 November 1964",
+    "fact": "The title expresses Mary's relationship to Christ's faithful.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0288",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope was born Angelo Giuseppe Roncalli?",
+    "answers": [
+      "John XXIII"
+    ],
+    "source": "Holy See, biography of John XXIII",
+    "fact": "He was elected in 1958.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0289",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope was born Giovanni Battista Montini?",
+    "answers": [
+      "Paul VI"
+    ],
+    "source": "Holy See, biography of Paul VI",
+    "fact": "He continued the Second Vatican Council.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0290",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope promulgated the bull Unam Sanctam in 1302?",
+    "answers": [
+      "Boniface VIII"
+    ],
+    "source": "Unam Sanctam (1302)",
+    "fact": "The bull concerns ecclesiastical authority.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0291",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "In which city was the Council of Trent principally held?",
+    "answers": [
+      "Trent",
+      "Trento"
+    ],
+    "source": "Council of Trent, session records",
+    "fact": "The council met intermittently between 1545 and 1563.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0292",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which emperor issued the Edict of Thessalonica in 380 alongside Gratian and Valentinian II?",
+    "answers": [
+      "Theodosius I",
+      "Theodosius the Great"
+    ],
+    "source": "Codex Theodosianus 16.1.2",
+    "fact": "The edict endorsed Nicene Christianity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0293",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which council in 1215 issued the constitution Firmiter credimus?",
+    "answers": [
+      "Fourth Lateran Council",
+      "Lateran IV"
+    ],
+    "source": "Fourth Lateran Council, constitution 1",
+    "fact": "It includes a profession of faith.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0294",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the prayer beginning Soul of Christ, sanctify me?",
+    "answers": [
+      "Anima Christi"
+    ],
+    "source": "Compendium of the Catechism, Appendix A",
+    "fact": "It is traditionally used after Communion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0295",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the Latin title of the hymn beginning Sing, my tongue, the Saviour's glory, used at Benediction?",
+    "answers": [
+      "Pange Lingua",
+      "Pange lingua gloriosi corporis mysterium"
+    ],
+    "source": "Roman Missal, Holy Thursday",
+    "fact": "Its final stanzas form the Tantum Ergo.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0296",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor is traditionally known as the Angelic Doctor?",
+    "answers": [
+      "Thomas Aquinas"
+    ],
+    "source": "Leo XIII, Aeterni Patris",
+    "fact": "His works integrate philosophy and theology.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0297",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote the theological work De fide orthodoxa?",
+    "answers": [
+      "John of Damascus",
+      "John Damascene"
+    ],
+    "source": "John of Damascus, Exposition of the Orthodox Faith",
+    "fact": "He defended the veneration of sacred images.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0298",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the evening Mass celebrated on Holy Thursday?",
+    "answers": [
+      "Mass of the Lord's Supper",
+      "Evening Mass of the Lord's Supper"
+    ],
+    "source": "Roman Missal, Holy Thursday",
+    "fact": "It begins the Paschal Triduum.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0299",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast is celebrated on 2 February?",
+    "answers": [
+      "Presentation of the Lord",
+      "Candlemas"
+    ],
+    "source": "General Roman Calendar, 2 February",
+    "fact": "The liturgy traditionally includes a blessing of candles.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0300",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the virtue that disposes practical reason to discern our true good and choose the right means?",
+    "answers": [
+      "Prudence"
+    ],
+    "source": "CCC 1806",
+    "fact": "It guides the other moral virtues.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0301",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for an offence against reason, truth and right conscience?",
+    "answers": [
+      "Sin"
+    ],
+    "source": "CCC 1849",
+    "fact": "Sin is an offence against God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0302",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the container used to reserve consecrated hosts?",
+    "answers": [
+      "Ciborium"
+    ],
+    "source": "General Instruction of the Roman Missal 327",
+    "fact": "A ciborium is a sacred vessel.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0303",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the stand from which Scripture is proclaimed at Mass?",
+    "answers": [
+      "Ambo"
+    ],
+    "source": "General Instruction of the Roman Missal 309",
+    "fact": "The ambo is reserved principally for proclamation of the word.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0304",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which woman hid the Israelite spies in Jericho?",
+    "answers": [
+      "Rahab"
+    ],
+    "source": "Joshua 2:1–6",
+    "fact": "She hid them under stalks of flax.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0305",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which son of David rebelled against him and was caught by his head in a tree?",
+    "answers": [
+      "Absalom"
+    ],
+    "source": "2 Samuel 18:9",
+    "fact": "He was riding a mule.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0306",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What was the name of the place where Jesus prayed before his arrest in Matthew?",
+    "answers": [
+      "Gethsemane"
+    ],
+    "source": "Matthew 26:36",
+    "fact": "Jesus took Peter and the sons of Zebedee with him.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0307",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Gospel contains the parable of the rich man and Lazarus?",
+    "answers": [
+      "Luke"
+    ],
+    "source": "Luke 16:19–31",
+    "fact": "The parable contrasts their earthly and postmortem circumstances.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0308",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which married couple died after lying about the proceeds of a sale?",
+    "answers": [
+      "Ananias and Sapphira",
+      "Sapphira and Ananias"
+    ],
+    "source": "Acts 5:1–11",
+    "fact": "Peter confronted their deception.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0309",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle was killed by the sword on Herod's orders in Acts 12?",
+    "answers": [
+      "James son of Zebedee",
+      "James the Greater",
+      "James"
+    ],
+    "source": "Acts 12:2",
+    "fact": "He was the brother of John.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0310",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three children of Adam and Eve explicitly named in Genesis 4.",
+    "answers": [
+      "Cain, Abel, Seth"
+    ],
+    "components": [
+      [
+        "Cain"
+      ],
+      [
+        "Abel"
+      ],
+      [
+        "Seth"
+      ]
+    ],
+    "source": "Genesis 4:1–2,25",
+    "fact": "Seth was born after Abel's death.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0311",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three women identified by name in Luke 8:2–3 as accompanying Jesus.",
+    "answers": [
+      "Mary Magdalene, Joanna, Susanna"
+    ],
+    "components": [
+      [
+        "Mary Magdalene"
+      ],
+      [
+        "Joanna"
+      ],
+      [
+        "Susanna"
+      ]
+    ],
+    "source": "Luke 8:2–3",
+    "fact": "They supported the ministry from their resources.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0312",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three senders named in the opening verse of First Thessalonians.",
+    "answers": [
+      "Paul, Silvanus, Timothy"
+    ],
+    "components": [
+      [
+        "Paul"
+      ],
+      [
+        "Silvanus"
+      ],
+      [
+        "Timothy"
+      ]
+    ],
+    "source": "1 Thessalonians 1:1",
+    "fact": "Silvanus is also known as Silas.",
+    "points": 3,
+    "verification": "reference_pending"
   }
 ]
