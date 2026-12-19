@@ -9,7 +9,9 @@
     "fact": "Matthew places the birth in Bethlehem of Judea.",
     "points": 1,
     "id": "ct-0001",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -22,7 +24,9 @@
     "fact": "The Spirit descends like a dove at the baptism.",
     "points": 1,
     "id": "ct-0002",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -34,7 +38,9 @@
     "fact": "The ark was built according to instructions given to Noah.",
     "points": 1,
     "id": "ct-0003",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -46,7 +52,9 @@
     "fact": "Joshua was the son of Nun.",
     "points": 1,
     "id": "ct-0004",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Ancient Saints",
@@ -59,7 +67,9 @@
     "fact": "Stephen prayed for those who killed him.",
     "points": 1,
     "id": "ct-0005",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Ancient Saints",
@@ -72,7 +82,9 @@
     "fact": "The work addresses God in the form of a prayer.",
     "points": 1,
     "id": "ct-0006",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Modern Saints",
@@ -86,7 +98,9 @@
     "fact": "The book draws on her autobiographical manuscripts.",
     "points": 1,
     "id": "ct-0007",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Modern Saints",
@@ -99,7 +113,9 @@
     "fact": "The congregation was founded in 1950.",
     "points": 1,
     "id": "ct-0008",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Popes & Papacy",
@@ -112,7 +128,9 @@
     "fact": "He was elected in 1978.",
     "points": 1,
     "id": "ct-0009",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -125,7 +143,9 @@
     "fact": "The sacraments encompass Christian initiation, healing and service.",
     "points": 1,
     "id": "ct-0010",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Marian Devotion",
@@ -138,7 +158,9 @@
     "fact": "Its opening draws on Gabriel’s greeting in Luke.",
     "points": 1,
     "id": "ct-0011",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -151,7 +173,9 @@
     "fact": "Charity is also translated as love.",
     "points": 3,
     "id": "ct-0012",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Gospels",
@@ -163,7 +187,9 @@
     "fact": "Jesus led these three up a high mountain.",
     "points": 3,
     "id": "ct-0013",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Old Testament",
@@ -175,7 +201,9 @@
     "fact": "Their Hebrew names were Hananiah, Mishael and Azariah.",
     "points": 3,
     "id": "ct-0014",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Gospels",
@@ -187,7 +215,9 @@
     "fact": "The first sign in John's Gospel takes place at a wedding.",
     "points": 1,
     "id": "ct-0015",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -199,7 +229,9 @@
     "fact": "He was a chief tax collector in Jericho.",
     "points": 1,
     "id": "ct-0016",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -211,7 +243,9 @@
     "fact": "He placed Jesus in his own new tomb.",
     "points": 1,
     "id": "ct-0017",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -223,7 +257,9 @@
     "fact": "His name is explained as son of Timaeus.",
     "points": 1,
     "id": "ct-0018",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -235,7 +271,9 @@
     "fact": "Didymus means twin.",
     "points": 1,
     "id": "ct-0019",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -248,7 +286,9 @@
     "fact": "He was a priest of the division of Abijah.",
     "points": 1,
     "id": "ct-0020",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -261,7 +301,9 @@
     "fact": "Jesus described Mary's choice as the better part.",
     "points": 1,
     "id": "ct-0021",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -273,7 +315,9 @@
     "fact": "John alone names the servant.",
     "points": 1,
     "id": "ct-0022",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Gospels",
@@ -285,7 +329,9 @@
     "fact": "Joseph was warned in a dream.",
     "points": 1,
     "id": "ct-0023",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -297,7 +343,9 @@
     "fact": "The dreams foretold years of plenty and famine.",
     "points": 1,
     "id": "ct-0024",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -310,7 +358,9 @@
     "fact": "She dedicated Samuel to the Lord.",
     "points": 1,
     "id": "ct-0025",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -322,7 +372,9 @@
     "fact": "Nathan told David a parable about a lamb.",
     "points": 1,
     "id": "ct-0026",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -335,7 +387,9 @@
     "fact": "Elisha asked for a double portion of Elijah's spirit.",
     "points": 1,
     "id": "ct-0027",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -347,7 +401,9 @@
     "fact": "The men carried trumpets and jars.",
     "points": 1,
     "id": "ct-0028",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -360,7 +416,9 @@
     "fact": "Ruth accompanied her to Bethlehem.",
     "points": 1,
     "id": "ct-0029",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -373,7 +431,9 @@
     "fact": "Their marriage forms part of the prophetic narrative.",
     "points": 1,
     "id": "ct-0030",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Old Testament",
@@ -385,7 +445,9 @@
     "fact": "He asked for wisdom to govern his people.",
     "points": 1,
     "id": "ct-0031",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Acts & Epistles",
@@ -397,7 +459,9 @@
     "fact": "The apostles cast lots after praying.",
     "points": 1,
     "id": "ct-0032",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Acts & Epistles",
@@ -409,7 +473,9 @@
     "fact": "She offered hospitality to Paul and his companions.",
     "points": 1,
     "id": "ct-0033",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Acts & Epistles",
@@ -421,7 +487,9 @@
     "fact": "Paul went down to him and the gathering continued.",
     "points": 1,
     "id": "ct-0034",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Acts & Epistles",
@@ -433,7 +501,9 @@
     "fact": "The islanders showed the survivors hospitality.",
     "points": 1,
     "id": "ct-0035",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Acts & Epistles",
@@ -445,7 +515,9 @@
     "fact": "Paul appealed to him on behalf of Onesimus.",
     "points": 1,
     "id": "ct-0036",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Acts & Epistles",
@@ -458,7 +530,9 @@
     "fact": "Apollos was an eloquent speaker from Alexandria.",
     "points": 1,
     "id": "ct-0037",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Acts & Epistles",
@@ -470,7 +544,9 @@
     "fact": "The letter compares faith without works to a body without spirit.",
     "points": 1,
     "id": "ct-0038",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Acts & Epistles",
@@ -484,7 +560,9 @@
     "fact": "Paul stayed and worked with Aquila and Priscilla.",
     "points": 1,
     "id": "ct-0039",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -496,7 +574,9 @@
     "fact": "The appearances of bread and wine remain.",
     "points": 1,
     "id": "ct-0040",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -509,7 +589,9 @@
     "fact": "They are prudence, justice, fortitude and temperance.",
     "points": 1,
     "id": "ct-0041",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -521,7 +603,9 @@
     "fact": "It is distinct from the punishment of the damned.",
     "points": 1,
     "id": "ct-0042",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -533,7 +617,9 @@
     "fact": "Justice is one of the cardinal virtues.",
     "points": 1,
     "id": "ct-0043",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -546,7 +632,9 @@
     "fact": "Fortitude is a cardinal virtue.",
     "points": 1,
     "id": "ct-0044",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -558,7 +646,9 @@
     "fact": "Temperance provides balance in the use of created goods.",
     "points": 1,
     "id": "ct-0045",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Marian Devotion",
@@ -570,7 +660,9 @@
     "fact": "It concerns Mary's preservation from original sin.",
     "points": 1,
     "id": "ct-0046",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Marian Devotion",
@@ -582,7 +674,9 @@
     "fact": "It concerns Mary's being taken body and soul into heavenly glory.",
     "points": 1,
     "id": "ct-0047",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Marian Devotion",
@@ -595,7 +689,9 @@
     "fact": "The title expresses the identity of Mary's Son.",
     "points": 1,
     "id": "ct-0048",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Marian Devotion",
@@ -607,7 +703,9 @@
     "fact": "Mary speaks these words during the Visitation.",
     "points": 1,
     "id": "ct-0049",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Marian Devotion",
@@ -619,7 +717,9 @@
     "fact": "The Annunciation takes place in Nazareth.",
     "points": 1,
     "id": "ct-0050",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Marian Devotion",
@@ -631,7 +731,9 @@
     "fact": "The joyful mysteries begin with the angel's greeting.",
     "points": 1,
     "id": "ct-0051",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -643,7 +745,9 @@
     "fact": "Baptism is the basis of Christian life.",
     "points": 1,
     "id": "ct-0052",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -655,7 +759,9 @@
     "fact": "Confirmation strengthens the baptised with the Holy Spirit.",
     "points": 1,
     "id": "ct-0053",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -668,7 +774,9 @@
     "fact": "The three degrees belong to ordained ministry.",
     "points": 1,
     "id": "ct-0054",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -680,7 +788,9 @@
     "fact": "The Lectionary contains the appointed Scripture readings.",
     "points": 1,
     "id": "ct-0055",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -693,7 +803,9 @@
     "fact": "It is used for solemn exposition.",
     "points": 1,
     "id": "ct-0056",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -706,7 +818,9 @@
     "fact": "The hymn is sung or said on prescribed occasions.",
     "points": 1,
     "id": "ct-0057",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Ancient Saints",
@@ -719,7 +833,9 @@
     "fact": "His letters are early witnesses to Christian belief.",
     "points": 1,
     "id": "ct-0058",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Ancient Saints",
@@ -731,7 +847,9 @@
     "fact": "Jerome revised Latin biblical texts and translated many books from Hebrew.",
     "points": 1,
     "id": "ct-0059",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Ancient Saints",
@@ -744,7 +862,9 @@
     "fact": "The work discusses the Word becoming human.",
     "points": 1,
     "id": "ct-0060",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Ancient Saints",
@@ -757,7 +877,9 @@
     "fact": "The Rule shaped Western monasticism.",
     "points": 1,
     "id": "ct-0061",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Ancient Saints",
@@ -769,7 +891,9 @@
     "fact": "Augustine describes her final days at Ostia.",
     "points": 1,
     "id": "ct-0062",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Medieval Saints",
@@ -782,7 +906,9 @@
     "fact": "The order is commonly called the Dominicans.",
     "points": 1,
     "id": "ct-0063",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Medieval Saints",
@@ -795,7 +921,9 @@
     "fact": "Clare followed a life of evangelical poverty.",
     "points": 1,
     "id": "ct-0064",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Medieval Saints",
@@ -807,7 +935,9 @@
     "fact": "The work is structured as a dialogue with God.",
     "points": 1,
     "id": "ct-0065",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Medieval Saints",
@@ -820,7 +950,9 @@
     "fact": "Poverello means little poor man.",
     "points": 1,
     "id": "ct-0066",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Medieval Saints",
@@ -833,7 +965,9 @@
     "fact": "The work records and interprets visions.",
     "points": 1,
     "id": "ct-0067",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Modern Saints",
@@ -845,7 +979,9 @@
     "fact": "It addresses holiness in ordinary life.",
     "points": 1,
     "id": "ct-0068",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Modern Saints",
@@ -858,7 +994,9 @@
     "fact": "The work uses the image of a castle with many dwelling places.",
     "points": 1,
     "id": "ct-0069",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Modern Saints",
@@ -870,7 +1008,9 @@
     "fact": "The Jesuits received papal approval in 1540.",
     "points": 1,
     "id": "ct-0070",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Modern Saints",
@@ -882,7 +1022,9 @@
     "fact": "The text guides prayer and discernment.",
     "points": 1,
     "id": "ct-0071",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Modern Saints",
@@ -894,7 +1036,9 @@
     "fact": "The work explores purification and union with God.",
     "points": 1,
     "id": "ct-0072",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Popes & Papacy",
@@ -907,7 +1051,9 @@
     "fact": "The encyclical addresses the condition of workers.",
     "points": 1,
     "id": "ct-0073",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Popes & Papacy",
@@ -920,7 +1066,9 @@
     "fact": "The encyclical addresses the regulation of birth.",
     "points": 1,
     "id": "ct-0074",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Popes & Papacy",
@@ -933,7 +1081,9 @@
     "fact": "He delivered the opening address.",
     "points": 1,
     "id": "ct-0075",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Popes & Papacy",
@@ -946,7 +1096,9 @@
     "fact": "The apostolic constitution accompanied its publication.",
     "points": 1,
     "id": "ct-0076",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Popes & Papacy",
@@ -959,7 +1111,9 @@
     "fact": "Its title means God is love.",
     "points": 1,
     "id": "ct-0077",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Church History",
@@ -972,7 +1126,9 @@
     "fact": "The decree addresses grace and justification.",
     "points": 1,
     "id": "ct-0078",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Church History",
@@ -986,7 +1142,9 @@
     "fact": "The council affirmed the Son's consubstantiality with the Father.",
     "points": 1,
     "id": "ct-0079",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Church History",
@@ -999,7 +1157,9 @@
     "fact": "The controversy concerned the unity of Christ's person.",
     "points": 1,
     "id": "ct-0080",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Church History",
@@ -1012,7 +1172,9 @@
     "fact": "The definition affirms Christ's full divinity and humanity.",
     "points": 1,
     "id": "ct-0081",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Church History",
@@ -1026,7 +1188,9 @@
     "fact": "The definition concerns ex cathedra teaching on faith or morals.",
     "points": 1,
     "id": "ct-0082",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Prayers & Traditions",
@@ -1040,7 +1204,9 @@
     "fact": "Jesus teaches this prayer in the Sermon on the Mount.",
     "points": 1,
     "id": "ct-0083",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Prayers & Traditions",
@@ -1053,7 +1219,9 @@
     "fact": "Simeon speaks after seeing the infant Jesus.",
     "points": 1,
     "id": "ct-0084",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Prayers & Traditions",
@@ -1066,7 +1234,9 @@
     "fact": "Zechariah speaks after the birth of John.",
     "points": 1,
     "id": "ct-0085",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Prayers & Traditions",
@@ -1078,7 +1248,9 @@
     "fact": "It is one of the traditional Marian antiphons.",
     "points": 1,
     "id": "ct-0086",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Doctors of the Church",
@@ -1091,7 +1263,9 @@
     "fact": "The work is organised into questions and articles.",
     "points": 1,
     "id": "ct-0087",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Doctors of the Church",
@@ -1103,7 +1277,9 @@
     "fact": "He was minister general of the Franciscans.",
     "points": 1,
     "id": "ct-0088",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Doctors of the Church",
@@ -1116,7 +1292,9 @@
     "fact": "The work is an extensive commentary on Job.",
     "points": 1,
     "id": "ct-0089",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Doctors of the Church",
@@ -1129,7 +1307,9 @@
     "fact": "The work defends the glory of the Holy Spirit.",
     "points": 1,
     "id": "ct-0090",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Doctors of the Church",
@@ -1142,7 +1322,9 @@
     "fact": "It includes his famous argument concerning God's existence.",
     "points": 1,
     "id": "ct-0091",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Liturgical Calendar",
@@ -1154,7 +1336,9 @@
     "fact": "Advent prepares for Christmas and Christ's return.",
     "points": 1,
     "id": "ct-0092",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Liturgical Calendar",
@@ -1167,7 +1351,9 @@
     "fact": "Its entrance antiphon begins with Rejoice.",
     "points": 1,
     "id": "ct-0093",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "category": "Liturgical Calendar",
@@ -1180,7 +1366,9 @@
     "fact": "Its entrance antiphon calls Jerusalem to rejoice.",
     "points": 1,
     "id": "ct-0094",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "category": "Liturgical Calendar",
@@ -1193,7 +1381,9 @@
     "fact": "It honours all the saints.",
     "points": 1,
     "id": "ct-0095",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Liturgical Calendar",
@@ -1207,7 +1397,9 @@
     "fact": "The Church prays for the faithful departed.",
     "points": 1,
     "id": "ct-0096",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "category": "Catechism",
@@ -1233,7 +1425,9 @@
     "fact": "The cardinal virtues are the hinges of moral life.",
     "points": 3,
     "id": "ct-0097",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Gospels",
@@ -1256,7 +1450,9 @@
     "fact": "Matthew does not specify the number of Magi.",
     "points": 3,
     "id": "ct-0098",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Old Testament",
@@ -1279,7 +1475,9 @@
     "fact": "God identifies himself as the God of these patriarchs.",
     "points": 3,
     "id": "ct-0099",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Acts & Epistles",
@@ -1302,7 +1500,9 @@
     "fact": "Paul calls love the greatest.",
     "points": 3,
     "id": "ct-0100",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -1325,7 +1525,9 @@
     "fact": "These lay the foundations of Christian life.",
     "points": 3,
     "id": "ct-0101",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -1348,7 +1550,9 @@
     "fact": "These correspond to bishops, priests and deacons.",
     "points": 3,
     "id": "ct-0102",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Gospels",
@@ -1371,7 +1575,9 @@
     "fact": "Peter proposes one tent for each.",
     "points": 3,
     "id": "ct-0103",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Old Testament",
@@ -1394,7 +1600,9 @@
     "fact": "All three are named before the flood narrative.",
     "points": 3,
     "id": "ct-0104",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Gospels",
@@ -1417,7 +1625,9 @@
     "fact": "They came to anoint Jesus.",
     "points": 3,
     "id": "ct-0105",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "category": "Catechism",
@@ -1440,7 +1650,9 @@
     "fact": "All three conditions must be present.",
     "points": 3,
     "id": "ct-0106",
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "id": "ct-0107",
@@ -1454,7 +1666,9 @@
     "source": "John 5:2–9",
     "fact": "The pool had five porticoes.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0108",
@@ -1466,7 +1680,9 @@
     "source": "Luke 24:13–35",
     "fact": "They recognised him in the breaking of bread.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0109",
@@ -1478,7 +1694,9 @@
     "source": "Luke 24:18",
     "fact": "The other disciple is not named.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0110",
@@ -1491,7 +1709,9 @@
     "source": "Luke 4:16–21",
     "fact": "Jesus declares the passage fulfilled.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0111",
@@ -1503,7 +1723,9 @@
     "source": "Mark 5:22–43",
     "fact": "Jesus addresses the girl with the words Talitha koum.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0112",
@@ -1516,7 +1738,9 @@
     "source": "Matthew 14:20",
     "fact": "The disciples gathered the leftovers.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0113",
@@ -1528,7 +1752,9 @@
     "source": "Luke 10:25–37",
     "fact": "Jesus tells it in response to a question about one's neighbour.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0114",
@@ -1540,7 +1766,9 @@
     "source": "Matthew 20:1–16",
     "fact": "The landowner pays each worker a denarius.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0115",
@@ -1553,7 +1781,9 @@
     "source": "John 19:12–16",
     "fact": "Pilate handed Jesus over to be crucified.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0116",
@@ -1565,7 +1795,9 @@
     "source": "John 14:8–9",
     "fact": "Jesus responds that seeing him is seeing the Father.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0117",
@@ -1578,7 +1810,9 @@
     "source": "Genesis 14:18–20",
     "fact": "He was king of Salem.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0118",
@@ -1591,7 +1825,9 @@
     "source": "Ezekiel 37:1–14",
     "fact": "The vision concerns the restoration of Israel.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0119",
@@ -1604,7 +1840,9 @@
     "source": "Jonah 3:1–3",
     "fact": "The city responded to his preaching.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0120",
@@ -1616,7 +1854,9 @@
     "source": "2 Kings 5:1–14",
     "fact": "Elisha told him to wash seven times.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0121",
@@ -1628,7 +1868,9 @@
     "source": "Judith 13",
     "fact": "She returned to Bethulia after the deed.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0122",
@@ -1640,7 +1882,9 @@
     "source": "Tobit 12:15",
     "fact": "Raphael reveals his identity near the end of the book.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0123",
@@ -1653,7 +1897,9 @@
     "source": "1 Samuel 16:1–13",
     "fact": "Samuel anointed David among Jesse's sons.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0124",
@@ -1666,7 +1912,9 @@
     "source": "1 Kings 18",
     "fact": "The contest concerned the worship of the Lord.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0125",
@@ -1678,7 +1926,9 @@
     "source": "Genesis 12:5",
     "fact": "Lot travelled with Abram.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0126",
@@ -1691,7 +1941,9 @@
     "source": "Ezra 1:1–4",
     "fact": "His proclamation allowed exiles to return.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0127",
@@ -1703,7 +1955,9 @@
     "source": "Acts 10",
     "fact": "Peter visited his household in Caesarea.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0128",
@@ -1716,7 +1970,9 @@
     "source": "Acts 9:36–42",
     "fact": "Her Greek name was Dorcas.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0129",
@@ -1728,7 +1984,9 @@
     "source": "Acts 9:10–18",
     "fact": "He laid hands on Saul.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0130",
@@ -1740,7 +1998,9 @@
     "source": "Acts 13:2–4",
     "fact": "The Holy Spirit set them apart for the work.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0131",
@@ -1752,7 +2012,9 @@
     "source": "Ephesians 6:10–17",
     "fact": "The imagery includes the shield of faith.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0132",
@@ -1764,7 +2026,9 @@
     "source": "Hebrews 5:5–10",
     "fact": "The letter develops Christ's priesthood.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0133",
@@ -1776,7 +2040,9 @@
     "source": "Revelation 3:14–22",
     "fact": "The message calls it to repentance.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0134",
@@ -1788,7 +2054,9 @@
     "source": "Revelation 1:9",
     "fact": "John says he was there because of God's word and testimony to Jesus.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0135",
@@ -1802,7 +2070,9 @@
     "source": "Eusebius, Life of Constantine III",
     "fact": "The council took place in 325.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0136",
@@ -1816,7 +2086,9 @@
     "source": "Council of Chalcedon, Acts",
     "fact": "The Tome addresses Christ's two natures.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0137",
@@ -1830,7 +2102,9 @@
     "source": "Sacrosanctum Concilium, 1963",
     "fact": "It concerns the sacred liturgy.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0138",
@@ -1844,7 +2118,9 @@
     "source": "Unitatis Redintegratio, 1964",
     "fact": "The decree concerns ecumenism.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0139",
@@ -1857,7 +2133,9 @@
     "source": "Sacrae Disciplinae Leges, 1983",
     "fact": "The code governs the Latin Church.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0140",
@@ -1869,7 +2147,9 @@
     "source": "CCC 1814",
     "fact": "Faith is a theological virtue.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0141",
@@ -1881,7 +2161,9 @@
     "source": "CCC 1817",
     "fact": "Hope relies on Christ's promises.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0142",
@@ -1894,7 +2176,9 @@
     "source": "CCC 1822",
     "fact": "Charity is a theological virtue.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0143",
@@ -1906,7 +2190,9 @@
     "source": "CCC 2121",
     "fact": "The term derives from Simon Magus.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0144",
@@ -1918,7 +2204,9 @@
     "source": "CCC 2113",
     "fact": "Idolatry is contrary to the first commandment.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0145",
@@ -1930,7 +2218,9 @@
     "source": "CCC 1033",
     "fact": "The Catechism describes this as the consequence of dying in mortal sin without repentance.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0146",
@@ -1942,7 +2232,9 @@
     "source": "CCC 1996",
     "fact": "Grace is God's free gift.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0147",
@@ -1954,7 +2246,9 @@
     "source": "CCC 946–962",
     "fact": "The expression also refers to communion in holy things.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0148",
@@ -1967,7 +2261,9 @@
     "source": "Universal Norms on the Liturgical Year and Calendar 22",
     "fact": "The Easter season lasts fifty days.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0149",
@@ -1980,7 +2276,9 @@
     "source": "General Roman Calendar, March 25",
     "fact": "It commemorates the angel's announcement to Mary.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0150",
@@ -1993,7 +2291,9 @@
     "source": "General Roman Calendar, June 24",
     "fact": "John's birth is celebrated as a solemnity.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0151",
@@ -2006,7 +2306,9 @@
     "source": "General Roman Calendar, June 29",
     "fact": "The apostles share this celebration.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0152",
@@ -2019,7 +2321,9 @@
     "source": "General Roman Calendar, August 6",
     "fact": "It commemorates Christ's manifestation in glory.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0153",
@@ -2032,7 +2336,9 @@
     "source": "General Roman Calendar, September 14",
     "fact": "It honours the cross of Christ.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0154",
@@ -2044,7 +2350,9 @@
     "source": "Laudato Si, 2015",
     "fact": "It concerns care for our common home.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0155",
@@ -2057,7 +2365,9 @@
     "source": "Spe Salvi, 2007",
     "fact": "The title refers to salvation in hope.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0156",
@@ -2070,7 +2380,9 @@
     "source": "Evangelium Vitae, 1995",
     "fact": "It concerns the value and inviolability of human life.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0157",
@@ -2083,7 +2395,9 @@
     "source": "Mystici Corporis Christi, 1943",
     "fact": "It concerns the Church as Christ's mystical body.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0158",
@@ -2096,7 +2410,9 @@
     "source": "Quadragesimo Anno, 1931",
     "fact": "It appeared forty years after Rerum Novarum.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0159",
@@ -2109,7 +2425,9 @@
     "source": "Teresa of Avila, Way of Perfection",
     "fact": "It was written for her Carmelite sisters.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0160",
@@ -2122,7 +2440,9 @@
     "source": "Louis de Montfort, True Devotion to Mary",
     "fact": "The work presents Marian consecration.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0161",
@@ -2135,7 +2455,9 @@
     "source": "Newman, Apologia Pro Vita Sua",
     "fact": "The book recounts his religious development.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0162",
@@ -2147,7 +2469,9 @@
     "source": "John of the Cross, Living Flame of Love",
     "fact": "It explores transforming union with God.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0163",
@@ -2159,7 +2483,9 @@
     "source": "Liturgy of the Hours, Veni Creator Spiritus",
     "fact": "The hymn invokes the Holy Spirit.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0164",
@@ -2171,7 +2497,9 @@
     "source": "Roman Missal, Pentecost",
     "fact": "It invokes the Holy Spirit.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0165",
@@ -2184,7 +2512,9 @@
     "source": "Traditional Catholic prayers",
     "fact": "It asks for the guardian angel's protection.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "easy",
+    "type": "standard"
   },
   {
     "id": "ct-0166",
@@ -2197,7 +2527,9 @@
     "source": "Liturgy of the Hours, Marian antiphons",
     "fact": "It is associated with Eastertide.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "medium",
+    "type": "standard"
   },
   {
     "id": "ct-0167",
@@ -2209,7 +2541,9 @@
     "source": "Roman Missal, Our Lady of Sorrows sequence",
     "fact": "It meditates on Mary's sorrow at the cross.",
     "points": 1,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "standard"
   },
   {
     "id": "ct-0168",
@@ -2232,7 +2566,9 @@
     "source": "Job 42:14",
     "fact": "The daughters are named in the final chapter.",
     "points": 3,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "id": "ct-0169",
@@ -2255,7 +2591,9 @@
     "source": "Matthew 4:1–11",
     "fact": "Jesus responds to each with Scripture.",
     "points": 3,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "id": "ct-0170",
@@ -2278,7 +2616,9 @@
     "source": "CCC 2699",
     "fact": "The Catechism describes these three expressions.",
     "points": 3,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "id": "ct-0171",
@@ -2301,7 +2641,9 @@
     "source": "Galatians 2:9",
     "fact": "Cephas is Peter.",
     "points": 3,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "id": "ct-0172",
@@ -2324,7 +2666,9 @@
     "source": "Roman Missal, Chrism Mass",
     "fact": "The oils serve different sacramental purposes.",
     "points": 3,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "id": "ct-0173",
@@ -2347,7 +2691,9 @@
     "source": "John 19:20",
     "fact": "The inscription identified Jesus as king of the Jews.",
     "points": 3,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "id": "ct-0174",
@@ -2370,7 +2716,9 @@
     "source": "Job 2:11",
     "fact": "They initially sat with Job in silence.",
     "points": 3,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   },
   {
     "id": "ct-0175",
@@ -2393,6 +2741,8 @@
     "source": "CCC 1750",
     "fact": "All three are relevant to moral evaluation.",
     "points": 3,
-    "verification": "reference_pending"
+    "verification": "reference_pending",
+    "difficulty": "hard",
+    "type": "brainbuster"
   }
 ]
