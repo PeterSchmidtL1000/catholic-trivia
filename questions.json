@@ -10705,5 +10705,139 @@
     "fact": "The words express the priority of conscience and fidelity to God.",
     "points": 1,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0711",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "St John Paul II wrote: “Faith and ______ are like two ______ on which the human spirit rises to the contemplation of ______.” Fill in the three blanks.",
+    "answers": [
+      "reason; wings; truth"
+    ],
+    "components": [
+      [
+        "reason"
+      ],
+      [
+        "wings"
+      ],
+      [
+        "truth"
+      ]
+    ],
+    "source": "John Paul II, Fides et Ratio, opening sentence (1998)",
+    "fact": "The encyclical explores how philosophical reasoning and divine revelation complement one another in the search for truth. Its opening image presents faith and reason as working together rather than competing.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0712",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "St Paul wrote: “And now there remain ______, ______, and ______, these three: but the greatest of these is charity.” Fill in the three blanks.",
+    "answers": [
+      "faith; hope; charity"
+    ],
+    "components": [
+      [
+        "faith"
+      ],
+      [
+        "hope"
+      ],
+      [
+        "charity",
+        "love"
+      ]
+    ],
+    "source": "1 Corinthians 13:13, Douay-Rheims",
+    "fact": "Paul's celebrated chapter on charity appears between discussions of spiritual gifts. He presents love as indispensable to the Christian life, even when someone possesses extraordinary gifts.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0713",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "St Augustine wrote, in a traditional English translation: “Thou hast made us for ______, and our ______ is restless until it ______ in thee.” Fill in the three blanks.",
+    "answers": [
+      "thyself; heart; rests"
+    ],
+    "components": [
+      [
+        "thyself",
+        "yourself"
+      ],
+      [
+        "heart",
+        "hearts"
+      ],
+      [
+        "rests",
+        "rest"
+      ]
+    ],
+    "source": "Augustine, Confessions 1.1, traditional English rendering",
+    "fact": "The opening of Confessions is addressed directly to God. Augustine's autobiography recounts his search for truth and his conversion, while also exploring memory, time and creation.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0714",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "St Teresa of Ávila wrote, in a common English rendering: “Let nothing ______ you, let nothing ______ you, all things are ______.” Fill in the three blanks.",
+    "answers": [
+      "disturb; frighten; passing"
+    ],
+    "components": [
+      [
+        "disturb",
+        "trouble"
+      ],
+      [
+        "frighten",
+        "alarm",
+        "afright"
+      ],
+      [
+        "passing",
+        "passing away",
+        "pass away"
+      ]
+    ],
+    "source": "Teresa of Ávila, Nada te turbe, opening lines, English rendering",
+    "fact": "The Spanish poem begins Nada te turbe, nada te espante, todo se pasa. It contrasts the changing circumstances of life with God's constancy and concludes that God alone suffices.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0715",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "St Peter said to Jesus: “Lord, to whom shall we ______? Thou hast the ______ of eternal ______.” Fill in the three blanks.",
+    "answers": [
+      "go; words; life"
+    ],
+    "components": [
+      [
+        "go"
+      ],
+      [
+        "words"
+      ],
+      [
+        "life"
+      ]
+    ],
+    "source": "John 6:68, Douay-Rheims",
+    "fact": "Peter makes this profession after many disciples leave Jesus following the Bread of Life discourse. The passage is particularly significant in Catholic reflection on the Eucharist.",
+    "points": 3,
+    "verification": "reference_pending"
   }
 ]
