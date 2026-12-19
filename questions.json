@@ -3655,5 +3655,555 @@
     "fact": "All belong to the one Church.",
     "points": 3,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0236",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which king of Judah found the book of the law during repairs to the temple?",
+    "answers": [
+      "Josiah"
+    ],
+    "source": "2 Kings 22:1–13",
+    "fact": "The discovery prompted a religious reform.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0237",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which priest found the book of the law during Josiah's reign?",
+    "answers": [
+      "Hilkiah"
+    ],
+    "source": "2 Kings 22:8",
+    "fact": "He gave the book to the secretary Shaphan.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0238",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which prophetess was consulted after the discovery of the book of the law under Josiah?",
+    "answers": [
+      "Huldah"
+    ],
+    "source": "2 Kings 22:14–20",
+    "fact": "She delivered a prophecy concerning Judah.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0239",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was the name of Moses' father-in-law in Exodus 3:1?",
+    "answers": [
+      "Jethro"
+    ],
+    "source": "Exodus 3:1",
+    "fact": "Moses tended his flock near Horeb.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0240",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which king consulted the medium at Endor?",
+    "answers": [
+      "Saul"
+    ],
+    "source": "1 Samuel 28:7–19",
+    "fact": "He sought counsel before battle.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0241",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which prophet bought a field at Anathoth during the Babylonian siege?",
+    "answers": [
+      "Jeremiah"
+    ],
+    "source": "Jeremiah 32:6–15",
+    "fact": "The purchase symbolised hope for restoration.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0242",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was the name of Jeremiah's scribe?",
+    "answers": [
+      "Baruch"
+    ],
+    "source": "Jeremiah 36:4",
+    "fact": "He wrote Jeremiah's words on a scroll.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0243",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was the name of the prophetess who spoke about Jesus at his presentation?",
+    "answers": [
+      "Anna"
+    ],
+    "source": "Luke 2:36–38",
+    "fact": "She belonged to the tribe of Asher.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0244",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Roman emperor is named at the beginning of Luke's account of John the Baptist's ministry?",
+    "answers": [
+      "Tiberius"
+    ],
+    "source": "Luke 3:1",
+    "fact": "Luke dates the ministry to his fifteenth year.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0245",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was the name of Herod's steward whose wife Joanna followed Jesus?",
+    "answers": [
+      "Chuza"
+    ],
+    "source": "Luke 8:3",
+    "fact": "Joanna helped support Jesus' ministry.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0246",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which silversmith stirred up opposition to Paul in Ephesus?",
+    "answers": [
+      "Demetrius"
+    ],
+    "source": "Acts 19:24–29",
+    "fact": "His trade involved silver shrines of Artemis.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0247",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which governor succeeded Felix in Judea?",
+    "answers": [
+      "Porcius Festus",
+      "Festus"
+    ],
+    "source": "Acts 24:27",
+    "fact": "Paul subsequently appealed to Caesar.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0248",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was the name of the chief official of Malta who welcomed Paul?",
+    "answers": [
+      "Publius"
+    ],
+    "source": "Acts 28:7–8",
+    "fact": "Paul healed his father.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0249",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which magician opposed Paul and Barnabas on Cyprus?",
+    "answers": [
+      "Elymas",
+      "Bar-Jesus",
+      "Bar Jesus"
+    ],
+    "source": "Acts 13:6–12",
+    "fact": "He opposed their preaching before Sergius Paulus.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0250",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which woman is commended as a servant of the church at Cenchreae?",
+    "answers": [
+      "Phoebe",
+      "Phebe"
+    ],
+    "source": "Romans 16:1–2",
+    "fact": "Paul asks the Roman Christians to welcome her.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0251",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who does Paul say wrote down the Letter to the Romans?",
+    "answers": [
+      "Tertius"
+    ],
+    "source": "Romans 16:22",
+    "fact": "The scribe adds his own greeting.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0252",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which man did Paul leave sick at Miletus?",
+    "answers": [
+      "Trophimus"
+    ],
+    "source": "2 Timothy 4:20",
+    "fact": "He is mentioned in the letter's closing remarks.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0253",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which person is described as a beloved physician?",
+    "answers": [
+      "Luke"
+    ],
+    "source": "Colossians 4:14",
+    "fact": "He sends greetings alongside Demas.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0254",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What term describes the permanent disposition to live and act in keeping with God's call?",
+    "answers": [
+      "Sanctifying grace",
+      "Habitual grace"
+    ],
+    "source": "CCC 2000",
+    "fact": "The Catechism distinguishes habitual grace from actual graces.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0255",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What principle holds that a higher community should not interfere in the internal life of a lower community by depriving it of its functions?",
+    "answers": [
+      "Subsidiarity"
+    ],
+    "source": "CCC 1883",
+    "fact": "Higher communities should support lower ones when needed.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0256",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of the invocation of the Holy Spirit in the Eucharistic Prayer?",
+    "answers": [
+      "Epiclesis"
+    ],
+    "source": "CCC 1105, 1353",
+    "fact": "The Church asks the Father to send the Holy Spirit.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0257",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the liturgical term for the memorial of Christ's saving work in the Eucharistic Prayer?",
+    "answers": [
+      "Anamnesis"
+    ],
+    "source": "CCC 1354",
+    "fact": "It recalls Christ's Passion, Resurrection and glorious return.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0258",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the small plate traditionally used to hold the host at Mass?",
+    "answers": [
+      "Paten"
+    ],
+    "source": "General Instruction of the Roman Missal 327–331",
+    "fact": "Sacred vessels receive special care.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0259",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the cloth spread on the altar beneath the sacred vessels?",
+    "answers": [
+      "Corporal"
+    ],
+    "source": "General Instruction of the Roman Missal 73",
+    "fact": "It is placed on the altar during preparation of the gifts.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0260",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope promulgated the encyclical Pascendi Dominici Gregis?",
+    "answers": [
+      "Pius X",
+      "Saint Pius X"
+    ],
+    "source": "Pascendi Dominici Gregis (1907)",
+    "fact": "The encyclical addresses modernism.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0261",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Divino Afflante Spiritu?",
+    "answers": [
+      "Pius XII"
+    ],
+    "source": "Divino Afflante Spiritu (1943)",
+    "fact": "It encouraged biblical scholarship.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0262",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Pacem in Terris?",
+    "answers": [
+      "John XXIII",
+      "Saint John XXIII"
+    ],
+    "source": "Pacem in Terris (1963)",
+    "fact": "It addresses peace and human rights.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0263",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which council in 787 defended the veneration of sacred images?",
+    "answers": [
+      "Second Council of Nicaea",
+      "Nicaea II",
+      "Second Nicaea"
+    ],
+    "source": "Second Council of Nicaea (787); CCC 2131",
+    "fact": "It distinguished veneration from worship owed to God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0264",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which council issued the constitution Dei Filius?",
+    "answers": [
+      "First Vatican Council",
+      "Vatican I"
+    ],
+    "source": "Dei Filius (1870)",
+    "fact": "It treats divine revelation, faith and reason.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0265",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote the Commentary on the Song of Songs and preached the Second Crusade?",
+    "answers": [
+      "Bernard of Clairvaux",
+      "Saint Bernard"
+    ],
+    "source": "Bernard of Clairvaux, Sermons on the Song of Songs",
+    "fact": "His sermons explore spiritual love.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0266",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote The Glories of Mary?",
+    "answers": [
+      "Alphonsus Liguori",
+      "Alphonsus Maria de Liguori"
+    ],
+    "source": "Alphonsus Liguori, The Glories of Mary",
+    "fact": "The work includes commentary on the Salve Regina.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0267",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the prayer traditionally recited at morning, noon and evening commemorating the Incarnation?",
+    "answers": [
+      "Angelus"
+    ],
+    "source": "Directory on Popular Piety and the Liturgy 195",
+    "fact": "It is traditionally replaced by the Regina Caeli during Eastertide.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0268",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is associated with the Miraculous Medal apparitions in Paris in 1830?",
+    "answers": [
+      "Catherine Labouré",
+      "Catherine Laboure"
+    ],
+    "source": "Rue du Bac shrine, history of the apparitions",
+    "fact": "She was a Daughter of Charity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0269",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Australian saint co-founded the Sisters of Saint Joseph of the Sacred Heart?",
+    "answers": [
+      "Mary MacKillop",
+      "Mary of the Cross"
+    ],
+    "source": "Canonisation homily of Benedict XVI, 17 October 2010",
+    "fact": "She worked to educate children in rural communities.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0270",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Polish saint wrote a diary associated with devotion to Divine Mercy?",
+    "answers": [
+      "Faustina Kowalska",
+      "Faustina"
+    ],
+    "source": "Diary of Saint Maria Faustina Kowalska",
+    "fact": "She was a member of the Congregation of the Sisters of Our Lady of Mercy.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0271",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is honoured alongside Perpetua in the Roman Canon?",
+    "answers": [
+      "Felicity",
+      "Felicitas"
+    ],
+    "source": "Roman Missal, Eucharistic Prayer I",
+    "fact": "Both were martyrs at Carthage.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0272",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the traditional name of the prayer beginning Remember, O most gracious Virgin Mary?",
+    "answers": [
+      "Memorare"
+    ],
+    "source": "Compendium of the Catechism, Appendix A",
+    "fact": "It asks for Mary's intercession.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0273",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which solemnity is celebrated on 19 March, subject to liturgical transfer?",
+    "answers": [
+      "Saint Joseph",
+      "St Joseph",
+      "Joseph, spouse of the Blessed Virgin Mary"
+    ],
+    "source": "General Roman Calendar, 19 March",
+    "fact": "Joseph is honoured as the spouse of Mary.",
+    "points": 1,
+    "verification": "reference_pending"
   }
 ]
