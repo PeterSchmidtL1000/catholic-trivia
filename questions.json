@@ -5569,5 +5569,1965 @@
     "fact": "The Lateran Basilica is the cathedral of the Bishop of Rome.",
     "points": 1,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0351",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who murdered Abel?",
+    "answers": [
+      "Cain"
+    ],
+    "source": "Genesis 4:8",
+    "fact": "Abel was a shepherd.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0352",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was Isaac's elder twin son?",
+    "answers": [
+      "Esau"
+    ],
+    "source": "Genesis 25:25–26",
+    "fact": "His brother Jacob was born holding his heel.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0353",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What city fell after Israel marched around its walls?",
+    "answers": [
+      "Jericho"
+    ],
+    "source": "Joshua 6",
+    "fact": "The procession lasted seven days.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0354",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was sold by his brothers into slavery?",
+    "answers": [
+      "Joseph"
+    ],
+    "source": "Genesis 37",
+    "fact": "He later administered Egypt's grain supplies.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0355",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What mountain is associated with Moses receiving the commandments?",
+    "answers": [
+      "Sinai"
+    ],
+    "source": "Exodus 19–20",
+    "fact": "It is also associated with Israel's covenant.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0356",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was the sister of Moses?",
+    "answers": [
+      "Miriam"
+    ],
+    "source": "Exodus 15:20",
+    "fact": "She led women in song after the sea crossing.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0357",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What sign followed Noah's flood?",
+    "answers": [
+      "Rainbow"
+    ],
+    "source": "Genesis 9:13",
+    "fact": "It signifies God's covenant with living creatures.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0358",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was the first king of Israel?",
+    "answers": [
+      "Saul"
+    ],
+    "source": "1 Samuel 10",
+    "fact": "Samuel anointed him.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0359",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who was Ruth's husband in Bethlehem?",
+    "answers": [
+      "Boaz"
+    ],
+    "source": "Ruth 4:13",
+    "fact": "Their son Obed became David's grandfather.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0360",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who was Samuel's father?",
+    "answers": [
+      "Elkanah"
+    ],
+    "source": "1 Samuel 1:1",
+    "fact": "His family travelled to Shiloh to worship.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0361",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which judge was a prophetess?",
+    "answers": [
+      "Deborah"
+    ],
+    "source": "Judges 4:4",
+    "fact": "She summoned Barak to lead Israel's forces.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0362",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who killed Sisera?",
+    "answers": [
+      "Jael"
+    ],
+    "source": "Judges 4:21",
+    "fact": "Deborah's song recounts her deed.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0363",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet was taken up in a whirlwind?",
+    "answers": [
+      "Elijah"
+    ],
+    "source": "2 Kings 2:11",
+    "fact": "Elisha witnessed his departure.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0364",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who was Esther's cousin and guardian?",
+    "answers": [
+      "Mordecai"
+    ],
+    "source": "Esther 2:7",
+    "fact": "He raised her after her parents died.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0365",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Persian king employed Nehemiah as cupbearer?",
+    "answers": [
+      "Artaxerxes"
+    ],
+    "source": "Nehemiah 2:1",
+    "fact": "Nehemiah obtained permission to rebuild Jerusalem.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0366",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who was the father of John Hyrcanus?",
+    "answers": [
+      "Simon Maccabeus"
+    ],
+    "source": "1 Maccabees 16",
+    "fact": "John succeeded his father as leader.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0367",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet described a plumb line in a vision?",
+    "answers": [
+      "Amos"
+    ],
+    "source": "Amos 7:7–8",
+    "fact": "The image represents judgment upon Israel.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0368",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet was a priest among the exiles by the Chebar?",
+    "answers": [
+      "Ezekiel"
+    ],
+    "source": "Ezekiel 1:1–3",
+    "fact": "His opening vision describes four living creatures.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0369",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who was the father of Bezalel?",
+    "answers": [
+      "Uri"
+    ],
+    "source": "Exodus 31:2",
+    "fact": "Bezalel was commissioned to craft sanctuary furnishings.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0370",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which king of Judah was struck with leprosy after offering incense?",
+    "answers": [
+      "Uzziah"
+    ],
+    "source": "2 Chronicles 26:16–21",
+    "fact": "His son Jotham governed in his place.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0371",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was Mary's husband?",
+    "answers": [
+      "Joseph"
+    ],
+    "source": "Matthew 1:19",
+    "fact": "Matthew describes him as righteous.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0372",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "How many apostles did Jesus appoint?",
+    "answers": [
+      "Twelve"
+    ],
+    "source": "Mark 3:14",
+    "fact": "They were appointed to accompany him and preach.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0373",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What town was Jesus raised in?",
+    "answers": [
+      "Nazareth"
+    ],
+    "source": "Luke 4:16",
+    "fact": "He read Scripture in its synagogue.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0374",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What occupation did Peter and Andrew practise?",
+    "answers": [
+      "Fishing"
+    ],
+    "source": "Matthew 4:18",
+    "fact": "Jesus called them beside the Sea of Galilee.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0375",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was the sister of Lazarus who served Jesus?",
+    "answers": [
+      "Martha"
+    ],
+    "source": "John 12:2",
+    "fact": "Lazarus was present at the meal.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0376",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was placed over Jesus' head in mockery?",
+    "answers": [
+      "Crown of thorns"
+    ],
+    "source": "Matthew 27:29",
+    "fact": "The soldiers also gave him a reed.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0377",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What did Jesus wash at the Last Supper in John?",
+    "answers": [
+      "Disciples' feet"
+    ],
+    "source": "John 13:5",
+    "fact": "He presented this as an example of service.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0378",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What animal is the subject of the parable of the lost sheep?",
+    "answers": [
+      "Sheep"
+    ],
+    "source": "Luke 15:3–7",
+    "fact": "The shepherd rejoices when he finds it.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0379",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which disciple was a tax collector according to Matthew 9?",
+    "answers": [
+      "Matthew"
+    ],
+    "source": "Matthew 9:9",
+    "fact": "Jesus called him from the tax booth.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0380",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What was the name of John the Baptist's mother?",
+    "answers": [
+      "Elizabeth"
+    ],
+    "source": "Luke 1:13",
+    "fact": "She was a relative of Mary.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0381",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which ruler ordered John the Baptist's execution?",
+    "answers": [
+      "Herod Antipas"
+    ],
+    "source": "Mark 6:17–29",
+    "fact": "The account connects his death with a banquet.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0382",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Gospel begins with a genealogy starting at Abraham?",
+    "answers": [
+      "Matthew"
+    ],
+    "source": "Matthew 1:1–2",
+    "fact": "Its genealogy is arranged into three groups.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0383",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Gospel begins with the Word existing in the beginning?",
+    "answers": [
+      "John"
+    ],
+    "source": "John 1:1",
+    "fact": "Its prologue presents the Word becoming flesh.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0384",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What village was home to Martha and Mary in John 11?",
+    "answers": [
+      "Bethany"
+    ],
+    "source": "John 11:1",
+    "fact": "It lay near Jerusalem.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0385",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which disciple was the brother of John son of Zebedee?",
+    "answers": [
+      "James"
+    ],
+    "source": "Mark 1:19",
+    "fact": "The brothers were fishermen.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0386",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What name did Jesus give the sons of Zebedee?",
+    "answers": [
+      "Boanerges"
+    ],
+    "source": "Mark 3:17",
+    "fact": "Mark explains it as sons of thunder.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0387",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What was the name of the field bought with Judas's returned money?",
+    "answers": [
+      "Field of Blood"
+    ],
+    "source": "Matthew 27:7–8",
+    "fact": "It was used as a burial place for strangers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0388",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Gospel alone records the raising of the widow's son at Nain?",
+    "answers": [
+      "Luke"
+    ],
+    "source": "Luke 7:11–17",
+    "fact": "Jesus encountered the funeral procession at the city gate.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0389",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which high priest was Caiaphas's father-in-law?",
+    "answers": [
+      "Annas"
+    ],
+    "source": "John 18:13",
+    "fact": "Jesus was taken to him before Caiaphas.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0390",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was the name of the place where Pilate sat on the judgment seat?",
+    "answers": [
+      "Gabbatha"
+    ],
+    "source": "John 19:13",
+    "fact": "John translates the name as Stone Pavement.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0391",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who wrote the Acts of the Apostles according to tradition?",
+    "answers": [
+      "Luke"
+    ],
+    "source": "Acts 1:1; traditional attribution",
+    "fact": "Acts continues the narrative addressed to Theophilus.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0392",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was Paul's earlier name in Acts?",
+    "answers": [
+      "Saul"
+    ],
+    "source": "Acts 13:9",
+    "fact": "Acts uses both names.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0393",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "On the road to which city did Saul encounter Jesus?",
+    "answers": [
+      "Damascus"
+    ],
+    "source": "Acts 9:3",
+    "fact": "He entered the city unable to see.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0394",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What appeared over the disciples at Pentecost?",
+    "answers": [
+      "Tongues as of fire"
+    ],
+    "source": "Acts 2:3",
+    "fact": "The account also describes a sound like wind.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0395",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle preached at Pentecost?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "Acts 2:14",
+    "fact": "His speech quotes the prophet Joel.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0396",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which book follows the four Gospels?",
+    "answers": [
+      "Acts of the Apostles"
+    ],
+    "source": "New Testament order",
+    "fact": "It narrates the early Church's expansion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0397",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle wrote letters to Corinth?",
+    "answers": [
+      "Paul"
+    ],
+    "source": "1 Corinthians 1:1",
+    "fact": "Corinth was a major Greek city.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0398",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the final book of the New Testament?",
+    "answers": [
+      "Revelation"
+    ],
+    "source": "New Testament order",
+    "fact": "It opens with messages to seven churches.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0399",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who accompanied Paul and Silas as a young disciple from Lystra?",
+    "answers": [
+      "Timothy"
+    ],
+    "source": "Acts 16:1–3",
+    "fact": "His mother was Jewish and his father Greek.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0400",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who was Paul's companion in prison at Philippi?",
+    "answers": [
+      "Silas"
+    ],
+    "source": "Acts 16:25",
+    "fact": "They prayed and sang hymns.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0401",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which city was the first place disciples were called Christians?",
+    "answers": [
+      "Antioch"
+    ],
+    "source": "Acts 11:26",
+    "fact": "Barnabas brought Saul there to teach.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0402",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who explained Isaiah to an Ethiopian official?",
+    "answers": [
+      "Philip"
+    ],
+    "source": "Acts 8:26–39",
+    "fact": "The official requested baptism.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0403",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which letter contains the fruit of the Spirit?",
+    "answers": [
+      "Galatians"
+    ],
+    "source": "Galatians 5:22–23",
+    "fact": "Paul contrasts life in the Spirit with works of the flesh.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0404",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which letter describes the Church as one body with many members?",
+    "answers": [
+      "First Corinthians"
+    ],
+    "source": "1 Corinthians 12",
+    "fact": "Paul uses bodily diversity to explain spiritual gifts.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0405",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which letter tells believers to rejoice in the Lord always?",
+    "answers": [
+      "Philippians"
+    ],
+    "source": "Philippians 4:4",
+    "fact": "Paul writes from imprisonment.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0406",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which church in Revelation had abandoned its first love?",
+    "answers": [
+      "Ephesus"
+    ],
+    "source": "Revelation 2:4",
+    "fact": "It is the first of the seven churches addressed.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0407",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who was the eloquent Alexandrian preacher in Acts 18?",
+    "answers": [
+      "Apollos"
+    ],
+    "source": "Acts 18:24",
+    "fact": "Priscilla and Aquila instructed him further.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0408",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet predicted a famine in Acts 11?",
+    "answers": [
+      "Agabus"
+    ],
+    "source": "Acts 11:28",
+    "fact": "The disciples organised relief for Judea.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0409",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Roman tribune wrote a letter to Felix about Paul?",
+    "answers": [
+      "Claudius Lysias"
+    ],
+    "source": "Acts 23:26",
+    "fact": "He arranged Paul's transfer to Caesarea.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0410",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which man is named alongside Hymenaeus in 1 Timothy 1:20?",
+    "answers": [
+      "Alexander"
+    ],
+    "source": "1 Timothy 1:20",
+    "fact": "Paul mentions them in connection with correction.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0411",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "How many persons are in the Trinity?",
+    "answers": [
+      "Three"
+    ],
+    "source": "CCC 253–255",
+    "fact": "The persons share one divine nature.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0412",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "How many gods does Christianity profess?",
+    "answers": [
+      "One"
+    ],
+    "source": "CCC 200",
+    "fact": "The Creed begins with belief in one God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0413",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the first sin of humanity inherited by descendants?",
+    "answers": [
+      "Original sin"
+    ],
+    "source": "CCC 404",
+    "fact": "It is contracted rather than personally committed by descendants.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0414",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the eternal communion of the blessed with God called?",
+    "answers": [
+      "Heaven"
+    ],
+    "source": "CCC 1024",
+    "fact": "It is the fulfilment of humanity's deepest longing.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0415",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "How many commandments were given to Moses?",
+    "answers": [
+      "Ten"
+    ],
+    "source": "CCC 2056",
+    "fact": "Decalogue means ten words.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0416",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name for speaking to God in prayerful conversation?",
+    "answers": [
+      "Prayer"
+    ],
+    "source": "CCC 2559",
+    "fact": "Prayer is described as raising mind and heart to God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0417",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What day is the principal weekly Christian day of worship?",
+    "answers": [
+      "Sunday"
+    ],
+    "source": "CCC 2174",
+    "fact": "It commemorates the Resurrection.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0418",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the virtue opposed to lying?",
+    "answers": [
+      "Truthfulness"
+    ],
+    "source": "CCC 2468",
+    "fact": "It concerns honesty in words and actions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0419",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name for a less grave sin that does not destroy charity?",
+    "answers": [
+      "Venial sin"
+    ],
+    "source": "CCC 1863",
+    "fact": "It weakens charity without breaking the covenant with God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0420",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for deliberately leading another into wrongdoing?",
+    "answers": [
+      "Scandal"
+    ],
+    "source": "CCC 2284",
+    "fact": "It concerns conduct that encourages another to do evil.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0421",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for hatred of God or insulting sacred things in speech?",
+    "answers": [
+      "Blasphemy"
+    ],
+    "source": "CCC 2148",
+    "fact": "It is contrary to respect for God's name.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0422",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for the belief that all material creation is evil by nature?",
+    "answers": [
+      "Dualism"
+    ],
+    "source": "CCC 285",
+    "fact": "Christian teaching affirms the goodness of creation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0423",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name for the supernatural appreciation of faith by the whole people of God?",
+    "answers": [
+      "Sensus fidei"
+    ],
+    "source": "CCC 92–93",
+    "fact": "It operates under the guidance of the teaching authority.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0424",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for the Church's living teaching office?",
+    "answers": [
+      "Magisterium"
+    ],
+    "source": "CCC 85",
+    "fact": "Its task is to interpret the word of God authentically.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0425",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for the passing on of the Gospel in the Church apart from Scripture alone?",
+    "answers": [
+      "Sacred Tradition"
+    ],
+    "source": "CCC 80–83",
+    "fact": "Scripture and Tradition flow from the same divine source.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0426",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for the union of divine and human natures in Christ's one person?",
+    "answers": [
+      "Hypostatic union"
+    ],
+    "source": "CCC 468",
+    "fact": "Christ is fully divine and fully human.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0427",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for the virtue governing sexual integrity?",
+    "answers": [
+      "Chastity"
+    ],
+    "source": "CCC 2337",
+    "fact": "It concerns integration of sexuality within the person.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0428",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the term for God's preservation and governance of creation?",
+    "answers": [
+      "Divine providence"
+    ],
+    "source": "CCC 302",
+    "fact": "Creation is directed toward its ultimate perfection.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0429",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the term for the grace that precedes and enables our response to God?",
+    "answers": [
+      "Prevenient grace"
+    ],
+    "source": "CCC 2001",
+    "fact": "Even preparation for receiving grace is a work of grace.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0430",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the term for the desire for baptism when reception is impossible?",
+    "answers": [
+      "Baptism of desire"
+    ],
+    "source": "CCC 1259",
+    "fact": "The Catechism discusses catechumens who die before baptism.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0431",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What flower is traditionally associated with the Rosary's name?",
+    "answers": [
+      "Rose"
+    ],
+    "source": "Rosary etymology",
+    "fact": "Rosarium means a rose garden or garland.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0432",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was Mary's relative who welcomed her at the Visitation?",
+    "answers": [
+      "Elizabeth"
+    ],
+    "source": "Luke 1:39–45",
+    "fact": "Elizabeth's child leapt in her womb.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0433",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "In which town did Gabriel visit Mary?",
+    "answers": [
+      "Nazareth"
+    ],
+    "source": "Luke 1:26",
+    "fact": "Luke locates the Annunciation in Galilee.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0434",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the traditional colour often associated with Mary in Western art?",
+    "answers": [
+      "Blue"
+    ],
+    "source": "Western Marian iconography",
+    "fact": "Blue became prominent in medieval representations.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0435",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What month is traditionally dedicated to Mary in many Catholic communities?",
+    "answers": [
+      "May"
+    ],
+    "source": "Paul VI, Mense Maio",
+    "fact": "The custom includes Marian prayers and devotions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0436",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What month is traditionally associated with the Holy Rosary?",
+    "answers": [
+      "October"
+    ],
+    "source": "Leo XIII, Supremi Apostolatus Officio",
+    "fact": "The feast of Our Lady of the Rosary falls in October.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0437",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "How many Hail Marys are in one decade?",
+    "answers": [
+      "Ten"
+    ],
+    "source": "Traditional Rosary structure",
+    "fact": "Each decade meditates on a mystery.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0438",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What prayer usually concludes each Rosary decade before any optional Fatima prayer?",
+    "answers": [
+      "Glory Be"
+    ],
+    "source": "Traditional Rosary structure",
+    "fact": "It is a short Trinitarian doxology.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0439",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Rosary mystery recalls Jesus' baptism?",
+    "answers": [
+      "First Luminous Mystery"
+    ],
+    "source": "Rosarium Virginis Mariae 21",
+    "fact": "It begins the mysteries of Christ's public ministry.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0440",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Rosary mystery recalls the wedding at Cana?",
+    "answers": [
+      "Second Luminous Mystery"
+    ],
+    "source": "Rosarium Virginis Mariae 21",
+    "fact": "Mary directs the servants to obey Jesus.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0441",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Rosary mystery recalls Jesus carrying the cross?",
+    "answers": [
+      "Fourth Sorrowful Mystery"
+    ],
+    "source": "Rosarium Virginis Mariae 22",
+    "fact": "It precedes the Crucifixion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0442",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Rosary mystery recalls Mary's crowning in heaven?",
+    "answers": [
+      "Fifth Glorious Mystery"
+    ],
+    "source": "Rosarium Virginis Mariae 23",
+    "fact": "It concludes the traditional Glorious Mysteries.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0443",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope introduced the Luminous Mysteries?",
+    "answers": [
+      "John Paul II"
+    ],
+    "source": "Rosarium Virginis Mariae 19",
+    "fact": "He proposed them in 2002.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0444",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Marian shrine is associated with a spring discovered in 1858?",
+    "answers": [
+      "Lourdes"
+    ],
+    "source": "Sanctuary of Lourdes, history",
+    "fact": "Pilgrims visit the grotto of Massabielle.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0445",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the hill associated with Guadalupe?",
+    "answers": [
+      "Tepeyac"
+    ],
+    "source": "Basilica of Guadalupe, history",
+    "fact": "The shrine is in Mexico City.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0446",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What Marian title is associated with the shrine at Knock?",
+    "answers": [
+      "Our Lady of Knock"
+    ],
+    "source": "Knock Shrine, history",
+    "fact": "The reported apparition occurred in 1879.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0447",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the traditional name of the garment associated with Carmelite Marian devotion?",
+    "answers": [
+      "Brown Scapular"
+    ],
+    "source": "Carmelite scapular tradition",
+    "fact": "It signifies association with Carmelite spirituality.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0448",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Marian antiphon begins Alma Redemptoris Mater?",
+    "answers": [
+      "Loving Mother of the Redeemer"
+    ],
+    "source": "Liturgy of the Hours, Marian antiphons",
+    "fact": "It is traditionally associated with Advent and Christmas.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0449",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which apostolic constitution defined the Assumption?",
+    "answers": [
+      "Munificentissimus Deus"
+    ],
+    "source": "Pius XII, 1950",
+    "fact": "It defined Mary's bodily assumption into heavenly glory.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0450",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which papal bull defined the Immaculate Conception?",
+    "answers": [
+      "Ineffabilis Deus"
+    ],
+    "source": "Pius IX, 1854",
+    "fact": "It teaches preservation from original sin from Mary's conception.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0451",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What sacrament is received in Holy Communion?",
+    "answers": [
+      "Eucharist"
+    ],
+    "source": "CCC 1322",
+    "fact": "It completes Christian initiation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0452",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the place where the Eucharist is reserved?",
+    "answers": [
+      "Tabernacle"
+    ],
+    "source": "CCC 1379",
+    "fact": "It is to be located in a worthy place.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0453",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the light near the reserved Eucharist?",
+    "answers": [
+      "Sanctuary lamp"
+    ],
+    "source": "GIRM 316",
+    "fact": "It indicates Christ's presence.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0454",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the bread used at Mass before consecration?",
+    "answers": [
+      "Host"
+    ],
+    "source": "GIRM 320",
+    "fact": "In the Latin Church it is unleavened wheat bread.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0455",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What gesture uses a bent knee before the Blessed Sacrament?",
+    "answers": [
+      "Genuflection"
+    ],
+    "source": "GIRM 274",
+    "fact": "It signifies adoration.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0456",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the priest's explanation of the readings at Mass?",
+    "answers": [
+      "Homily"
+    ],
+    "source": "GIRM 65",
+    "fact": "It is part of the liturgy.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0457",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What word is said to affirm a prayer?",
+    "answers": [
+      "Amen"
+    ],
+    "source": "CCC 1061–1065",
+    "fact": "It expresses assent and trust.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0458",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the oil used in Confirmation?",
+    "answers": [
+      "Sacred chrism"
+    ],
+    "source": "CCC 1297",
+    "fact": "It is consecrated by a bishop.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0459",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the book containing the prayers for Mass?",
+    "answers": [
+      "Roman Missal"
+    ],
+    "source": "GIRM introduction",
+    "fact": "It contains the Order of Mass and proper prayers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0460",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the vessel used to burn incense?",
+    "answers": [
+      "Thurible"
+    ],
+    "source": "GIRM 276–277",
+    "fact": "Incense expresses reverence and prayer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0461",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the cloth used to wipe the chalice?",
+    "answers": [
+      "Purificator"
+    ],
+    "source": "GIRM 118",
+    "fact": "It is prepared with the sacred vessels.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0462",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the small vessels holding water and wine?",
+    "answers": [
+      "Cruets"
+    ],
+    "source": "GIRM 118",
+    "fact": "They are prepared on the credence table.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0463",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the blessing with the exposed Eucharist?",
+    "answers": [
+      "Benediction"
+    ],
+    "source": "Holy Communion and Worship of the Eucharist Outside Mass",
+    "fact": "It concludes many periods of public adoration.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0464",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the prayer beginning Holy, Holy, Holy?",
+    "answers": [
+      "Sanctus"
+    ],
+    "source": "GIRM 79",
+    "fact": "It concludes the preface.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0465",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the chant beginning Lamb of God?",
+    "answers": [
+      "Agnus Dei"
+    ],
+    "source": "GIRM 83",
+    "fact": "It accompanies the breaking of the bread.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0466",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the rite of breaking the consecrated bread?",
+    "answers": [
+      "Fraction"
+    ],
+    "source": "GIRM 83",
+    "fact": "The action recalls the apostolic expression breaking of bread.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0467",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the small piece of host placed in the chalice?",
+    "answers": [
+      "Commingling"
+    ],
+    "source": "GIRM 83",
+    "fact": "The action signifies the unity of Christ's Body and Blood.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0468",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the prayer spoken before the readings after the Gloria or Kyrie?",
+    "answers": [
+      "Collect"
+    ],
+    "source": "GIRM 54",
+    "fact": "It expresses the character of the celebration.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0469",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of the small veil used by a minister to hold the monstrance during Benediction?",
+    "answers": [
+      "Humeral veil"
+    ],
+    "source": "Ceremonial of Bishops, Eucharistic exposition",
+    "fact": "It rests across the shoulders.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0470",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of the concluding praise of the Eucharistic Prayer?",
+    "answers": [
+      "Final doxology"
+    ],
+    "source": "GIRM 79h",
+    "fact": "The people ratify it with the Amen.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0471",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What colour is normally worn during Ordinary Time?",
+    "answers": [
+      "Green"
+    ],
+    "source": "GIRM 346",
+    "fact": "It is used outside the principal festive and penitential seasons.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0472",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What colour is normally worn on Pentecost?",
+    "answers": [
+      "Red"
+    ],
+    "source": "GIRM 346",
+    "fact": "Red is also used for celebrations of martyrs.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0473",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What colour is normally worn during Advent?",
+    "answers": [
+      "Violet"
+    ],
+    "source": "GIRM 346",
+    "fact": "Rose may be used on Gaudete Sunday.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0474",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What colour is normally worn at Christmas?",
+    "answers": [
+      "White"
+    ],
+    "source": "GIRM 346",
+    "fact": "White is also used during Easter Time.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0475",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "How many Sundays are in Advent?",
+    "answers": [
+      "Four"
+    ],
+    "source": "Universal Norms 40",
+    "fact": "Advent begins on the Sunday nearest 30 November.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0476",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What day follows Good Friday?",
+    "answers": [
+      "Holy Saturday"
+    ],
+    "source": "Roman Missal, Holy Saturday",
+    "fact": "The Church awaits the Resurrection.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0477",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the night celebration preceding Easter Sunday called?",
+    "answers": [
+      "Easter Vigil"
+    ],
+    "source": "Roman Missal, Easter Vigil",
+    "fact": "It begins after nightfall.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0478",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the week before Easter called?",
+    "answers": [
+      "Holy Week"
+    ],
+    "source": "Universal Norms 31",
+    "fact": "It begins with Palm Sunday.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0479",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What feast celebrates Christ's Body and Blood?",
+    "answers": [
+      "Corpus Christi"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "It may be transferred to Sunday.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0480",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What solemnity celebrates Jesus' return to the Father?",
+    "answers": [
+      "Ascension"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "It is observed on Thursday or transferred to Sunday.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0481",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What solemnity follows Pentecost Sunday?",
+    "answers": [
+      "Trinity Sunday"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "It celebrates the mystery of one God in three persons.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0482",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What solemnity concludes Ordinary Time?",
+    "answers": [
+      "Christ the King"
+    ],
+    "source": "Universal Norms 6",
+    "fact": "It falls on the final Sunday of the liturgical year.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0483",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast is celebrated on 26 December?",
+    "answers": [
+      "Saint Stephen"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "Stephen is traditionally honoured as the first martyr.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0484",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast is celebrated on 27 December?",
+    "answers": [
+      "Saint John the Apostle"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "John is honoured as apostle and evangelist.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0485",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast is celebrated on 28 December?",
+    "answers": [
+      "Holy Innocents"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "It recalls the children killed in Matthew 2.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0486",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which solemnity is celebrated on 1 January?",
+    "answers": [
+      "Mary Mother of God"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "It concludes the octave of Christmas.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0487",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast is celebrated on 22 February?",
+    "answers": [
+      "Chair of Saint Peter"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "It honours Peter's pastoral office.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0488",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast is celebrated on 25 January?",
+    "answers": [
+      "Conversion of Saint Paul"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "It concludes the traditional Week of Prayer for Christian Unity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0489",
+    "category": "Liturgical Calendar",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of the ancient Easter proclamation sung at the Vigil?",
+    "answers": [
+      "Exsultet"
+    ],
+    "source": "Roman Missal, Easter Vigil",
+    "fact": "It praises the paschal candle and the saving night.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0490",
+    "category": "Liturgical Calendar",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of the sequence sung on Easter Sunday?",
+    "answers": [
+      "Victimae Paschali Laudes"
+    ],
+    "source": "Roman Missal, Easter Sunday",
+    "fact": "It celebrates Christ's victory over death.",
+    "points": 1,
+    "verification": "reference_pending"
   }
 ]
