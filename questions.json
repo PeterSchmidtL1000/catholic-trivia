@@ -7529,5 +7529,1965 @@
     "fact": "It celebrates Christ's victory over death.",
     "points": 1,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0491",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with Ireland's conversion?",
+    "answers": [
+      "Patrick"
+    ],
+    "source": "Confession of Saint Patrick",
+    "fact": "His own writings describe captivity and missionary work.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0492",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally depicted with a dragon?",
+    "answers": [
+      "George"
+    ],
+    "source": "Traditional legend of Saint George",
+    "fact": "The dragon story developed long after his martyrdom.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0493",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with gifts secretly given to poor girls?",
+    "answers": [
+      "Nicholas"
+    ],
+    "source": "Traditional life of Nicholas of Myra",
+    "fact": "The story helped shape later gift-giving customs.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0494",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which virgin martyr is patron of music?",
+    "answers": [
+      "Cecilia"
+    ],
+    "source": "Roman Martyrology, 22 November",
+    "fact": "Her association with music developed from her liturgical tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0495",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally depicted carrying his eyes on a dish?",
+    "answers": [
+      "Lucy"
+    ],
+    "source": "Traditional iconography of Saint Lucy",
+    "fact": "Her name is associated with light.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0496",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle is traditionally associated with Scotland's saltire?",
+    "answers": [
+      "Andrew"
+    ],
+    "source": "Scottish patronal tradition",
+    "fact": "The diagonal cross became his distinctive emblem.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0497",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with finding the True Cross?",
+    "answers": [
+      "Helena"
+    ],
+    "source": "Socrates Scholasticus, Church History 1.17",
+    "fact": "She travelled to the Holy Land in the fourth century.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0498",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle is traditionally associated with the pilgrimage to Santiago?",
+    "answers": [
+      "James the Greater"
+    ],
+    "source": "Santiago de Compostela pilgrimage tradition",
+    "fact": "The city became a major medieval pilgrimage destination.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0499",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was bishop of Milan and baptised Augustine?",
+    "answers": [
+      "Ambrose"
+    ],
+    "source": "Augustine, Confessions 9",
+    "fact": "His preaching influenced Augustine's conversion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0500",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is traditionally called the father of communal monasticism in Egypt?",
+    "answers": [
+      "Pachomius"
+    ],
+    "source": "Life of Pachomius",
+    "fact": "His communities followed a common rule.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0501",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded a monastery at Bethlehem and was a disciple of Jerome?",
+    "answers": [
+      "Paula"
+    ],
+    "source": "Jerome, Letter 108",
+    "fact": "She supported biblical scholarship and monastic life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0502",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is honoured as the first bishop of Paris in tradition?",
+    "answers": [
+      "Denis"
+    ],
+    "source": "Roman Martyrology, 9 October",
+    "fact": "His cult became associated with the abbey of Saint-Denis.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0503",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was bishop of Tours and is famous for sharing his cloak?",
+    "answers": [
+      "Martin of Tours"
+    ],
+    "source": "Sulpicius Severus, Life of Martin",
+    "fact": "The cloak story depicts charity toward a poor man.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0504",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was the mother of Gregory of Nazianzus?",
+    "answers": [
+      "Nonna"
+    ],
+    "source": "Gregory of Nazianzus, Oration 18",
+    "fact": "Gregory praised her Christian influence on his family.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0505",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was the sister of Basil the Great and Gregory of Nyssa?",
+    "answers": [
+      "Macrina the Younger"
+    ],
+    "source": "Gregory of Nyssa, Life of Macrina",
+    "fact": "Her brother portrayed her as a spiritual teacher.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0506",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a bishop of Poitiers and opponent of Arianism?",
+    "answers": [
+      "Hilary of Poitiers"
+    ],
+    "source": "Jerome, On Illustrious Men 100",
+    "fact": "He wrote extensively about the Trinity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0507",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a Syrian deacon famous for theological hymns?",
+    "answers": [
+      "Ephrem the Syrian"
+    ],
+    "source": "Benedict XVI, audience 28 November 2007",
+    "fact": "His poetry communicated theology through images and song.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0508",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a pope who met Attila in 452?",
+    "answers": [
+      "Leo the Great"
+    ],
+    "source": "Prosper of Aquitaine, Chronicle",
+    "fact": "The encounter became a celebrated episode in papal history.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0509",
+    "category": "Ancient Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint wrote the monastic work known as the Conferences?",
+    "answers": [
+      "John Cassian"
+    ],
+    "source": "Conferences",
+    "fact": "The work records teachings attributed to Egyptian monks.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0510",
+    "category": "Ancient Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which ancient saint wrote the Mystagogical Catecheses traditionally attributed to the bishop of Jerusalem?",
+    "answers": [
+      "Cyril of Jerusalem"
+    ],
+    "source": "Mystagogical Catecheses",
+    "fact": "The lectures explain rites experienced by newly baptised Christians.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0511",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was known as the Maid of Orléans?",
+    "answers": [
+      "Joan of Arc"
+    ],
+    "source": "Roman Martyrology, 30 May",
+    "fact": "Her trial was later annulled.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0512",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally invoked for lost objects?",
+    "answers": [
+      "Anthony of Padua"
+    ],
+    "source": "Franciscan devotional tradition",
+    "fact": "He was a celebrated preacher and theologian.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0513",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally invoked in impossible causes and was an Augustinian nun at Cascia?",
+    "answers": [
+      "Rita of Cascia"
+    ],
+    "source": "Augustinian tradition",
+    "fact": "She entered religious life after being widowed.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0514",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was the first king of Hungary crowned around the year 1000?",
+    "answers": [
+      "Stephen of Hungary"
+    ],
+    "source": "Roman Martyrology, 16 August",
+    "fact": "He supported the establishment of dioceses.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0515",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was a medieval Italian widow and Franciscan tertiary known for her mystical Memorial?",
+    "answers": [
+      "Angela of Foligno"
+    ],
+    "source": "Memorial of Angela of Foligno",
+    "fact": "Her account describes a journey of conversion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0516",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with a pilgrimage wound on his thigh and a dog?",
+    "answers": [
+      "Roch"
+    ],
+    "source": "Traditional life of Saint Roch",
+    "fact": "He became widely invoked during plague outbreaks.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0517",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was a medieval Italian laywoman who founded the Oblates of Tor de' Specchi?",
+    "answers": [
+      "Frances of Rome"
+    ],
+    "source": "Roman Martyrology, 9 March",
+    "fact": "Her community combined prayer with service to the poor.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0518",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was a Dominican preacher from Valencia whose feast is 5 April?",
+    "answers": [
+      "Vincent Ferrer"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "He travelled widely preaching repentance.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0519",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a queen of Scotland and wife of Malcolm III?",
+    "answers": [
+      "Margaret of Scotland"
+    ],
+    "source": "Turgot, Life of Margaret",
+    "fact": "She encouraged religious reform and charity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0520",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a king of England known as the Confessor?",
+    "answers": [
+      "Edward the Confessor"
+    ],
+    "source": "Vita Ædwardi Regis",
+    "fact": "Westminster Abbey is closely associated with his reign.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0521",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Cistercian abbey of Clairvaux?",
+    "answers": [
+      "Bernard of Clairvaux"
+    ],
+    "source": "Cistercian history",
+    "fact": "He entered Cîteaux before founding Clairvaux.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0522",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a Dominican laywoman who urged Gregory XI to return to Rome?",
+    "answers": [
+      "Catherine of Siena"
+    ],
+    "source": "Letters of Catherine of Siena",
+    "fact": "Her correspondence addressed rulers and church leaders.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0523",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Norbertine order?",
+    "answers": [
+      "Norbert of Xanten"
+    ],
+    "source": "Premonstratensian history",
+    "fact": "The order takes its name from Prémontré.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0524",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a Polish Dominican associated with missions in eastern Europe?",
+    "answers": [
+      "Hyacinth"
+    ],
+    "source": "Dominican tradition",
+    "fact": "He was canonised in 1594.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0525",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a Franciscan bishop of Toulouse and son of Charles II of Naples?",
+    "answers": [
+      "Louis of Toulouse"
+    ],
+    "source": "Franciscan hagiography",
+    "fact": "He renounced royal prospects for religious life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0526",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a German Dominican bishop and teacher of Thomas Aquinas?",
+    "answers": [
+      "Albert the Great"
+    ],
+    "source": "Dominican history",
+    "fact": "His scholarship included natural philosophy.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0527",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Gilbertine order in England?",
+    "answers": [
+      "Gilbert of Sempringham"
+    ],
+    "source": "Gilbertine history",
+    "fact": "His order included communities of men and women.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0528",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a hermit associated with the Swiss shrine at Flüeli-Ranft?",
+    "answers": [
+      "Nicholas of Flüe"
+    ],
+    "source": "Swiss historical tradition",
+    "fact": "He became known as Brother Klaus.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0529",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint founded the monastery of Cluny as its first abbot?",
+    "answers": [
+      "Berno"
+    ],
+    "source": "Cluniac foundation charter, 910",
+    "fact": "Cluny became a centre of monastic reform.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0530",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint was a medieval abbess of Helfta known for The Herald of Divine Love?",
+    "answers": [
+      "Gertrude the Great"
+    ],
+    "source": "The Herald of Divine Love",
+    "fact": "Her writings reflect devotion to Christ's heart.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0531",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is known as the Little Flower?",
+    "answers": [
+      "Thérèse of Lisieux"
+    ],
+    "source": "Story of a Soul",
+    "fact": "Her spirituality emphasises trust and small acts of love.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0532",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was a young Italian martyr associated with forgiveness of her attacker?",
+    "answers": [
+      "Maria Goretti"
+    ],
+    "source": "Roman Martyrology, 6 July",
+    "fact": "Her canonisation took place in 1950.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0533",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was a teenage computer enthusiast associated with Eucharistic devotion?",
+    "answers": [
+      "Carlo Acutis"
+    ],
+    "source": "Holy See, biography of Carlo Acutis",
+    "fact": "He created a website documenting Eucharistic miracles.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0534",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with the shrine at Ars in France?",
+    "answers": [
+      "John Vianney"
+    ],
+    "source": "Benedict XVI, Letter for the Year for Priests",
+    "fact": "He became renowned for hearing confessions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0535",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was a French nun associated with the Sacred Heart apparitions at Paray-le-Monial?",
+    "answers": [
+      "Margaret Mary Alacoque"
+    ],
+    "source": "Roman Martyrology, 16 October",
+    "fact": "Her devotion was supported by Claude de la Colombière.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0536",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint founded the Christian Brothers in Ireland?",
+    "answers": [
+      "Edmund Rice"
+    ],
+    "source": "Christian Brothers history",
+    "fact": "He established schools for poor boys.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0537",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was a Jesuit missionary to India and Japan?",
+    "answers": [
+      "Francis Xavier"
+    ],
+    "source": "Jesuit historical records",
+    "fact": "He travelled extensively in Asia.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0538",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was an archbishop of San Salvador killed while celebrating Mass?",
+    "answers": [
+      "Óscar Romero"
+    ],
+    "source": "Holy See, canonisation biography",
+    "fact": "He spoke publicly about human dignity and violence.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0539",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Sisters of Notre Dame de Namur?",
+    "answers": [
+      "Julie Billiart"
+    ],
+    "source": "Sisters of Notre Dame de Namur, history",
+    "fact": "Education of girls was central to the congregation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0540",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Little Sisters of the Poor?",
+    "answers": [
+      "Jeanne Jugan"
+    ],
+    "source": "Little Sisters of the Poor, history",
+    "fact": "Her work began by welcoming an elderly blind woman.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0541",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Society of the Sacred Heart in France?",
+    "answers": [
+      "Madeleine Sophie Barat"
+    ],
+    "source": "Society of the Sacred Heart history",
+    "fact": "The society emphasised education of girls.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0542",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Congregation of the Sisters of Charity of Saint Jeanne Antide Thouret?",
+    "answers": [
+      "Jeanne Antide Thouret"
+    ],
+    "source": "Congregation history",
+    "fact": "Her work included education and care of the sick.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0543",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a Belgian missionary who served people with leprosy on Molokai?",
+    "answers": [
+      "Damien of Molokai"
+    ],
+    "source": "Holy See, canonisation biography",
+    "fact": "He lived among the community at Kalaupapa.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0544",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a Sudanese-born Canossian sister?",
+    "answers": [
+      "Josephine Bakhita"
+    ],
+    "source": "Holy See, canonisation biography",
+    "fact": "She had survived enslavement before entering religious life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0545",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Congregation of the Passion of Jesus Christ?",
+    "answers": [
+      "Paul of the Cross"
+    ],
+    "source": "Passionist history",
+    "fact": "Its spirituality centres on Christ's Passion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0546",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the Sisters of Charity of Saint Joseph's in Emmitsburg?",
+    "answers": [
+      "Elizabeth Ann Seton"
+    ],
+    "source": "Sisters of Charity historical records",
+    "fact": "She established a school and religious community in Maryland.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0547",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a Spanish priest who founded Opus Dei?",
+    "answers": [
+      "Josemaría Escrivá"
+    ],
+    "source": "Holy See, canonisation biography",
+    "fact": "He emphasised holiness in ordinary work.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0548",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a Carmelite philosopher born Edith Stein?",
+    "answers": [
+      "Teresa Benedicta of the Cross"
+    ],
+    "source": "Holy See, canonisation biography",
+    "fact": "She was killed at Auschwitz in 1942.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0549",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint wrote The Practice of the Love of Jesus Christ?",
+    "answers": [
+      "Alphonsus Liguori"
+    ],
+    "source": "The Practice of the Love of Jesus Christ",
+    "fact": "The work explores charity through Paul's description of love.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0550",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint founded the Society of the Divine Word?",
+    "answers": [
+      "Arnold Janssen"
+    ],
+    "source": "Society of the Divine Word, history",
+    "fact": "He established a missionary house at Steyl in 1875.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0551",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What city is the pope's episcopal see?",
+    "answers": [
+      "Rome"
+    ],
+    "source": "CCC 882",
+    "fact": "The pope is bishop of Rome.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0552",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the assembly that elects a pope?",
+    "answers": [
+      "Conclave"
+    ],
+    "source": "Universi Dominici Gregis",
+    "fact": "The term refers to enclosure during the election.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0553",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What colour smoke traditionally signals a successful papal election?",
+    "answers": [
+      "White"
+    ],
+    "source": "Holy See, conclave practice",
+    "fact": "Black smoke indicates an unsuccessful ballot.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0554",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the chapel where modern conclaves vote?",
+    "answers": [
+      "Sistine Chapel"
+    ],
+    "source": "Universi Dominici Gregis",
+    "fact": "It is within the Apostolic Palace.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0555",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the title of the pope's official representative to a country?",
+    "answers": [
+      "Apostolic nuncio"
+    ],
+    "source": "Code of Canon Law 362–367",
+    "fact": "The nuncio also maintains relations with local churches.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0556",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the traditional name of the pope's ring?",
+    "answers": [
+      "Fisherman's Ring"
+    ],
+    "source": "Papal inauguration tradition",
+    "fact": "Its imagery recalls Saint Peter.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0557",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What name did Joseph Ratzinger take as pope?",
+    "answers": [
+      "Benedict XVI"
+    ],
+    "source": "Holy See, papal biography",
+    "fact": "He was elected in 2005.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0558",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What name did Jorge Mario Bergoglio take as pope?",
+    "answers": [
+      "Francis"
+    ],
+    "source": "Holy See, papal biography",
+    "fact": "He was the first Jesuit pope.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0559",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope resigned in 2013?",
+    "answers": [
+      "Benedict XVI"
+    ],
+    "source": "Declaratio, 11 February 2013",
+    "fact": "His resignation took effect on 28 February.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0560",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Fides et Ratio?",
+    "answers": [
+      "John Paul II"
+    ],
+    "source": "Fides et Ratio, 1998",
+    "fact": "It explores the relationship between faith and reason.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0561",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Caritas in Veritate?",
+    "answers": [
+      "Benedict XVI"
+    ],
+    "source": "Caritas in Veritate, 2009",
+    "fact": "It examines integral human development.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0562",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Fratelli Tutti?",
+    "answers": [
+      "Francis"
+    ],
+    "source": "Fratelli Tutti, 2020",
+    "fact": "Its subject is fraternity and social friendship.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0563",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Casti Connubii?",
+    "answers": [
+      "Pius XI"
+    ],
+    "source": "Casti Connubii, 1930",
+    "fact": "It discusses Christian marriage.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0564",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Mediator Dei?",
+    "answers": [
+      "Pius XII"
+    ],
+    "source": "Mediator Dei, 1947",
+    "fact": "It addresses sacred liturgy.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0565",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Mater et Magistra?",
+    "answers": [
+      "John XXIII"
+    ],
+    "source": "Mater et Magistra, 1961",
+    "fact": "It develops Catholic social teaching.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0566",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope issued the encyclical Populorum Progressio?",
+    "answers": [
+      "Paul VI"
+    ],
+    "source": "Populorum Progressio, 1967",
+    "fact": "It addresses the development of peoples.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0567",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope established the feast of Christ the King in 1925?",
+    "answers": [
+      "Pius XI"
+    ],
+    "source": "Quas Primas, 1925",
+    "fact": "The feast was later moved to the end of Ordinary Time.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0568",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope promulgated the 1917 Code of Canon Law?",
+    "answers": [
+      "Benedict XV"
+    ],
+    "source": "Providentissima Mater Ecclesia, 1917",
+    "fact": "It was the first comprehensive codification of Latin canon law.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0569",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope issued the bull Exsurge Domine in 1520?",
+    "answers": [
+      "Leo X"
+    ],
+    "source": "Exsurge Domine, 1520",
+    "fact": "It censured propositions associated with Martin Luther.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0570",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope issued the bull Regnans in Excelsis in 1570?",
+    "answers": [
+      "Pius V"
+    ],
+    "source": "Regnans in Excelsis, 1570",
+    "fact": "It declared Elizabeth I excommunicated.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0571",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "In which city did the apostles receive the Holy Spirit at Pentecost?",
+    "answers": [
+      "Jerusalem"
+    ],
+    "source": "Acts 2",
+    "fact": "Pilgrims from many regions were present.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0572",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which empire ruled Judea at the time of Jesus?",
+    "answers": [
+      "Roman Empire"
+    ],
+    "source": "Luke 2:1",
+    "fact": "Augustus is named in Luke's infancy narrative.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0573",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the division conventionally dated to 1054 between Eastern and Western Christianity?",
+    "answers": [
+      "Great Schism"
+    ],
+    "source": "Historical accounts of 1054",
+    "fact": "The separation developed over centuries.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0574",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What movement began in Western Christianity in the sixteenth century and is associated with Martin Luther?",
+    "answers": [
+      "Protestant Reformation"
+    ],
+    "source": "Historical accounts of 1517",
+    "fact": "It produced lasting ecclesial divisions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0575",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which country contains the city of Avignon, where medieval popes resided?",
+    "answers": [
+      "France"
+    ],
+    "source": "Avignon papacy history",
+    "fact": "The papal court remained there for much of the fourteenth century.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0576",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which city contains Saint Peter's Basilica?",
+    "answers": [
+      "Vatican City"
+    ],
+    "source": "Vatican Basilica history",
+    "fact": "The present basilica was consecrated in 1626.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0577",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What language was traditionally used for the Western Church's liturgy?",
+    "answers": [
+      "Latin"
+    ],
+    "source": "Sacrosanctum Concilium 36",
+    "fact": "Vernacular languages are also permitted in the Roman Rite.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0578",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What name is given to Christians killed for their faith?",
+    "answers": [
+      "Martyrs"
+    ],
+    "source": "CCC 2473",
+    "fact": "The word originally means witness.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0579",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which agreement of 313 is associated with religious toleration under Constantine and Licinius?",
+    "answers": [
+      "Edict of Milan"
+    ],
+    "source": "Lactantius, On the Deaths of the Persecutors 48",
+    "fact": "It provided for restoration of confiscated Christian property.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0580",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which council in 381 expanded the Nicene confession of faith?",
+    "answers": [
+      "First Council of Constantinople"
+    ],
+    "source": "Niceno-Constantinopolitan Creed",
+    "fact": "The creed affirms the divinity of the Holy Spirit.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0581",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which council in 1414–1418 helped end the Western Schism?",
+    "answers": [
+      "Council of Constance"
+    ],
+    "source": "Council of Constance records",
+    "fact": "Martin V was elected in 1417.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0582",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which council in the fifteenth century issued Laetentur Caeli?",
+    "answers": [
+      "Council of Florence"
+    ],
+    "source": "Laetentur Caeli, 1439",
+    "fact": "The decree sought reunion with the Greek Church.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0583",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which emperor was baptised shortly before his death in 337?",
+    "answers": [
+      "Constantine"
+    ],
+    "source": "Eusebius, Life of Constantine 4",
+    "fact": "His baptism occurred near Nicomedia.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0584",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which missionary brothers are associated with the Christianisation of the Slavs?",
+    "answers": [
+      "Cyril and Methodius"
+    ],
+    "source": "John Paul II, Slavorum Apostoli",
+    "fact": "Their mission fostered worship in a Slavic language.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0585",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which king of the Franks was baptised by Remigius?",
+    "answers": [
+      "Clovis"
+    ],
+    "source": "Gregory of Tours, History of the Franks 2",
+    "fact": "His conversion influenced Frankish Christianity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0586",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope crowned Charlemagne emperor in 800?",
+    "answers": [
+      "Leo III"
+    ],
+    "source": "Royal Frankish Annals, 800",
+    "fact": "The coronation occurred on Christmas Day.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0587",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope called the First Crusade at Clermont?",
+    "answers": [
+      "Urban II"
+    ],
+    "source": "Council of Clermont, 1095",
+    "fact": "Several medieval accounts preserve versions of his appeal.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0588",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which treaty of 1929 established Vatican City State?",
+    "answers": [
+      "Lateran Treaty"
+    ],
+    "source": "Lateran Pacts, 1929",
+    "fact": "It resolved the Roman Question.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0589",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which council condemned the teachings of Monothelitism in 680–681?",
+    "answers": [
+      "Third Council of Constantinople"
+    ],
+    "source": "Council acts, 680–681",
+    "fact": "It affirmed two natural wills in Christ.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0590",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which council issued the decree Cantate Domino in 1442?",
+    "answers": [
+      "Council of Florence"
+    ],
+    "source": "Cantate Domino, 1442",
+    "fact": "The decree addressed reunion with the Coptic Church.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0591",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What gesture begins In the name of the Father, and of the Son, and of the Holy Spirit?",
+    "answers": [
+      "Sign of the Cross"
+    ],
+    "source": "CCC 2157",
+    "fact": "It marks Christian prayer with the Trinity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0592",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What word means praise the Lord and is sung especially during Easter?",
+    "answers": [
+      "Alleluia"
+    ],
+    "source": "Psalm 150; Roman Missal",
+    "fact": "It comes from Hebrew.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0593",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the traditional name for a nine-day period of prayer?",
+    "answers": [
+      "Novena"
+    ],
+    "source": "Directory on Popular Piety",
+    "fact": "It recalls the disciples' prayer before Pentecost.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0594",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the devotion following Jesus' journey to Calvary?",
+    "answers": [
+      "Stations of the Cross"
+    ],
+    "source": "Directory on Popular Piety 131–135",
+    "fact": "The traditional form has fourteen stations.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0595",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the prayer asking God to bless food before eating?",
+    "answers": [
+      "Grace before meals"
+    ],
+    "source": "CCC 2698",
+    "fact": "Daily prayer includes thanksgiving at meals.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0596",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of a prayer expressing sorrow for sins?",
+    "answers": [
+      "Act of Contrition"
+    ],
+    "source": "Rite of Penance",
+    "fact": "It expresses repentance and a desire to amend one's life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0597",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the short prayer Glory be to the Father?",
+    "answers": [
+      "Glory Be"
+    ],
+    "source": "Liturgy of the Hours",
+    "fact": "It is a doxology praising the Trinity.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0598",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the prayer professing belief in God the Father almighty, Creator of heaven and earth?",
+    "answers": [
+      "Apostles' Creed"
+    ],
+    "source": "CCC 194",
+    "fact": "It is an ancient baptismal profession.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0599",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the traditional Latin title of the prayer We fly to thy protection?",
+    "answers": [
+      "Sub Tuum Praesidium"
+    ],
+    "source": "Ancient Marian prayer tradition",
+    "fact": "It is among the oldest surviving Marian prayers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0600",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the Latin title of the hymn beginning Godhead here in hiding?",
+    "answers": [
+      "Adoro Te Devote"
+    ],
+    "source": "Traditional Eucharistic hymn",
+    "fact": "It is traditionally attributed to Thomas Aquinas.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0601",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the Latin title of the hymn beginning O saving Victim?",
+    "answers": [
+      "O Salutaris Hostia"
+    ],
+    "source": "Traditional Eucharistic hymn",
+    "fact": "It consists of the closing stanzas of Verbum Supernum.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0602",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the Latin title of the hymn beginning Down in adoration falling?",
+    "answers": [
+      "Tantum Ergo"
+    ],
+    "source": "Traditional Eucharistic hymn",
+    "fact": "It consists of the final stanzas of Pange Lingua.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0603",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the prayer invoking Christ's mercy using Lord Jesus Christ, Son of God?",
+    "answers": [
+      "Jesus Prayer"
+    ],
+    "source": "CCC 2667",
+    "fact": "It is central to Eastern Christian spirituality.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0604",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the morning office in the Liturgy of the Hours?",
+    "answers": [
+      "Lauds"
+    ],
+    "source": "General Instruction of the Liturgy of the Hours 37–40",
+    "fact": "It is one of the two principal daily hours.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0605",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the evening office in the Liturgy of the Hours?",
+    "answers": [
+      "Vespers"
+    ],
+    "source": "General Instruction of the Liturgy of the Hours 39",
+    "fact": "The Magnificat is its Gospel canticle.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0606",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the night prayer before retiring?",
+    "answers": [
+      "Compline"
+    ],
+    "source": "General Instruction of the Liturgy of the Hours 84",
+    "fact": "It traditionally includes the Nunc Dimittis.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0607",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the Latin title of the prayer beginning Eternal rest grant unto them?",
+    "answers": [
+      "Requiem Aeternam"
+    ],
+    "source": "Roman liturgical tradition",
+    "fact": "It is used in prayers for the dead.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0608",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the repeated invocations asking saints to pray for us?",
+    "answers": [
+      "Litany of the Saints"
+    ],
+    "source": "Roman Ritual",
+    "fact": "It is used in ordinations and at the Easter Vigil.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0609",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the Latin title of the hymn beginning Creator of the stars of night?",
+    "answers": [
+      "Conditor Alme Siderum"
+    ],
+    "source": "Liturgy of the Hours, Advent",
+    "fact": "It is traditionally sung at Advent Vespers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0610",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the Latin title of the hymn beginning The royal banners forward go?",
+    "answers": [
+      "Vexilla Regis"
+    ],
+    "source": "Venantius Fortunatus, Vexilla Regis",
+    "fact": "It was composed in the sixth century.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0611",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor was the first woman proclaimed a Doctor of the Church in 1970?",
+    "answers": [
+      "Teresa of Ávila"
+    ],
+    "source": "Paul VI, proclamation 27 September 1970",
+    "fact": "Her writings describe contemplative prayer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0612",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor was bishop of Hippo in North Africa?",
+    "answers": [
+      "Augustine"
+    ],
+    "source": "Possidius, Life of Augustine",
+    "fact": "Hippo is in present-day Algeria.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0613",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor was a Carmelite friar who collaborated with Teresa of Ávila?",
+    "answers": [
+      "John of the Cross"
+    ],
+    "source": "Carmelite history",
+    "fact": "He helped reform the male branch of the order.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0614",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor was a Dominican theologian whose feast is 28 January?",
+    "answers": [
+      "Thomas Aquinas"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "The date recalls the transfer of his relics to Toulouse.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0615",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor was a pope known as Gregory the Great?",
+    "answers": [
+      "Gregory I"
+    ],
+    "source": "Roman Martyrology, 3 September",
+    "fact": "His pastoral writings influenced medieval bishops.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0616",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor was a Franciscan theologian and minister general of his order?",
+    "answers": [
+      "Bonaventure"
+    ],
+    "source": "Franciscan history",
+    "fact": "He helped shape the order's institutional life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0617",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor was a bishop of Geneva and patron of writers?",
+    "answers": [
+      "Francis de Sales"
+    ],
+    "source": "Pius XI, Rerum Omnium Perturbationem",
+    "fact": "His spirituality addressed laypeople as well as religious.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0618",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor was a German abbess known for visions and music?",
+    "answers": [
+      "Hildegard of Bingen"
+    ],
+    "source": "Benedict XVI, proclamation 2012",
+    "fact": "Her surviving works include liturgical songs.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0619",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote The City of God?",
+    "answers": [
+      "Augustine"
+    ],
+    "source": "De Civitate Dei",
+    "fact": "The work responds to questions raised by Rome's sack in 410.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0620",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote the work On Christian Doctrine?",
+    "answers": [
+      "Augustine"
+    ],
+    "source": "De Doctrina Christiana",
+    "fact": "It discusses interpretation and teaching of Scripture.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0621",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote the treatise On the Love of God?",
+    "answers": [
+      "Francis de Sales"
+    ],
+    "source": "Treatise on the Love of God",
+    "fact": "It explores the growth of divine love.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0622",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote The Book of Her Life?",
+    "answers": [
+      "Teresa of Ávila"
+    ],
+    "source": "Libro de la Vida",
+    "fact": "It describes her spiritual experiences and reform.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0623",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote The Ascent of Mount Carmel?",
+    "answers": [
+      "John of the Cross"
+    ],
+    "source": "Subida del Monte Carmelo",
+    "fact": "It discusses detachment and union with God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0624",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote the work On the Duties of the Clergy?",
+    "answers": [
+      "Ambrose"
+    ],
+    "source": "De Officiis",
+    "fact": "It adapts classical ethical themes to Christian life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0625",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote the Demonstration of the Apostolic Preaching?",
+    "answers": [
+      "Irenaeus of Lyons"
+    ],
+    "source": "Demonstration of the Apostolic Preaching",
+    "fact": "The work outlines salvation history and Christian belief.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0626",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote the work The Development of Christian Doctrine?",
+    "answers": [
+      "John Henry Newman"
+    ],
+    "source": "An Essay on the Development of Christian Doctrine",
+    "fact": "It examines continuity and growth in Christian teaching.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0627",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote the work Preparation for Death?",
+    "answers": [
+      "Alphonsus Liguori"
+    ],
+    "source": "Preparation for Death",
+    "fact": "It contains meditations on eternal life and conversion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0628",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor wrote the work On the Incarnation against Nestorius?",
+    "answers": [
+      "Cyril of Alexandria"
+    ],
+    "source": "On the Incarnation of the Only-Begotten",
+    "fact": "His theology emphasises the unity of Christ's person.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0629",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor wrote the work De Trinitate in twelve books while in exile?",
+    "answers": [
+      "Hilary of Poitiers"
+    ],
+    "source": "De Trinitate",
+    "fact": "It defends the divinity of the Son.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0630",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor delivered the Five Theological Orations in Constantinople?",
+    "answers": [
+      "Gregory of Nazianzus"
+    ],
+    "source": "Orations 27–31",
+    "fact": "They earned him the traditional title The Theologian.",
+    "points": 1,
+    "verification": "reference_pending"
   }
 ]
