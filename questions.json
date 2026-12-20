@@ -10838,5 +10838,1276 @@
     "fact": "Peter makes this profession after many disciples leave Jesus following the Bread of Life discourse. The passage is particularly significant in Catholic reflection on the Eucharist.",
     "points": 3,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0716",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "How many candles are on a traditional Advent wreath, excluding an optional Christ candle?",
+    "answers": [
+      "Four"
+    ],
+    "source": "Advent wreath tradition",
+    "fact": "One additional candle is lit each Sunday.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0717",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What colour is the third Advent wreath candle traditionally?",
+    "answers": [
+      "Rose"
+    ],
+    "source": "Roman Advent tradition",
+    "fact": "Rose expresses joy as Christmas approaches.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0718",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What town is named in O Little Town of Bethlehem?",
+    "answers": [
+      "Bethlehem"
+    ],
+    "source": "Phillips Brooks, O Little Town of Bethlehem",
+    "fact": "Brooks wrote the carol after visiting the Holy Land.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0719",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which carol begins Silent night, holy night?",
+    "answers": [
+      "Silent Night"
+    ],
+    "source": "Joseph Mohr, Stille Nacht",
+    "fact": "The carol originated in Austria.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0720",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who announced to Mary that she would bear Jesus?",
+    "answers": [
+      "Gabriel"
+    ],
+    "source": "Luke 1:26–38",
+    "fact": "The Annunciation is celebrated on 25 March.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0721",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was Mary's husband?",
+    "answers": [
+      "Joseph"
+    ],
+    "source": "Matthew 1:18–25",
+    "fact": "Matthew recounts his dream about the child.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0722",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was Jesus laid in after his birth?",
+    "answers": [
+      "Manger"
+    ],
+    "source": "Luke 2:7",
+    "fact": "A manger is a feeding trough.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0723",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who received the angelic announcement while tending flocks?",
+    "answers": [
+      "Shepherds"
+    ],
+    "source": "Luke 2:8–14",
+    "fact": "They subsequently visited Bethlehem.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0724",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What guided the Magi to Jesus?",
+    "answers": [
+      "Star"
+    ],
+    "source": "Matthew 2:2–10",
+    "fact": "Matthew alone narrates their visit.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0725",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which king sought the infant Jesus?",
+    "answers": [
+      "Herod"
+    ],
+    "source": "Matthew 2",
+    "fact": "Joseph was warned to flee.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0726",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "To which country did the Holy Family flee?",
+    "answers": [
+      "Egypt"
+    ],
+    "source": "Matthew 2:13–15",
+    "fact": "Matthew connects the journey with Hosea.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0727",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which carol invites the faithful to come to Bethlehem?",
+    "answers": [
+      "O Come All Ye Faithful"
+    ],
+    "source": "Adeste Fideles",
+    "fact": "The Latin carol is sung internationally.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0728",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which carol asks what child is sleeping on Mary's lap?",
+    "answers": [
+      "What Child Is This"
+    ],
+    "source": "William Chatterton Dix",
+    "fact": "Its familiar melody is Greensleeves.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0729",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which carol describes a little Lord Jesus asleep on the hay?",
+    "answers": [
+      "Away in a Manger"
+    ],
+    "source": "Traditional carol",
+    "fact": "Its authorship is uncertain.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0730",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which carol begins Joy to the world?",
+    "answers": [
+      "Joy to the World"
+    ],
+    "source": "Isaac Watts, 1719",
+    "fact": "The text is inspired by Psalm 98.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0731",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which carol features the refrain Gloria in excelsis Deo?",
+    "answers": [
+      "Angels We Have Heard on High"
+    ],
+    "source": "Traditional French carol",
+    "fact": "The refrain means glory to God in the highest.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0732",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What date is Christmas Day in the Roman calendar?",
+    "answers": [
+      "25 December"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "The celebration begins liturgically the evening before.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0733",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of a display depicting Jesus' birth?",
+    "answers": [
+      "Nativity scene"
+    ],
+    "source": "Franciscan tradition",
+    "fact": "Such displays depict the manger and surrounding figures.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0734",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the season of preparation before Christmas called?",
+    "answers": [
+      "Advent"
+    ],
+    "source": "Universal Norms 39",
+    "fact": "It also looks forward to Christ's return.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0735",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with the first living Nativity at Greccio?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "source": "Thomas of Celano, First Life 30",
+    "fact": "The celebration took place in 1223.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0736",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which carol begins Hark! the herald angels sing?",
+    "answers": [
+      "Hark the Herald Angels Sing"
+    ],
+    "source": "Charles Wesley, carol",
+    "fact": "The familiar text was adapted from Wesley's original.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0737",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint's feast is celebrated on 6 December?",
+    "answers": [
+      "Nicholas"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "His reputation for generosity inspired gift-giving customs.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0738",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of the angelic greeting prayer beginning Hail Mary?",
+    "answers": [
+      "Hail Mary"
+    ],
+    "source": "Luke 1:28,42; Catholic tradition",
+    "fact": "Its first part draws on two greetings in Luke.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0739",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which carol asks God to ransom captive Israel?",
+    "answers": [
+      "O Come O Come Emmanuel"
+    ],
+    "source": "Veni Emmanuel",
+    "fact": "The hymn draws on Advent antiphons.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0740",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What does the name Emmanuel mean?",
+    "answers": [
+      "God with us"
+    ],
+    "source": "Matthew 1:23",
+    "fact": "Matthew connects the name with Isaiah.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0741",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet foretold a ruler coming from Bethlehem?",
+    "answers": [
+      "Micah"
+    ],
+    "source": "Micah 5:2",
+    "fact": "Matthew cites this prophecy in the Magi narrative.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0742",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet describes a shoot from the stump of Jesse?",
+    "answers": [
+      "Isaiah"
+    ],
+    "source": "Isaiah 11:1",
+    "fact": "The image inspires Jesse trees.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0743",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who was Jesse's famous royal son?",
+    "answers": [
+      "David"
+    ],
+    "source": "1 Samuel 16",
+    "fact": "The Jesse tree recalls Christ's ancestry.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0744",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the Latin name of the third Sunday of Advent?",
+    "answers": [
+      "Gaudete"
+    ],
+    "source": "Roman Missal, Third Sunday of Advent",
+    "fact": "The entrance antiphon calls believers to rejoice.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0745",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What prayer is traditionally associated with the bells at morning, noon and evening?",
+    "answers": [
+      "Angelus"
+    ],
+    "source": "Catholic devotional tradition",
+    "fact": "It commemorates the Incarnation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0746",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Gospel recounts the visit of the shepherds?",
+    "answers": [
+      "Luke"
+    ],
+    "source": "Luke 2",
+    "fact": "Matthew instead recounts the Magi.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0747",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Gospel recounts the visit of the Magi?",
+    "answers": [
+      "Matthew"
+    ],
+    "source": "Matthew 2",
+    "fact": "Their number is not stated in the text.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0748",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Roman emperor is named in Luke's census narrative?",
+    "answers": [
+      "Augustus"
+    ],
+    "source": "Luke 2:1",
+    "fact": "His decree frames the journey to Bethlehem.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0749",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which priest was the father of John the Baptist?",
+    "answers": [
+      "Zechariah"
+    ],
+    "source": "Luke 1",
+    "fact": "His song of praise is the Benedictus.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0750",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which elderly prophetess recognised Jesus at the Temple?",
+    "answers": [
+      "Anna"
+    ],
+    "source": "Luke 2:36–38",
+    "fact": "Luke identifies her as belonging to the tribe of Asher.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0751",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which man at the Temple prayed the Nunc Dimittis?",
+    "answers": [
+      "Simeon"
+    ],
+    "source": "Luke 2:25–32",
+    "fact": "His canticle is used at Night Prayer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0752",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the Latin title of O Come All Ye Faithful?",
+    "answers": [
+      "Adeste Fideles"
+    ],
+    "source": "Traditional Latin carol",
+    "fact": "Its authorship has been debated.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0753",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the German title of Silent Night?",
+    "answers": [
+      "Stille Nacht"
+    ],
+    "source": "Mohr and Gruber, 1818",
+    "fact": "It was first performed in Oberndorf.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0754",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which carol uses the melody Greensleeves?",
+    "answers": [
+      "What Child Is This"
+    ],
+    "source": "William Chatterton Dix",
+    "fact": "Dix's words were written in the nineteenth century.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0755",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which carol tells of a king looking out on the feast of Stephen?",
+    "answers": [
+      "Good King Wenceslas"
+    ],
+    "source": "John Mason Neale, 1853",
+    "fact": "The text celebrates generosity to the poor.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0756",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is celebrated on 13 December and associated with candlelit processions?",
+    "answers": [
+      "Lucy"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "Her name is associated with light.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0757",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the Mexican tradition reenacting Mary and Joseph seeking lodging?",
+    "answers": [
+      "Las Posadas"
+    ],
+    "source": "Mexican Catholic tradition",
+    "fact": "It is traditionally observed over nine evenings.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0758",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the Filipino series of dawn Masses before Christmas?",
+    "answers": [
+      "Simbang Gabi"
+    ],
+    "source": "Philippine Catholic tradition",
+    "fact": "The novena traditionally begins on 16 December.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0759",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the Advent devotion using ornaments representing salvation history?",
+    "answers": [
+      "Jesse tree"
+    ],
+    "source": "Isaiah 11:1; devotional tradition",
+    "fact": "Its symbols trace biblical events and ancestors.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0760",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which carol was originally a poem by Christina Rossetti about a bleak winter?",
+    "answers": [
+      "In the Bleak Midwinter"
+    ],
+    "source": "Christina Rossetti, A Christmas Carol",
+    "fact": "Gustav Holst composed one familiar setting.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0761",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which carol recounts the slaughter of the Holy Innocents?",
+    "answers": [
+      "Coventry Carol"
+    ],
+    "source": "Coventry pageant tradition",
+    "fact": "It is a lament sung by mothers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0762",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the Latin title of the song of Mary in Luke 1?",
+    "answers": [
+      "Magnificat"
+    ],
+    "source": "Luke 1:46–55",
+    "fact": "It is prayed at Vespers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0763",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast on 8 December celebrates Mary's preservation from original sin?",
+    "answers": [
+      "Immaculate Conception"
+    ],
+    "source": "General Roman Calendar",
+    "fact": "It concerns Mary's conception, not Jesus' conception.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0764",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "On which date do the traditional Roman O Antiphons begin?",
+    "answers": [
+      "17 December"
+    ],
+    "source": "Liturgy of the Hours, Advent",
+    "fact": "They accompany the Magnificat in the final days before Christmas.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0765",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which O Antiphon is sung on 17 December?",
+    "answers": [
+      "O Sapientia"
+    ],
+    "source": "Liturgy of the Hours, 17 December",
+    "fact": "It invokes divine Wisdom.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0766",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which O Antiphon is sung on 18 December?",
+    "answers": [
+      "O Adonai"
+    ],
+    "source": "Liturgy of the Hours, 18 December",
+    "fact": "Adonai is a title for the Lord.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0767",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which O Antiphon is sung on 19 December?",
+    "answers": [
+      "O Radix Jesse"
+    ],
+    "source": "Liturgy of the Hours, 19 December",
+    "fact": "It invokes the Root of Jesse.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0768",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which O Antiphon is sung on 20 December?",
+    "answers": [
+      "O Clavis David"
+    ],
+    "source": "Liturgy of the Hours, 20 December",
+    "fact": "It invokes the Key of David.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0769",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which O Antiphon is sung on 21 December?",
+    "answers": [
+      "O Oriens"
+    ],
+    "source": "Liturgy of the Hours, 21 December",
+    "fact": "It invokes the rising light.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0770",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which O Antiphon is sung on 22 December?",
+    "answers": [
+      "O Rex Gentium"
+    ],
+    "source": "Liturgy of the Hours, 22 December",
+    "fact": "It invokes the King of the nations.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0771",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which O Antiphon is sung on 23 December?",
+    "answers": [
+      "O Emmanuel"
+    ],
+    "source": "Liturgy of the Hours, 23 December",
+    "fact": "It invokes God with us.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0772",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What Latin phrase is formed by reading the initials of the seven O Antiphon titles in reverse order?",
+    "answers": [
+      "Ero cras"
+    ],
+    "source": "Traditional O Antiphon acrostic",
+    "fact": "The phrase means tomorrow I shall be.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0773",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who wrote the original German words of Silent Night?",
+    "answers": [
+      "Joseph Mohr"
+    ],
+    "source": "Silent Night historical records",
+    "fact": "Mohr was an Austrian priest.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0774",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who composed the melody of Silent Night?",
+    "answers": [
+      "Franz Xaver Gruber"
+    ],
+    "source": "Silent Night historical records",
+    "fact": "Gruber was a teacher and organist.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0775",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who wrote the words of O Little Town of Bethlehem?",
+    "answers": [
+      "Phillips Brooks"
+    ],
+    "source": "Carols historical records",
+    "fact": "He was an American Episcopal clergyman.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0776",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who composed the tune St Louis for O Little Town of Bethlehem?",
+    "answers": [
+      "Lewis Redner"
+    ],
+    "source": "Carols historical records",
+    "fact": "It is one of several melodies used for the carol.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0777",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who wrote the original text of Hark the Herald Angels Sing?",
+    "answers": [
+      "Charles Wesley"
+    ],
+    "source": "Hymns and Sacred Poems, 1739",
+    "fact": "The text was subsequently revised.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0778",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which composer wrote the music adapted into the familiar tune of Hark the Herald Angels Sing?",
+    "answers": [
+      "Felix Mendelssohn"
+    ],
+    "source": "Festgesang, 1840",
+    "fact": "The music originally commemorated printing.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0779",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who wrote the text of Joy to the World?",
+    "answers": [
+      "Isaac Watts"
+    ],
+    "source": "The Psalms of David Imitated, 1719",
+    "fact": "It is a Christian adaptation of Psalm 98.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0780",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who wrote the English words of Good King Wenceslas?",
+    "answers": [
+      "John Mason Neale"
+    ],
+    "source": "Carols for Christmas-Tide, 1853",
+    "fact": "The melody comes from an older spring song.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0781",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the Latin title of the Advent hymn Creator of the Stars of Night?",
+    "answers": [
+      "Conditor Alme Siderum"
+    ],
+    "source": "Liturgy of the Hours, Advent",
+    "fact": "The hymn addresses Christ as creator and redeemer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0782",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which French carol is the source of O Holy Night?",
+    "answers": [
+      "Minuit Chrétiens"
+    ],
+    "source": "Placide Cappeau, Cantique de Noël",
+    "fact": "Adolphe Adam composed its music.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0783",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who composed the music for O Holy Night?",
+    "answers": [
+      "Adolphe Adam"
+    ],
+    "source": "Cantique de Noël, 1847",
+    "fact": "Adam also composed the ballet Giselle.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0784",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which prophet is quoted in Matthew 2:18 concerning Rachel weeping for her children?",
+    "answers": [
+      "Jeremiah"
+    ],
+    "source": "Jeremiah 31:15; Matthew 2:18",
+    "fact": "Matthew applies the lament to the Holy Innocents.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0785",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which priestly division did Zechariah belong to?",
+    "answers": [
+      "Abijah"
+    ],
+    "source": "Luke 1:5",
+    "fact": "Luke places him in a priestly family.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0786",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which tribe did the prophetess Anna belong to?",
+    "answers": [
+      "Asher"
+    ],
+    "source": "Luke 2:36",
+    "fact": "She is described as worshipping in the Temple.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0787",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of the traditional Christmas proclamation announcing Christ's birth in the chronology of salvation history?",
+    "answers": [
+      "Christmas Proclamation"
+    ],
+    "source": "Roman Martyrology, 25 December",
+    "fact": "It may be sung before Mass during the Night.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0788",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three gifts brought by the Magi.",
+    "answers": [
+      "Gold; frankincense; myrrh"
+    ],
+    "components": [
+      [
+        "gold"
+      ],
+      [
+        "frankincense"
+      ],
+      [
+        "myrrh"
+      ]
+    ],
+    "source": "Matthew 2:11",
+    "fact": "The gifts are traditionally interpreted as signs of kingship, divinity and mortality.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0789",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Complete the traditional carol Silent Night: Silent night, holy night; all is ___, all is ___; round yon ___ mother and child.",
+    "answers": [
+      "Calm; bright; virgin"
+    ],
+    "components": [
+      [
+        "calm"
+      ],
+      [
+        "bright"
+      ],
+      [
+        "virgin"
+      ]
+    ],
+    "source": "Silent Night, traditional English version",
+    "fact": "The original German carol was first performed in 1818.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0790",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Complete the traditional carol O Come All Ye Faithful: O come, all ye faithful, ___ and ___, O come ye, O come ye to ___.",
+    "answers": [
+      "Joyful; triumphant; Bethlehem"
+    ],
+    "components": [
+      [
+        "joyful"
+      ],
+      [
+        "triumphant"
+      ],
+      [
+        "bethlehem"
+      ]
+    ],
+    "source": "Adeste Fideles, Frederick Oakeley translation",
+    "fact": "The familiar English translation dates to the nineteenth century.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0791",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Complete the traditional carol Joy to the World: Joy to the world, the Lord is come! Let ___ receive her ___; let every ___ prepare him room.",
+    "answers": [
+      "Earth; King; heart"
+    ],
+    "components": [
+      [
+        "earth"
+      ],
+      [
+        "king"
+      ],
+      [
+        "heart"
+      ]
+    ],
+    "source": "Isaac Watts, Joy to the World",
+    "fact": "Watts adapted the imagery of Psalm 98.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0792",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Complete the traditional carol Hark the Herald Angels Sing: Glory to the newborn ___; peace on earth and mercy ___, God and sinners ___.",
+    "answers": [
+      "King; mild; reconciled"
+    ],
+    "components": [
+      [
+        "king"
+      ],
+      [
+        "mild"
+      ],
+      [
+        "reconciled"
+      ]
+    ],
+    "source": "Charles Wesley, traditional revised text",
+    "fact": "The familiar tune is adapted from music by Mendelssohn.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0793",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three people in the Holy Family.",
+    "answers": [
+      "Jesus; Mary; Joseph"
+    ],
+    "components": [
+      [
+        "jesus",
+        "christ"
+      ],
+      [
+        "mary"
+      ],
+      [
+        "joseph"
+      ]
+    ],
+    "source": "Matthew 1–2; Luke 1–2",
+    "fact": "The feast of the Holy Family falls within Christmas Time.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0794",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three saints celebrated on 26, 27 and 28 December respectively (the last is a group).",
+    "answers": [
+      "Stephen; John the Apostle; Holy Innocents"
+    ],
+    "components": [
+      [
+        "stephen"
+      ],
+      [
+        "john",
+        "john the apostle",
+        "john the evangelist"
+      ],
+      [
+        "holy innocents",
+        "innocents"
+      ]
+    ],
+    "source": "General Roman Calendar",
+    "fact": "These celebrations immediately follow Christmas Day.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0795",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the traditional three Magi (their names are not given in Scripture).",
+    "answers": [
+      "Caspar; Melchior; Balthazar"
+    ],
+    "components": [
+      [
+        "caspar",
+        "gaspar",
+        "jasper"
+      ],
+      [
+        "melchior"
+      ],
+      [
+        "balthazar",
+        "balthasar"
+      ]
+    ],
+    "source": "Western Christian tradition",
+    "fact": "Matthew gives neither their names nor their number.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0796",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Complete the traditional carol Away in a Manger: Away in a ___, no crib for a ___, the little Lord Jesus laid down his sweet ___.",
+    "answers": [
+      "Manger; bed; head"
+    ],
+    "components": [
+      [
+        "manger"
+      ],
+      [
+        "bed"
+      ],
+      [
+        "head"
+      ]
+    ],
+    "source": "Away in a Manger, traditional text",
+    "fact": "The carol was once incorrectly attributed to Martin Luther.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0797",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three O Antiphon titles used on 17, 18 and 19 December, in order.",
+    "answers": [
+      "O Sapientia; O Adonai; O Radix Jesse"
+    ],
+    "components": [
+      [
+        "o sapientia",
+        "sapientia",
+        "wisdom"
+      ],
+      [
+        "o adonai",
+        "adonai",
+        "lord"
+      ],
+      [
+        "o radix jesse",
+        "radix jesse",
+        "root of jesse"
+      ]
+    ],
+    "source": "Liturgy of the Hours, 17–19 December",
+    "fact": "The antiphons invoke Christ using biblical titles.",
+    "points": 3,
+    "verification": "reference_pending"
   }
 ]
