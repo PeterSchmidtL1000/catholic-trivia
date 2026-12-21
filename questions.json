@@ -14535,5 +14535,651 @@
     "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
     "points": 3,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0958",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Catholic religious order runs the observatory at Castel Gandolfo alongside its research activities in Arizona?",
+    "answers": [
+      "Jesuits"
+    ],
+    "source": "Vatican Observatory, institutional history",
+    "fact": "Jesuit astronomers conduct research using facilities in Italy and the United States.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0959",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which famous Italian scientist has a tomb in the Franciscan basilica of Santa Croce in Florence?",
+    "answers": [
+      "Galileo Galilei"
+    ],
+    "source": "Basilica of Santa Croce, monumental tombs",
+    "fact": "His monumental tomb was inaugurated in 1737, long after his death.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0960",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was canonised in 2025 and became widely known for documenting Eucharistic miracles using computers?",
+    "answers": [
+      "Carlo Acutis"
+    ],
+    "source": "Holy See, canonisation of Carlo Acutis",
+    "fact": "His interest in computers helped him share his Eucharistic devotion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0961",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Barcelona basilica designed by Antoni Gaudí has towers dedicated to the apostles, evangelists, Mary and Jesus?",
+    "answers": [
+      "Sagrada Família"
+    ],
+    "source": "Sagrada Família, architectural programme",
+    "fact": "Its planned central tower is dedicated to Jesus Christ.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0962",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which famous Catholic missionary saint was born in Skopje, now the capital of North Macedonia?",
+    "answers": [
+      "Mother Teresa"
+    ],
+    "source": "Holy See, biography of Teresa of Calcutta",
+    "fact": "She later founded the Missionaries of Charity in India.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0963",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is commemorated by the name of the Caribbean island Saint Lucia?",
+    "answers": [
+      "Lucy"
+    ],
+    "source": "Saint Lucia, national history",
+    "fact": "The island is one of the countries named after a woman.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0964",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which pope visited a synagogue in Rome in 1986, a landmark in modern Catholic-Jewish relations?",
+    "answers": [
+      "John Paul II"
+    ],
+    "source": "Holy See, visit to Rome synagogue, 1986",
+    "fact": "The visit was the first by a pope to that synagogue.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0965",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint's name is given to the San Andreas Fault in California through a Spanish place name?",
+    "answers": [
+      "Andrew the Apostle"
+    ],
+    "source": "US Geological Survey, San Andreas Fault; Spanish place names",
+    "fact": "The fault takes its name from San Andreas Lake, whose name means Saint Andrew.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0966",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Catholic religious order is associated with the invention of the modern system of musical solmisation by the monk Guido of Arezzo?",
+    "answers": [
+      "Benedictines"
+    ],
+    "source": "Guido of Arezzo, musical writings",
+    "fact": "The syllables ut, re, mi, fa, sol and la derive from a hymn to Saint John the Baptist.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0967",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was a teenage shepherdess who led French troops during the Hundred Years' War?",
+    "answers": [
+      "Joan of Arc"
+    ],
+    "source": "Trial records of Joan of Arc",
+    "fact": "Her rehabilitation trial overturned her original condemnation in 1456.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0968",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Catholic saint's father and mother were canonised together in 2015?",
+    "answers": [
+      "Thérèse of Lisieux"
+    ],
+    "source": "Holy See, canonisation of Louis and Zélie Martin",
+    "fact": "Her parents were the first married couple canonised together.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0969",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Catholic basilica in Rome incorporates an ancient pagan temple with a vast open circular hole in its dome?",
+    "answers": [
+      "Pantheon"
+    ],
+    "source": "Basilica of Santa Maria ad Martyres, history",
+    "fact": "The ancient building was consecrated as a church in 609.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0970",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was the mother of Emperor Constantine and is traditionally associated with finding the True Cross?",
+    "answers": [
+      "Helena"
+    ],
+    "source": "Socrates Scholasticus, Church History 1.17",
+    "fact": "Her pilgrimage to the Holy Land helped shape Christian sacred geography.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0971",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Franciscan friar's name is associated with the philosophical principle known as a razor?",
+    "answers": [
+      "William of Ockham"
+    ],
+    "source": "Medieval philosophy, Ockham's razor",
+    "fact": "The principle favours avoiding unnecessary assumptions; the familiar formulation is later.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0972",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Jesuit missionary presented European clocks to the Wanli Emperor's court in China?",
+    "answers": [
+      "Matteo Ricci"
+    ],
+    "source": "Ricci, missionary journals",
+    "fact": "Mechanical clocks helped Ricci gain access to elite circles in Ming China.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0973",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which inventor of a raised-dot reading system also played the organ in Paris churches?",
+    "answers": [
+      "Louis Braille"
+    ],
+    "source": "Braille biography, Institut National des Jeunes Aveugles",
+    "fact": "He developed the system as a teenager and was an accomplished organist.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0974",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Catholic religious order has a famous historic mission at San Ignacio Miní in Argentina?",
+    "answers": [
+      "Jesuits"
+    ],
+    "source": "UNESCO, Jesuit Missions of the Guaranis",
+    "fact": "The ruins preserve evidence of a remarkable network of mission settlements.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0975",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope commissioned Michelangelo to paint the Sistine Chapel ceiling?",
+    "answers": [
+      "Julius II"
+    ],
+    "source": "Vatican Museums, Sistine Chapel history",
+    "fact": "Michelangelo was primarily known as a sculptor when he undertook the commission.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0976",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Catholic priest and educator established the first school for deaf children in Paris that became a public institution?",
+    "answers": [
+      "Charles-Michel de l'Épée"
+    ],
+    "source": "Institut National de Jeunes Sourds de Paris, history",
+    "fact": "His teaching helped advance education through sign language.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0977",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Australian saint was briefly excommunicated in 1871 before the decision was reversed?",
+    "answers": [
+      "Mary MacKillop"
+    ],
+    "source": "Mary MacKillop historical biography",
+    "fact": "The bishop lifted the excommunication in 1872.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0978",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which English king's remains were discovered beneath a car park on the site of a former Franciscan friary in 2012?",
+    "answers": [
+      "Richard III"
+    ],
+    "source": "University of Leicester, Grey Friars project",
+    "fact": "Archaeologists located the grave beneath a modern car park.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0979",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which medieval English bishop is credited with establishing the university college now called Merton College, Oxford?",
+    "answers": [
+      "Walter de Merton"
+    ],
+    "source": "Merton College, foundation history",
+    "fact": "His statutes became influential in the development of collegiate universities.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0980",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Catholic nun became famous for founding the first major television network dedicated to Catholic programming in the United States?",
+    "answers": [
+      "Mother Angelica"
+    ],
+    "source": "EWTN, institutional history",
+    "fact": "The network began broadcasting from a garage studio in Alabama in 1981.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0981",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Catholic missionary priest is associated with the first published description of the giant panda for Western science?",
+    "answers": [
+      "Armand David"
+    ],
+    "source": "Muséum national d'Histoire naturelle, David collections",
+    "fact": "The Vincentian missionary also documented numerous other species in China.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0982",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Jesuit missionary and astronomer helped reform the Chinese calendar and became director of the imperial astronomical bureau?",
+    "answers": [
+      "Johann Adam Schall von Bell"
+    ],
+    "source": "Historical biography of Schall von Bell",
+    "fact": "His astronomical expertise brought him into the Qing imperial administration.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0983",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a former slave who became pope in the third century?",
+    "answers": [
+      "Callixtus I"
+    ],
+    "source": "Hippolytus, Refutation 9",
+    "fact": "The hostile ancient account describes his earlier enslavement and eventual rise to the papacy.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0984",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Jesuit astronomer has a lunar crater named after him and published a major lunar map in 1651?",
+    "answers": [
+      "Giovanni Battista Riccioli"
+    ],
+    "source": "Almagestum Novum, 1651",
+    "fact": "Many lunar feature names used today derive from the map produced with Francesco Maria Grimaldi.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0985",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Jesuit scientist coined the term diffraction after experiments with light?",
+    "answers": [
+      "Francesco Maria Grimaldi"
+    ],
+    "source": "Physico-mathesis de lumine, 1665",
+    "fact": "His experiments showed light spreading around obstacles.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0986",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Jesuit missionary compiled a world map in Chinese in 1602?",
+    "answers": [
+      "Matteo Ricci"
+    ],
+    "source": "Kunyu Wanguo Quantu, 1602",
+    "fact": "The map introduced Chinese readers to a detailed European conception of world geography.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0987",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which medieval abbess wrote a work on natural history and composed the musical drama Ordo Virtutum?",
+    "answers": [
+      "Hildegard of Bingen"
+    ],
+    "source": "Physica; Ordo Virtutum",
+    "fact": "Her surviving work spans theology, music and natural knowledge.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0988",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Catholic bishop formulated the principle of superposition in geology and is often called a founder of stratigraphy?",
+    "answers": [
+      "Nicolas Steno"
+    ],
+    "source": "De solido intra solidum, 1669",
+    "fact": "He later became a Catholic bishop and was beatified in 1988.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0989",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Franciscan friar wrote the 1494 work that famously described double-entry bookkeeping?",
+    "answers": [
+      "Luca Pacioli"
+    ],
+    "source": "Summa de arithmetica, 1494",
+    "fact": "He documented an existing Venetian accounting method rather than inventing it.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0990",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Jesuit astronomer directed the Roman College observatory and pioneered the classification of stars by their spectra?",
+    "answers": [
+      "Angelo Secchi"
+    ],
+    "source": "Secchi, stellar spectroscopy research",
+    "fact": "His classification helped establish modern astrophysics.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0991",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which medieval cathedral contains a labyrinth famously walked by pilgrims and visitors in its nave?",
+    "answers": [
+      "Chartres Cathedral"
+    ],
+    "source": "Chartres Cathedral, labyrinth history",
+    "fact": "The labyrinth dates from the medieval building campaign.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0992",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Polish salt mine contains an elaborate underground chapel dedicated to Saint Kinga, with chandeliers made from salt crystals?",
+    "answers": [
+      "Wieliczka Salt Mine"
+    ],
+    "source": "Wieliczka Salt Mine, St Kinga Chapel",
+    "fact": "Miners carved religious sculptures and furnishings from rock salt.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0993",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Jesuit missionary was a pioneer of seismology in the Philippines and directed the Manila Observatory?",
+    "answers": [
+      "Federico Faura"
+    ],
+    "source": "Manila Observatory history",
+    "fact": "His work also helped develop typhoon forecasting.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0994",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Jesuit missionary and painter served at the Qing imperial court under the Chinese name Lang Shining?",
+    "answers": [
+      "Giuseppe Castiglione"
+    ],
+    "source": "Palace Museum, Qing court paintings",
+    "fact": "He blended European painting techniques with Chinese artistic conventions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0995",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Brazilian Catholic priest received US patents for wireless communication devices in 1904?",
+    "answers": [
+      "Roberto Landell de Moura"
+    ],
+    "source": "US patent records, 1904",
+    "fact": "His experiments explored wireless transmission of speech.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0996",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Catholic sister became the first woman to receive a doctorate in computer science in the United States in 1965?",
+    "answers": [
+      "Mary Kenneth Keller"
+    ],
+    "source": "University of Wisconsin and Clarke University historical records",
+    "fact": "She helped advance computer education and founded a computer science department.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0997",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three figures associated with double-entry bookkeeping, stellar spectral classification and the principle of geological superposition.",
+    "answers": [
+      "Luca Pacioli; Angelo Secchi; Nicolas Steno"
+    ],
+    "components": [
+      [
+        "Luca Pacioli"
+      ],
+      [
+        "Angelo Secchi"
+      ],
+      [
+        "Nicolas Steno"
+      ]
+    ],
+    "source": "Pacioli, Summa; Secchi, stellar spectroscopy; Steno, De solido",
+    "fact": "A friar, a Jesuit and a future bishop contributed to three very different disciplines.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0998",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three countries containing the Sagrada Família, Wieliczka Salt Mine chapel and the Jesuit ruins of San Ignacio Miní.",
+    "answers": [
+      "Spain; Poland; Argentina"
+    ],
+    "components": [
+      [
+        "Spain"
+      ],
+      [
+        "Poland"
+      ],
+      [
+        "Argentina"
+      ]
+    ],
+    "source": "Sagrada Família; Wieliczka; UNESCO Jesuit Missions",
+    "fact": "These sites demonstrate very different forms of Catholic architecture.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0999",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three figures associated with the Chinese world map of 1602, the description of the giant panda for Western science and the first US computer science doctorate awarded to a woman.",
+    "answers": [
+      "Matteo Ricci; Armand David; Mary Kenneth Keller"
+    ],
+    "components": [
+      [
+        "Matteo Ricci"
+      ],
+      [
+        "Armand David"
+      ],
+      [
+        "Mary Kenneth Keller"
+      ]
+    ],
+    "source": "Kunyu Wanguo Quantu; museum collections; university records",
+    "fact": "Catholic religious life has intersected with geography, zoology and computing.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1000",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three figures associated with the musical syllables ut-re-mi, the lunar map of 1651 and the wireless communication patents of 1904.",
+    "answers": [
+      "Guido of Arezzo; Giovanni Battista Riccioli; Roberto Landell de Moura"
+    ],
+    "components": [
+      [
+        "Guido of Arezzo"
+      ],
+      [
+        "Giovanni Battista Riccioli"
+      ],
+      [
+        "Roberto Landell de Moura"
+      ]
+    ],
+    "source": "Guido musical writings; Almagestum Novum; US patent records",
+    "fact": "Their contributions span nearly a millennium.",
+    "points": 3,
+    "verification": "reference_pending"
   }
 ]
