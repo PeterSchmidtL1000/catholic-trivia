@@ -12109,5 +12109,1223 @@
     "fact": "The antiphons invoke Christ using biblical titles.",
     "points": 3,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0798",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally said to have joked that he needed turning over while being roasted?",
+    "answers": [
+      "Lawrence"
+    ],
+    "source": "Ambrose, De Officiis 1.41",
+    "fact": "The famous quip is a martyrdom tradition, not a contemporary transcript. It is why Lawrence is associated with cooks and comedians.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0799",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted with a gridiron rather than a musical instrument or a sword?",
+    "answers": [
+      "Lawrence"
+    ],
+    "source": "Traditional iconography",
+    "fact": "The gridiron is a reference to the traditional account of his martyrdom.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0800",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is said to have preached to birds?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "source": "Thomas of Celano, First Life 58",
+    "fact": "The account describes birds listening to his exhortation to praise their Creator.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0801",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally said to have negotiated peace with a wolf in Gubbio?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "source": "Little Flowers of Saint Francis 21",
+    "fact": "The story describes the wolf agreeing to stop terrorising the town in exchange for food.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0802",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is famously depicted fighting a dragon?",
+    "answers": [
+      "George"
+    ],
+    "source": "Golden Legend, Saint George",
+    "fact": "The dragon is a medieval legend rather than a verified episode from his life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0803",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally invoked when you cannot find your keys?",
+    "answers": [
+      "Anthony of Padua"
+    ],
+    "source": "Franciscan devotional tradition",
+    "fact": "The custom is linked to a story about a missing book of psalms.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0804",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with a dog bringing him bread?",
+    "answers": [
+      "Roch"
+    ],
+    "source": "Traditional life of Saint Roch",
+    "fact": "According to legend, the dog fed him while he was ill and isolated.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0805",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally depicted carrying her eyes on a plate?",
+    "answers": [
+      "Lucy"
+    ],
+    "source": "Traditional iconography",
+    "fact": "The eye imagery developed in later devotional traditions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0806",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted carrying a church bell and is associated with pigs?",
+    "answers": [
+      "Anthony the Abbot"
+    ],
+    "source": "Medieval iconography and Antonine tradition",
+    "fact": "Antonine communities were historically associated with keeping pigs.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0807",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with a lion that supposedly helped bury him?",
+    "answers": [
+      "Paul of Thebes"
+    ],
+    "source": "Jerome, Life of Paul the First Hermit",
+    "fact": "Jerome's hagiography describes two lions digging the grave.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0808",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is famous for living on top of a pillar?",
+    "answers": [
+      "Simeon Stylites"
+    ],
+    "source": "Theodoret, Religious History 26",
+    "fact": "His unusual ascetic practice attracted crowds seeking advice.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0809",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is known for secretly giving money to save three young women from poverty?",
+    "answers": [
+      "Nicholas"
+    ],
+    "source": "Traditional life of Nicholas of Myra",
+    "fact": "The story is associated with the later custom of secret Christmas gifts.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0810",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally depicted carrying his own severed head?",
+    "answers": [
+      "Denis"
+    ],
+    "source": "Medieval hagiography of Saint Denis",
+    "fact": "The head-carrying motif is known as cephalophory and occurs in several saints' legends.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0811",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint was nicknamed the Flying Friar?",
+    "answers": [
+      "Joseph of Cupertino"
+    ],
+    "source": "Franciscan hagiography",
+    "fact": "Witness accounts of his reported levitations became a central feature of his reputation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0812",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally invoked by people with toothache?",
+    "answers": [
+      "Apollonia"
+    ],
+    "source": "Eusebius, Church History 6.41",
+    "fact": "Her patronage is connected to an account of her martyrdom involving her teeth.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0813",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with a miraculous fish containing a coin in its mouth?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "Matthew 17:24–27",
+    "fact": "The Gospel describes Jesus instructing Peter to find the coin to pay the temple tax.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0814",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with the traditional blessing of throats using two candles?",
+    "answers": [
+      "Blaise"
+    ],
+    "source": "Roman Ritual, blessing of throats",
+    "fact": "The custom recalls the tradition that he saved a child choking on a fishbone.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0815",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is the patron of television according to a declaration by Pius XII?",
+    "answers": [
+      "Clare of Assisi"
+    ],
+    "source": "Pius XII, 1958 proclamation",
+    "fact": "A tradition says she experienced a distant Christmas liturgy while confined to bed.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0816",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with a miraculous catch of fish and is patron of fishermen?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "Luke 5:1–11",
+    "fact": "Peter's former occupation became a natural basis for his patronage.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0817",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with a shamrock as a teaching aid?",
+    "answers": [
+      "Patrick"
+    ],
+    "source": "Irish devotional tradition",
+    "fact": "The shamrock explanation of the Trinity is a later tradition, not found in Patrick's surviving writings.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0818",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with a raven carrying away poisoned bread?",
+    "answers": [
+      "Benedict of Nursia"
+    ],
+    "source": "Gregory the Great, Dialogues 2.8",
+    "fact": "Gregory recounts Benedict instructing a raven to dispose of the loaf.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0819",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is known for a Christmas celebration involving a real ox and donkey at Greccio?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "source": "Thomas of Celano, First Life 30",
+    "fact": "The 1223 celebration helped popularise Nativity scenes.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0820",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is associated with the annual blessing of animals on 17 January?",
+    "answers": [
+      "Anthony the Abbot"
+    ],
+    "source": "Roman Ritual and popular devotion",
+    "fact": "The feast is an occasion for blessing pets and livestock.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0821",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle was bitten by a viper on Malta and shook it into a fire?",
+    "answers": [
+      "Paul"
+    ],
+    "source": "Acts 28:3–6",
+    "fact": "The islanders initially expected him to die, then dramatically changed their opinion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0822",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope was put on trial after his death in the Cadaver Synod?",
+    "answers": [
+      "Formosus"
+    ],
+    "source": "Historical accounts of the Cadaver Synod, 897",
+    "fact": "His corpse was exhumed and dressed in papal vestments for a trial.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0823",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope presided over the Cadaver Synod?",
+    "answers": [
+      "Stephen VI"
+    ],
+    "source": "Historical accounts of the Cadaver Synod, 897",
+    "fact": "The proceedings were subsequently repudiated.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0824",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint reportedly wore a deliberately ridiculous half-shaved beard to discourage excessive admiration?",
+    "answers": [
+      "Philip Neri"
+    ],
+    "source": "Early biographies of Philip Neri",
+    "fact": "Philip cultivated humility through eccentric behaviour and a refusal to take his own reputation too seriously.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0825",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is associated with a donkey reportedly kneeling before the Eucharist?",
+    "answers": [
+      "Anthony of Padua"
+    ],
+    "source": "Franciscan miracle tradition",
+    "fact": "The story is a devotional legend involving a hungry animal and a challenge to Eucharistic faith.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0826",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is associated with a fish sermon at Rimini?",
+    "answers": [
+      "Anthony of Padua"
+    ],
+    "source": "Little Flowers of Saint Francis, Anthony traditions",
+    "fact": "According to the legend, fish gathered to listen when people refused.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0827",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is traditionally said to have removed a thorn from a lion's paw in popular art, although the story was originally associated with another monk?",
+    "answers": [
+      "Jerome"
+    ],
+    "source": "Medieval Jerome legend",
+    "fact": "The lion story is also associated with Gerasimus and is not established biography.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0828",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's head is venerated in Siena while much of her body is in Rome?",
+    "answers": [
+      "Catherine of Siena"
+    ],
+    "source": "Basilica of San Domenico, Siena; Santa Maria sopra Minerva",
+    "fact": "Her relics are divided between the cities, making a visit to both rather different from visiting one grave.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0829",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's tongue is venerated at the basilica in Padua?",
+    "answers": [
+      "Anthony of Padua"
+    ],
+    "source": "Basilica of Saint Anthony, relic chapel",
+    "fact": "The relic is especially associated with his reputation as a preacher.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0830",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's right arm is venerated at the Church of the Gesù in Rome?",
+    "answers": [
+      "Francis Xavier"
+    ],
+    "source": "Church of the Gesù, relic tradition",
+    "fact": "The missionary's body is principally venerated in Goa.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0831",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's heart is venerated at Alba de Tormes?",
+    "answers": [
+      "Teresa of Ávila"
+    ],
+    "source": "Carmelite shrine, Alba de Tormes",
+    "fact": "The shrine also houses her tomb.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0832",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's incorrupt tongue is associated with the seal of confession and is venerated in Prague, although modern examination identified the tissue as brain matter?",
+    "answers": [
+      "John Nepomuk"
+    ],
+    "source": "Prague cathedral relic tradition; anthropological examination",
+    "fact": "The traditional identification of the relic and its scientific interpretation differ.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0833",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's feast is associated with a blessing of wine on 27 December?",
+    "answers": [
+      "John the Apostle"
+    ],
+    "source": "Roman Ritual, blessing of wine",
+    "fact": "A legend says John survived drinking poisoned wine.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0834",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is associated with the custom of burying a statue upside down to sell a house?",
+    "answers": [
+      "Joseph"
+    ],
+    "source": "Modern popular devotional custom",
+    "fact": "This is a folk practice, not a Church requirement or a guaranteed property strategy.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0835",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was nicknamed the Dumb Ox by fellow students according to tradition?",
+    "answers": [
+      "Thomas Aquinas"
+    ],
+    "source": "William of Tocco, Life of Thomas Aquinas",
+    "fact": "His quiet manner reportedly led others to underestimate him.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0836",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a former soldier who reportedly cut his cloak in half to share it?",
+    "answers": [
+      "Martin of Tours"
+    ],
+    "source": "Sulpicius Severus, Life of Martin 3",
+    "fact": "The account says he later dreamed of Christ wearing the donated half.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0837",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's feast is associated with the Swedish custom of wearing a crown of candles?",
+    "answers": [
+      "Lucy"
+    ],
+    "source": "Scandinavian Lucia tradition",
+    "fact": "Modern celebrations often use electric candles for safety.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0838",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is patron of comedians and is associated with a famously cheeky martyrdom story?",
+    "answers": [
+      "Lawrence"
+    ],
+    "source": "Ambrose, De Officiis 1.41; popular patronage",
+    "fact": "The story of his joke has outlived many details of his historical life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0839",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is said to have thrown himself into nettles and briars to resist temptation?",
+    "answers": [
+      "Benedict of Nursia"
+    ],
+    "source": "Gregory the Great, Dialogues 2.2",
+    "fact": "Gregory's account portrays a rather uncomfortable approach to asceticism.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0840",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a hermit whose traditional story says a raven delivered half a loaf each day?",
+    "answers": [
+      "Paul of Thebes"
+    ],
+    "source": "Jerome, Life of Paul",
+    "fact": "When Anthony visited, the raven reportedly delivered a whole loaf.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0841",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's traditional story involves a barrel of beer miraculously replenished for a community?",
+    "answers": [
+      "Brigid of Kildare"
+    ],
+    "source": "Irish hagiographical tradition",
+    "fact": "Beer appears in several stories of Brigid's hospitality.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0842",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a bishop of Myra and is sometimes said to have struck Arius at Nicaea?",
+    "answers": [
+      "Nicholas"
+    ],
+    "source": "Late medieval Nicholas legend",
+    "fact": "The famous slap is not attested in contemporary council records.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0843",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is associated with a rose-filled cloak shown to a bishop in Mexico?",
+    "answers": [
+      "Juan Diego"
+    ],
+    "source": "Nican Mopohua, Guadalupe tradition",
+    "fact": "The roses are part of the traditional account of the image on his tilma.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0844",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is associated with the traditional Italian festival involving large wooden structures called ceri in Gubbio?",
+    "answers": [
+      "Ubaldo"
+    ],
+    "source": "Festa dei Ceri, Gubbio",
+    "fact": "Teams carry enormous wooden structures through the town in his honour.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0845",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is associated with a spider in a chalice in a traditional story about his Mass?",
+    "answers": [
+      "Norbert of Xanten"
+    ],
+    "source": "Norbertine hagiographical tradition",
+    "fact": "The story is a legend about his trust during the liturgy, not a recommended response to insects.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0846",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the technical term for a saint depicted carrying their own head?",
+    "answers": [
+      "Cephalophore"
+    ],
+    "source": "Hagiographical terminology",
+    "fact": "The motif occurs in medieval accounts of Denis and other martyrs.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0847",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of the Roman church decorated with the bones of thousands of Capuchin friars?",
+    "answers": [
+      "Santa Maria della Concezione dei Cappuccini"
+    ],
+    "source": "Capuchin Crypt, Rome",
+    "fact": "The crypt arranges human bones into elaborate decorative patterns intended to recall mortality.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0848",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Czech town contains the famous Sedlec Ossuary with its bone chandelier?",
+    "answers": [
+      "Kutná Hora"
+    ],
+    "source": "Sedlec Ossuary historical records",
+    "fact": "The ossuary's nineteenth-century arrangements include a chandelier made of human bones.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0849",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Italian city is associated with the repeated public liquefaction of a relic of Saint Januarius's blood?",
+    "answers": [
+      "Naples"
+    ],
+    "source": "Naples Cathedral devotional tradition",
+    "fact": "The ceremony draws crowds; the phenomenon is a matter of devotion and investigation, not a required belief.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0850",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which English cathedral contains the site of Thomas Becket's medieval shrine, once a major destination for souvenir-buying pilgrims?",
+    "answers": [
+      "Canterbury Cathedral"
+    ],
+    "source": "Canterbury Cathedral history",
+    "fact": "Pilgrims purchased badges as mementos of their journey.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0851",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Irish-born hermit is traditionally associated with the patronage of gardeners in France?",
+    "answers": [
+      "Fiacre"
+    ],
+    "source": "Traditional life of Saint Fiacre",
+    "fact": "His name also became associated with hired carriages in Paris.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0852",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's name became associated with Parisian horse-drawn carriages because of a hotel bearing his image?",
+    "answers": [
+      "Fiacre"
+    ],
+    "source": "Historical etymology of fiacre",
+    "fact": "The French word fiacre came to mean a hired carriage.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0853",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was the name of the dog locally venerated in medieval France despite ecclesiastical opposition?",
+    "answers": [
+      "Guinefort"
+    ],
+    "source": "Stephen of Bourbon, account of Guinefort",
+    "fact": "Guinefort was never canonised; the local folk cult was condemned.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0854",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which medieval Dominican recorded and opposed the cult of the dog Guinefort?",
+    "answers": [
+      "Stephen of Bourbon"
+    ],
+    "source": "Stephen of Bourbon, exemplum on Guinefort",
+    "fact": "His account is evidence for a local folk cult, not official Catholic recognition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0855",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's relics were transported from Myra to Bari in 1087?",
+    "answers": [
+      "Nicholas"
+    ],
+    "source": "Basilica of San Nicola, Bari, translation history",
+    "fact": "The removal of the relics was celebrated in Bari as a translation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0856",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which city is home to the shrine of Saint Foy containing a gold-covered reliquary statue?",
+    "answers": [
+      "Conques"
+    ],
+    "source": "Abbey of Sainte-Foy, Conques",
+    "fact": "The statue incorporates precious materials and an older head.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0857",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is associated with the shrine of a holy well in Wales at Holywell?",
+    "answers": [
+      "Winefride"
+    ],
+    "source": "St Winefride's Well, shrine tradition",
+    "fact": "Her legend includes a spring appearing at the site of her martyrdom.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0858",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is traditionally said to have sailed in a stone boat to Brittany?",
+    "answers": [
+      "Budoc"
+    ],
+    "source": "Breton hagiographical tradition",
+    "fact": "Stone boats are a recurring motif in Celtic saints' legends.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0859",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Scottish city's coat of arms features a bird, tree, bell and fish associated with its patron saint?",
+    "answers": [
+      "Glasgow"
+    ],
+    "source": "Glasgow civic heraldry",
+    "fact": "The emblems recall legends associated with Saint Mungo.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0860",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is associated with a ring recovered from a fish in the Glasgow legend?",
+    "answers": [
+      "Kentigern"
+    ],
+    "source": "Jocelin of Furness, Life of Kentigern",
+    "fact": "The saint is also known as Mungo; the ring story is represented on Glasgow's arms.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0861",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's shrine in Rome contains a relic traditionally identified as a chains worn by him?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "San Pietro in Vincoli, shrine tradition",
+    "fact": "The basilica also houses Michelangelo's Moses.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0862",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope is traditionally associated with a dove whispering into his ear in medieval art?",
+    "answers": [
+      "Gregory the Great"
+    ],
+    "source": "Medieval Gregorian iconography",
+    "fact": "The dove symbolises inspiration by the Holy Spirit.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0863",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's medieval legend describes a voyage to an island that turned out to be a giant sea creature?",
+    "answers": [
+      "Brendan the Navigator"
+    ],
+    "source": "Navigatio Sancti Brendani",
+    "fact": "The creature is called Jasconius in the voyage narrative.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0864",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with a miraculous journey across the sea on his cloak?",
+    "answers": [
+      "Francis of Paola"
+    ],
+    "source": "Minim hagiographical tradition",
+    "fact": "The legend describes a crossing of the Strait of Messina.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0865",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's shrine in Goa houses most of his body, while his right arm is in Rome?",
+    "answers": [
+      "Francis Xavier"
+    ],
+    "source": "Basilica of Bom Jesus; Church of the Gesù",
+    "fact": "The missionary's relics are venerated on different continents.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0866",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is associated with the shrine of a severed hand in Budapest known as the Holy Right?",
+    "answers": [
+      "Stephen of Hungary"
+    ],
+    "source": "St Stephen's Basilica, Budapest",
+    "fact": "The relic is carried in a procession on the national feast.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0867",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's preserved body is venerated at the Church of Saint Zita in Lucca?",
+    "answers": [
+      "Zita"
+    ],
+    "source": "Basilica of San Frediano, Lucca",
+    "fact": "Zita was a domestic servant and is associated with household workers.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0868",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is traditionally said to have crossed the Irish Sea on a floating altar stone?",
+    "answers": [
+      "Piran"
+    ],
+    "source": "Cornish hagiographical tradition",
+    "fact": "He is associated with Cornwall and its black-and-white flag.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0869",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's legend describes a dragon being subdued with holy water in Tarascon?",
+    "answers": [
+      "Martha"
+    ],
+    "source": "Golden Legend, Saint Martha",
+    "fact": "The creature is known as the Tarasque.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0870",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the saints associated with these three traditional animal stories: wolf of Gubbio; sermon to fish at Rimini; raven removing poisoned bread.",
+    "answers": [
+      "Francis of Assisi; Anthony of Padua; Benedict of Nursia"
+    ],
+    "components": [
+      [
+        "francis",
+        "francis of assisi"
+      ],
+      [
+        "anthony",
+        "anthony of padua"
+      ],
+      [
+        "benedict",
+        "benedict of nursia"
+      ]
+    ],
+    "source": "Little Flowers; Gregory, Dialogues 2.8",
+    "fact": "These are hagiographical traditions, not independently established animal behaviour.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0871",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the saints traditionally associated with these three objects: gridiron; eyes on a plate; two crossed candles used to bless throats.",
+    "answers": [
+      "Lawrence; Lucy; Blaise"
+    ],
+    "components": [
+      [
+        "lawrence"
+      ],
+      [
+        "lucy"
+      ],
+      [
+        "blaise"
+      ]
+    ],
+    "source": "Traditional iconography; Roman Ritual",
+    "fact": "Saintly iconography can look like a particularly peculiar inventory.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0872",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three cities associated with these relics: Catherine of Siena's head; Anthony of Padua's tongue; Francis Xavier's principal tomb.",
+    "answers": [
+      "Siena; Padua; Old Goa"
+    ],
+    "components": [
+      [
+        "siena"
+      ],
+      [
+        "padua",
+        "padova"
+      ],
+      [
+        "goa",
+        "old goa"
+      ]
+    ],
+    "source": "Shrine historical records",
+    "fact": "Relics of the same saint can be venerated in different cities.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0873",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three saints associated with these traditional nicknames: Flying Friar; Dumb Ox; Poverello of Assisi.",
+    "answers": [
+      "Joseph of Cupertino; Thomas Aquinas; Francis of Assisi"
+    ],
+    "components": [
+      [
+        "joseph of cupertino"
+      ],
+      [
+        "thomas aquinas"
+      ],
+      [
+        "francis of assisi"
+      ]
+    ],
+    "source": "Franciscan and Dominican hagiography",
+    "fact": "The nicknames reflect very different reputations: reported levitation, quiet scholarship and poverty.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0874",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three animals in these traditions: Saint Roch's bread-delivering companion; Saint George's legendary opponent; Saint Jerome's companion in medieval art.",
+    "answers": [
+      "Dog; dragon; lion"
+    ],
+    "components": [
+      [
+        "dog"
+      ],
+      [
+        "dragon"
+      ],
+      [
+        "lion"
+      ]
+    ],
+    "source": "Traditional hagiography and iconography",
+    "fact": "The stories vary greatly in historical reliability.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0875",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three saints associated with these unusual traditions: blessing of wine on 27 December; blessing of throats; blessing of animals on 17 January.",
+    "answers": [
+      "John the Apostle; Blaise; Anthony the Abbot"
+    ],
+    "components": [
+      [
+        "john",
+        "john the apostle",
+        "john the evangelist"
+      ],
+      [
+        "blaise"
+      ],
+      [
+        "anthony the abbot",
+        "anthony the great"
+      ]
+    ],
+    "source": "Roman Ritual; popular devotional tradition",
+    "fact": "These blessings connect everyday concerns with prayer.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0876",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the three biblical figures associated with these incidents: coin in a fish; viper on Malta; falling asleep during a long sermon and falling from a window.",
+    "answers": [
+      "Peter; Paul; Eutychus"
+    ],
+    "components": [
+      [
+        "peter"
+      ],
+      [
+        "paul"
+      ],
+      [
+        "eutychus"
+      ]
+    ],
+    "source": "Matthew 17:24–27; Acts 28:3–6; Acts 20:9–12",
+    "fact": "The New Testament contains some remarkably unexpected episodes.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0877",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the saints associated with these traditional patronages: television; toothache; lost objects.",
+    "answers": [
+      "Clare of Assisi; Apollonia; Anthony of Padua"
+    ],
+    "components": [
+      [
+        "clare",
+        "clare of assisi"
+      ],
+      [
+        "apollonia"
+      ],
+      [
+        "anthony",
+        "anthony of padua"
+      ]
+    ],
+    "source": "Pius XII, 1958; traditional patronages",
+    "fact": "The patronages reflect a mixture of historical accounts and later devotional traditions.",
+    "points": 3,
+    "verification": "reference_pending"
   }
 ]
