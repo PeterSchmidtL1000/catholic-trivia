@@ -13327,5 +13327,1213 @@
     "fact": "The patronages reflect a mixture of historical accounts and later devotional traditions.",
     "points": 3,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0878",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who rode a donkey that spoke to him?",
+    "answers": [
+      "Balaam"
+    ],
+    "source": "Numbers 22",
+    "fact": "The donkey saw an angel before its rider did.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0879",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was swallowed by a great fish?",
+    "answers": [
+      "Jonah"
+    ],
+    "source": "Jonah 1–2",
+    "fact": "His attempt to escape his mission took an unexpected turn.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0880",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who lost his strength after a haircut?",
+    "answers": [
+      "Samson"
+    ],
+    "source": "Judges 16",
+    "fact": "His hair was a sign of his Nazirite dedication.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0881",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who danced before the Ark to his wife's displeasure?",
+    "answers": [
+      "David"
+    ],
+    "source": "2 Samuel 6",
+    "fact": "Michal was unimpressed by the royal performance.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0882",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who mocked the prophets of Baal by suggesting their god might be asleep?",
+    "answers": [
+      "Elijah"
+    ],
+    "source": "1 Kings 18:27",
+    "fact": "The confrontation occurred on Mount Carmel.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0883",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who climbed a tree to see Jesus?",
+    "answers": [
+      "Zacchaeus"
+    ],
+    "source": "Luke 19",
+    "fact": "The chief tax collector used a sycamore-fig tree as a viewing platform.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0884",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who fell asleep during Paul's speech and fell out of a window?",
+    "answers": [
+      "Eutychus"
+    ],
+    "source": "Acts 20",
+    "fact": "The gathering continued after Paul attended to him.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0885",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who cut off Malchus's ear?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "John 18:10",
+    "fact": "John identifies both men.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0886",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who received meals delivered by ravens?",
+    "answers": [
+      "Elijah"
+    ],
+    "source": "1 Kings 17",
+    "fact": "The birds brought bread and meat.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0887",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Whose wife became a pillar of salt?",
+    "answers": [
+      "Lot"
+    ],
+    "source": "Genesis 19",
+    "fact": "The episode became a memorable warning against looking back.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0888",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which king saw mysterious writing on a wall during a banquet?",
+    "answers": [
+      "Belshazzar"
+    ],
+    "source": "Daniel 5",
+    "fact": "The episode gave English a familiar expression.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0889",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was instructed to lie on his left side for 390 days?",
+    "answers": [
+      "Ezekiel"
+    ],
+    "source": "Ezekiel 4",
+    "fact": "The unusual prophetic action symbolised Israel's wrongdoing.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0890",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who called fire his brother and water his sister in a poem?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "source": "Canticle of the Creatures",
+    "fact": "The poem celebrates creation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0891",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint gave his name to a day associated with romantic cards?",
+    "answers": [
+      "Valentine"
+    ],
+    "source": "Medieval literary tradition",
+    "fact": "The romantic association developed long after the martyr's life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0892",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who asked God for chastity but not yet?",
+    "answers": [
+      "Augustine"
+    ],
+    "source": "Confessions 8.7",
+    "fact": "He recounts his reluctance to change his life.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0893",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which animal represents Mark the Evangelist?",
+    "answers": [
+      "Lion"
+    ],
+    "source": "Traditional iconography",
+    "fact": "The winged lion is also a symbol of Venice.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0894",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which animal represents Luke the Evangelist?",
+    "answers": [
+      "Ox"
+    ],
+    "source": "Traditional iconography",
+    "fact": "The ox evokes sacrifice.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0895",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which bird represents John the Evangelist?",
+    "answers": [
+      "Eagle"
+    ],
+    "source": "Traditional iconography",
+    "fact": "It evokes the theological heights of John's Gospel.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0896",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint gave her name to a spinning firework?",
+    "answers": [
+      "Catherine of Alexandria"
+    ],
+    "source": "Traditional iconography",
+    "fact": "Her legendary wheel became the namesake of the Catherine wheel.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0897",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted with a tower?",
+    "answers": [
+      "Barbara"
+    ],
+    "source": "Traditional iconography",
+    "fact": "Her legend describes confinement in a tower.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0898",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle is depicted holding keys?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "Matthew 16:19",
+    "fact": "The keys also appear in papal heraldry.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0899",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle's pilgrims wear scallop shells?",
+    "answers": [
+      "James the Greater"
+    ],
+    "source": "Camino tradition",
+    "fact": "The shell became a medieval pilgrimage badge.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0900",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who was discovered as a baby in a basket among reeds?",
+    "answers": [
+      "Moses"
+    ],
+    "source": "Exodus 2",
+    "fact": "Pharaoh's daughter found him.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0901",
+    "category": "St Lawrence Mode",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who famously washed his hands before sentencing Jesus?",
+    "answers": [
+      "Pilate"
+    ],
+    "source": "Matthew 27:24",
+    "fact": "The gesture became an expression of disclaiming responsibility.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0902",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope's calendar reform skipped ten dates in October 1582?",
+    "answers": [
+      "Gregory XIII"
+    ],
+    "source": "Inter gravissimas",
+    "fact": "In adopting countries October 4 was followed by October 15.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0903",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope held office on three separate occasions in the eleventh century?",
+    "answers": [
+      "Benedict IX"
+    ],
+    "source": "Papacy historical records",
+    "fact": "His interrupted pontificates were exceptionally irregular.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0904",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which former hermit resigned as pope in 1294?",
+    "answers": [
+      "Celestine V"
+    ],
+    "source": "Papacy historical records",
+    "fact": "His resignation became a precedent for later popes.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0905",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope trained as a chemical technician in Argentina?",
+    "answers": [
+      "Francis"
+    ],
+    "source": "Holy See biography",
+    "fact": "His training preceded his religious vocation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0906",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope established the Vatican Observatory in its modern form in 1891?",
+    "answers": [
+      "Leo XIII"
+    ],
+    "source": "Vatican Observatory history",
+    "fact": "The Vatican supports astronomical research.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0907",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was named Paschal because he was born on Pentecost, known in Spain as Pascua de Pentecostés?",
+    "answers": [
+      "Paschal Baylon"
+    ],
+    "source": "Franciscan biography",
+    "fact": "His name reflects a Spanish liturgical expression.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0908",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Dominican lay brother is often depicted holding a broom?",
+    "answers": [
+      "Martin de Porres"
+    ],
+    "source": "Dominican biography",
+    "fact": "His humble household work became part of his iconography.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0909",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Sicilian Franciscan saint worked as a friary cook?",
+    "answers": [
+      "Benedict the Moor"
+    ],
+    "source": "Franciscan biography",
+    "fact": "He later served as superior of his community.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0910",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint gave his name to the French town Saint-Tropez?",
+    "answers": [
+      "Torpes"
+    ],
+    "source": "Local hagiographical tradition",
+    "fact": "The town's name derives from the martyr's name.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0911",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint was a French priest renowned for a diet of boiled potatoes?",
+    "answers": [
+      "John Vianney"
+    ],
+    "source": "Early biographies of the Curé of Ars",
+    "fact": "His austerity became part of his reputation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0912",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's rule tells monks not to sleep with their knives?",
+    "answers": [
+      "Benedict of Nursia"
+    ],
+    "source": "Rule 22",
+    "fact": "The instruction seeks to prevent accidental injury.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0913",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's rule discusses the daily allowance of wine for monks?",
+    "answers": [
+      "Benedict of Nursia"
+    ],
+    "source": "Rule 40",
+    "fact": "He acknowledges the difficulty of persuading monks to abstain.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0914",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's monastic rule warns against excessive laughter?",
+    "answers": [
+      "Benedict of Nursia"
+    ],
+    "source": "Rule 4 and 6",
+    "fact": "The rule emphasises disciplined speech.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0915",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Carmelite poet escaped imprisonment by members of his own order?",
+    "answers": [
+      "John of the Cross"
+    ],
+    "source": "Carmelite biography",
+    "fact": "He escaped from confinement in Toledo in 1578.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0916",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's conversion followed an injury from a cannonball?",
+    "answers": [
+      "Ignatius of Loyola"
+    ],
+    "source": "Autobiography 1–9",
+    "fact": "During recovery he read lives of saints.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0917",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint reported being protected by a grey dog named Grigio?",
+    "answers": [
+      "John Bosco"
+    ],
+    "source": "Memoirs of the Oratory",
+    "fact": "Bosco describes the dog's appearances on dangerous journeys.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0918",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint learned juggling and acrobatics to attract children to religious instruction?",
+    "answers": [
+      "John Bosco"
+    ],
+    "source": "Memoirs of the Oratory",
+    "fact": "His performance skills helped gather an audience.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0919",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded the order commonly called the Piarists?",
+    "answers": [
+      "Joseph Calasanz"
+    ],
+    "source": "Piarist history",
+    "fact": "Their full historical name is considerably longer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0920",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Whose mother reportedly dreamed of a dog carrying a torch before his birth?",
+    "answers": [
+      "Dominic"
+    ],
+    "source": "Jordan of Saxony, Libellus",
+    "fact": "The dog and torch became Dominican symbols.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0921",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint reportedly made a bear carry his luggage after it killed his pack animal?",
+    "answers": [
+      "Corbinian"
+    ],
+    "source": "Arbeo, Life of Corbinian",
+    "fact": "The bear appears in Benedict XVI's coat of arms.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0922",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's foundation legend involves a bear gathering wood?",
+    "answers": [
+      "Gall"
+    ],
+    "source": "Early lives of Saint Gall",
+    "fact": "The bear is associated with the Swiss city of St Gallen.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0923",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint reportedly received a gift of lard from ravens after they stole thatch?",
+    "answers": [
+      "Cuthbert"
+    ],
+    "source": "Bede, Life of Cuthbert",
+    "fact": "The birds are described as returning after being rebuked.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0924",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint reportedly had his feet warmed by sea otters after praying in the sea?",
+    "answers": [
+      "Cuthbert"
+    ],
+    "source": "Bede, Life of Cuthbert 10",
+    "fact": "The account portrays the animals drying his feet.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0925",
+    "category": "St Lawrence Mode",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet was told to cook food over cow dung as a prophetic sign?",
+    "answers": [
+      "Ezekiel"
+    ],
+    "source": "Ezekiel 4:15",
+    "fact": "The fuel was a concession after his objection to the original instruction.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0926",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Roman church contains a skull traditionally identified as Saint Valentine's?",
+    "answers": [
+      "Santa Maria in Cosmedin"
+    ],
+    "source": "Church relic tradition",
+    "fact": "It also houses the Mouth of Truth.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0927",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Irish city houses Saint Valentine's relics at Whitefriar Street Church?",
+    "answers": [
+      "Dublin"
+    ],
+    "source": "Whitefriar Street Church history",
+    "fact": "The relics arrived in the nineteenth century.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0928",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Italian city has a basilica with a giant astronomical meridian line dedicated to Saint Petronius?",
+    "answers": [
+      "Bologna"
+    ],
+    "source": "San Petronio history",
+    "fact": "The church functioned as a solar observatory.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0929",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who designed the meridian line installed in San Petronio in 1655?",
+    "answers": [
+      "Giovanni Domenico Cassini"
+    ],
+    "source": "San Petronio history",
+    "fact": "The line allowed precise solar measurements.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0930",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Catholic priest proposed the primeval atom theory?",
+    "answers": [
+      "Georges Lemaître"
+    ],
+    "source": "Scientific publications, 1931",
+    "fact": "His work helped develop modern cosmology.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0931",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Augustinian friar famously experimented with peas?",
+    "answers": [
+      "Gregor Mendel"
+    ],
+    "source": "Experiments on Plant Hybridization",
+    "fact": "His monastery garden became central to genetics.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0932",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Jesuit scholar published wildly inaccurate interpretations of Egyptian hieroglyphs?",
+    "answers": [
+      "Athanasius Kircher"
+    ],
+    "source": "Oedipus Aegyptiacus",
+    "fact": "His work preceded the decipherment of hieroglyphs.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0933",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Jesuit scholar wrote Mundus Subterraneus about underground worlds?",
+    "answers": [
+      "Athanasius Kircher"
+    ],
+    "source": "Mundus Subterraneus",
+    "fact": "His work combined observation and speculation.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0934",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope became the subject of a medieval legend involving a talking head?",
+    "answers": [
+      "Sylvester II"
+    ],
+    "source": "William of Malmesbury",
+    "fact": "The legend grew around a mathematically learned pope.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0935",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's voyage narrative names a giant sea creature Jasconius?",
+    "answers": [
+      "Brendan the Navigator"
+    ],
+    "source": "Navigatio Sancti Brendani",
+    "fact": "The monks mistake it for an island.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0936",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's Cologne legend involves eleven thousand virgins?",
+    "answers": [
+      "Ursula"
+    ],
+    "source": "Cologne hagiographical tradition",
+    "fact": "The enormous number developed in medieval legend.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0937",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which cathedral houses the Shrine of the Three Kings?",
+    "answers": [
+      "Cologne Cathedral"
+    ],
+    "source": "Cathedral history",
+    "fact": "The shrine is a monumental goldsmith's work.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0938",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Italian town houses the Holy House traditionally said to have travelled from Nazareth?",
+    "answers": [
+      "Loreto"
+    ],
+    "source": "Sanctuary of Loreto",
+    "fact": "The angelic transportation tradition is not a required belief.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0939",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's Spanish pilgrimage town keeps chickens in its cathedral?",
+    "answers": [
+      "Dominic de la Calzada"
+    ],
+    "source": "Cathedral and Camino tradition",
+    "fact": "The custom recalls a legend about a resurrected rooster and hen.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0940",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's shrine at Durham is associated with the legend of a dun cow?",
+    "answers": [
+      "Cuthbert"
+    ],
+    "source": "Durham foundation tradition",
+    "fact": "The cow appears in cathedral sculpture.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0941",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which young shepherd is associated with the foundation legend of the bridge at Avignon?",
+    "answers": [
+      "Bénézet"
+    ],
+    "source": "Avignon bridge history",
+    "fact": "The bridge became famous in a French children's song.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0942",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which apocryphal gospel describes Jesus lengthening a piece of wood for Joseph?",
+    "answers": [
+      "Infancy Gospel of Thomas"
+    ],
+    "source": "Infancy Gospel of Thomas 13",
+    "fact": "The story is not in the canonical Gospels.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0943",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's mystical biography describes an invisible marriage ring?",
+    "answers": [
+      "Catherine of Siena"
+    ],
+    "source": "Raymond of Capua, Life of Catherine",
+    "fact": "The ring belongs to her reported mystical experiences.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0944",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's execution site is traditionally associated with three springs appearing where his head bounced?",
+    "answers": [
+      "Paul"
+    ],
+    "source": "Tre Fontane tradition",
+    "fact": "The abbey's name means three fountains.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0945",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's chains are traditionally said to have miraculously joined together in Rome?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "San Pietro in Vincoli tradition",
+    "fact": "The church also houses Michelangelo's Moses.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0946",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's feast at Cascia is associated with blessing roses and bread?",
+    "answers": [
+      "Rita of Cascia"
+    ],
+    "source": "Cascia shrine tradition",
+    "fact": "The rose recalls a story of a flower found in winter.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0947",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Roman basilica contains a relic traditionally identified as the manger of Jesus?",
+    "answers": [
+      "Santa Maria Maggiore"
+    ],
+    "source": "Basilica relic tradition",
+    "fact": "The relic is venerated beneath the high altar.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0948",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which French cathedral traditionally houses the tunic of the Virgin Mary?",
+    "answers": [
+      "Chartres Cathedral"
+    ],
+    "source": "Cathedral relic tradition",
+    "fact": "The garment was a major medieval pilgrimage attraction.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0949",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Italian town is famous for the Eucharistic miracle traditionally attributed to a doubting monk?",
+    "answers": [
+      "Lanciano"
+    ],
+    "source": "Sanctuary of the Eucharistic Miracle",
+    "fact": "The traditional account is a focus of local devotion.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0950",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the biblical figures associated with a talking donkey, a great fish and a pillar of salt (the last is a woman).",
+    "answers": [
+      "Balaam; Jonah; Lot's wife"
+    ],
+    "components": [
+      [
+        "Balaam"
+      ],
+      [
+        "Jonah"
+      ],
+      [
+        "Lot's wife"
+      ]
+    ],
+    "source": "Numbers 22; Jonah 1–2; Genesis 19",
+    "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0951",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the evangelists represented by a lion, ox and eagle respectively.",
+    "answers": [
+      "Mark; Luke; John"
+    ],
+    "components": [
+      [
+        "Mark"
+      ],
+      [
+        "Luke"
+      ],
+      [
+        "John"
+      ]
+    ],
+    "source": "Traditional iconography",
+    "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0952",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the saints represented by a wheel, tower and scallop shell.",
+    "answers": [
+      "Catherine of Alexandria; Barbara; James the Greater"
+    ],
+    "components": [
+      [
+        "Catherine of Alexandria"
+      ],
+      [
+        "Barbara"
+      ],
+      [
+        "James the Greater"
+      ]
+    ],
+    "source": "Traditional iconography",
+    "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0953",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the figures associated with the 1582 calendar reform, pea plant genetics and primeval atom theory.",
+    "answers": [
+      "Gregory XIII; Gregor Mendel; Georges Lemaître"
+    ],
+    "components": [
+      [
+        "Gregory XIII"
+      ],
+      [
+        "Gregor Mendel"
+      ],
+      [
+        "Georges Lemaître"
+      ]
+    ],
+    "source": "Inter gravissimas; Mendel; Lemaître",
+    "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0954",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the saints associated with a luggage-carrying bear, foot-warming otters and a grey dog named Grigio.",
+    "answers": [
+      "Corbinian; Cuthbert; John Bosco"
+    ],
+    "components": [
+      [
+        "Corbinian"
+      ],
+      [
+        "Cuthbert"
+      ],
+      [
+        "John Bosco"
+      ]
+    ],
+    "source": "Arbeo; Bede; Memoirs of the Oratory",
+    "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0955",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the cities housing the Capuchin bone crypt, Sedlec Ossuary and Shrine of the Three Kings.",
+    "answers": [
+      "Rome; Kutná Hora; Cologne"
+    ],
+    "components": [
+      [
+        "Rome"
+      ],
+      [
+        "Kutná Hora"
+      ],
+      [
+        "Cologne"
+      ]
+    ],
+    "source": "Shrine historical records",
+    "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0956",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the biblical figures associated with raven-delivered food, dancing before the Ark and climbing a tree to see Jesus.",
+    "answers": [
+      "Elijah; David; Zacchaeus"
+    ],
+    "components": [
+      [
+        "Elijah"
+      ],
+      [
+        "David"
+      ],
+      [
+        "Zacchaeus"
+      ]
+    ],
+    "source": "1 Kings 17; 2 Samuel 6; Luke 19",
+    "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
+    "points": 3,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-0957",
+    "category": "St Lawrence Mode",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Name the saints associated with a giant sea creature mistaken for an island, the Tarasque dragon and a wolf at Gubbio.",
+    "answers": [
+      "Brendan; Martha; Francis of Assisi"
+    ],
+    "components": [
+      [
+        "Brendan"
+      ],
+      [
+        "Martha"
+      ],
+      [
+        "Francis of Assisi"
+      ]
+    ],
+    "source": "Navigatio; Golden Legend; Little Flowers",
+    "fact": "These three associations come from the cited biblical, historical or devotional traditions; legendary accounts are not established historical events.",
+    "points": 3,
+    "verification": "reference_pending"
   }
 ]
