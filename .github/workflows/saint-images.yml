@@ -1,0 +1,24 @@
+name: Source Guess the Saint artwork
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/saint-images.yml'
+permissions:
+  contents: write
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/source_saint_images.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add questions.json saint-images
+          git diff --cached --quiet || git commit -m "Publish Guess the Saint images and questions"
+          git push
