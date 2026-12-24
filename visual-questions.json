@@ -11,17 +11,6 @@
     "fact": "Jesus shared a final meal with his disciples."
   },
   {
-    "id": "ct-1102",
-    "category": "Gospels",
-    "difficulty": "medium",
-    "title": "The Transfiguration (Raphael)",
-    "question": "Which event in the Gospels is depicted in the upper portion of this painting?",
-    "answers": [
-      "Transfiguration"
-    ],
-    "fact": "Jesus appeared in glory with Moses and Elijah."
-  },
-  {
     "id": "ct-1103",
     "category": "Gospels",
     "difficulty": "hard",
@@ -42,17 +31,6 @@
       "Noah's Ark"
     ],
     "fact": "Genesis recounts the flood."
-  },
-  {
-    "id": "ct-1105",
-    "category": "Old Testament",
-    "difficulty": "medium",
-    "title": "The Sacrifice of Isaac (Caravaggio)",
-    "question": "Which son of Abraham is depicted on the altar?",
-    "answers": [
-      "Isaac"
-    ],
-    "fact": "Genesis 22 recounts the binding of Isaac."
   },
   {
     "id": "ct-1106",
@@ -121,17 +99,6 @@
     "fact": "Padre Pio spent much of his religious life there."
   },
   {
-    "id": "ct-1112",
-    "category": "Modern Saints",
-    "difficulty": "hard",
-    "title": "Basilica of the Sacred Heart of Jesus (Paray-le-Monial)",
-    "question": "Which French town is associated with the visions of Margaret Mary Alacoque and this basilica?",
-    "answers": [
-      "Paray-le-Monial"
-    ],
-    "fact": "The town is a centre of Sacred Heart devotion."
-  },
-  {
     "id": "ct-1113",
     "category": "Popes & Papacy",
     "difficulty": "easy",
@@ -152,17 +119,6 @@
       "Castel Gandolfo"
     ],
     "fact": "It overlooks Lake Albano."
-  },
-  {
-    "id": "ct-1115",
-    "category": "Popes & Papacy",
-    "difficulty": "hard",
-    "title": "Palace of the Popes",
-    "question": "In which French city is this former papal palace?",
-    "answers": [
-      "Avignon"
-    ],
-    "fact": "Several fourteenth-century popes resided there."
   },
   {
     "id": "ct-1116",
@@ -253,17 +209,6 @@
     "fact": "Acts recounts Saul's encounter with Christ."
   },
   {
-    "id": "ct-1124",
-    "category": "Acts & Epistles",
-    "difficulty": "hard",
-    "title": "The Stoning of Saint Stephen (Rembrandt)",
-    "question": "Which early Christian martyr is depicted?",
-    "answers": [
-      "Stephen"
-    ],
-    "fact": "Acts 7 recounts his death."
-  },
-  {
     "id": "ct-1125",
     "category": "Sacraments & Liturgy",
     "difficulty": "easy",
@@ -284,17 +229,6 @@
       "Thurible"
     ],
     "fact": "It is also called a censer."
-  },
-  {
-    "id": "ct-1127",
-    "category": "Sacraments & Liturgy",
-    "difficulty": "hard",
-    "title": "Maniple (vestment)",
-    "question": "What is this traditional liturgical vestment called?",
-    "answers": [
-      "Maniple"
-    ],
-    "fact": "It was traditionally worn on the left forearm."
   },
   {
     "id": "ct-1128",
@@ -530,17 +464,6 @@
   {
     "category": "Gospels",
     "difficulty": "easy",
-    "title": "The Annunciation (Fra Angelico)",
-    "question": "Which event is depicted?",
-    "answers": [
-      "Annunciation"
-    ],
-    "fact": "The pictured subject is associated with Annunciation.",
-    "id": "ct-1149"
-  },
-  {
-    "category": "Gospels",
-    "difficulty": "easy",
     "title": "The Baptism of Christ (Verrocchio and Leonardo)",
     "question": "Which event is depicted?",
     "answers": [
@@ -570,17 +493,6 @@
     ],
     "fact": "The pictured subject is associated with Lazarus.",
     "id": "ct-1152"
-  },
-  {
-    "category": "Gospels",
-    "difficulty": "hard",
-    "title": "The Supper at Emmaus (Caravaggio, London)",
-    "question": "Which village is associated with this encounter?",
-    "answers": [
-      "Emmaus"
-    ],
-    "fact": "The pictured subject is associated with Emmaus.",
-    "id": "ct-1153"
   },
   {
     "category": "Old Testament",
@@ -616,28 +528,6 @@
     "id": "ct-1156"
   },
   {
-    "category": "Old Testament",
-    "difficulty": "medium",
-    "title": "Jacob Wrestling with the Angel (Delacroix)",
-    "question": "Which patriarch is depicted wrestling?",
-    "answers": [
-      "Jacob"
-    ],
-    "fact": "The pictured subject is associated with Jacob.",
-    "id": "ct-1157"
-  },
-  {
-    "category": "Old Testament",
-    "difficulty": "hard",
-    "title": "The Judgment of Solomon (Poussin)",
-    "question": "Which king is depicted judging a dispute?",
-    "answers": [
-      "Solomon"
-    ],
-    "fact": "The pictured subject is associated with Solomon.",
-    "id": "ct-1158"
-  },
-  {
     "category": "Ancient Saints",
     "difficulty": "easy",
     "title": "Basilica of San Lorenzo fuori le Mura",
@@ -647,17 +537,6 @@
     ],
     "fact": "The pictured subject is associated with Lawrence.",
     "id": "ct-1159"
-  },
-  {
-    "category": "Ancient Saints",
-    "difficulty": "easy",
-    "title": "Basilica of Saint Clement",
-    "question": "Which early pope is this Roman basilica named after?",
-    "answers": [
-      "Clement I"
-    ],
-    "fact": "The pictured subject is associated with Clement I.",
-    "id": "ct-1160"
   },
   {
     "category": "Ancient Saints",
@@ -672,17 +551,6 @@
   },
   {
     "category": "Ancient Saints",
-    "difficulty": "medium",
-    "title": "Catacombs of Saint Callixtus",
-    "question": "In which city are these ancient burial chambers?",
-    "answers": [
-      "Rome"
-    ],
-    "fact": "The pictured subject is associated with Rome.",
-    "id": "ct-1162"
-  },
-  {
-    "category": "Ancient Saints",
     "difficulty": "hard",
     "title": "Saint Catherine's Monastery",
     "question": "At the foot of which mountain is this monastery traditionally located?",
@@ -694,28 +562,6 @@
   },
   {
     "category": "Modern Saints",
-    "difficulty": "easy",
-    "title": "Basilica of Lisieux",
-    "question": "Which Carmelite saint is honoured by this basilica?",
-    "answers": [
-      "Thérèse of Lisieux"
-    ],
-    "fact": "The pictured subject is associated with Thérèse of Lisieux.",
-    "id": "ct-1164"
-  },
-  {
-    "category": "Modern Saints",
-    "difficulty": "easy",
-    "title": "Mother House of the Missionaries of Charity",
-    "question": "In which Indian city is this religious house?",
-    "answers": [
-      "Kolkata"
-    ],
-    "fact": "The pictured subject is associated with Kolkata.",
-    "id": "ct-1165"
-  },
-  {
-    "category": "Modern Saints",
     "difficulty": "medium",
     "title": "Basilica of Bom Jesus",
     "question": "Which missionary saint's remains are housed here?",
@@ -724,28 +570,6 @@
     ],
     "fact": "The pictured subject is associated with Francis Xavier.",
     "id": "ct-1166"
-  },
-  {
-    "category": "Modern Saints",
-    "difficulty": "medium",
-    "title": "Sanctuary of Divine Mercy (Kraków)",
-    "question": "Which saint is particularly associated with this sanctuary?",
-    "answers": [
-      "Faustina Kowalska"
-    ],
-    "fact": "The pictured subject is associated with Faustina Kowalska.",
-    "id": "ct-1167"
-  },
-  {
-    "category": "Modern Saints",
-    "difficulty": "hard",
-    "title": "Valdocco",
-    "question": "Which saint founded his oratory in this Turin neighbourhood?",
-    "answers": [
-      "John Bosco"
-    ],
-    "fact": "The pictured subject is associated with John Bosco.",
-    "id": "ct-1168"
   },
   {
     "category": "Popes & Papacy",
@@ -801,17 +625,6 @@
     ],
     "fact": "The pictured subject is associated with Fisherman's Ring.",
     "id": "ct-1173"
-  },
-  {
-    "category": "Catechism",
-    "difficulty": "easy",
-    "title": "Anchor (symbol)",
-    "question": "Which theological virtue is traditionally represented by this symbol?",
-    "answers": [
-      "Hope"
-    ],
-    "fact": "The pictured subject is associated with Hope.",
-    "id": "ct-1174"
   },
   {
     "category": "Catechism",
@@ -914,28 +727,6 @@
   },
   {
     "category": "Acts & Epistles",
-    "difficulty": "easy",
-    "title": "Saint Paul in Prison (Rembrandt)",
-    "question": "Which apostle is depicted in prison?",
-    "answers": [
-      "Paul"
-    ],
-    "fact": "The pictured subject is associated with Paul.",
-    "id": "ct-1184"
-  },
-  {
-    "category": "Acts & Epistles",
-    "difficulty": "easy",
-    "title": "Saint Peter Healing the Sick with His Shadow",
-    "question": "Which apostle is depicted healing with his shadow?",
-    "answers": [
-      "Peter"
-    ],
-    "fact": "The pictured subject is associated with Peter.",
-    "id": "ct-1185"
-  },
-  {
-    "category": "Acts & Epistles",
     "difficulty": "medium",
     "title": "The Liberation of Saint Peter",
     "question": "Which apostle is depicted being freed from prison?",
@@ -944,28 +735,6 @@
     ],
     "fact": "The pictured subject is associated with Peter.",
     "id": "ct-1186"
-  },
-  {
-    "category": "Acts & Epistles",
-    "difficulty": "medium",
-    "title": "Ananias and Sapphira (painting)",
-    "question": "Which married couple is associated with this scene from Acts?",
-    "answers": [
-      "Ananias and Sapphira"
-    ],
-    "fact": "The pictured subject is associated with Ananias and Sapphira.",
-    "id": "ct-1187"
-  },
-  {
-    "category": "Acts & Epistles",
-    "difficulty": "hard",
-    "title": "Saint Paul Preaching at Athens (Raphael)",
-    "question": "In which city is this sermon set?",
-    "answers": [
-      "Athens"
-    ],
-    "fact": "The pictured subject is associated with Athens.",
-    "id": "ct-1188"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -977,17 +746,6 @@
     ],
     "fact": "The pictured subject is associated with Chalice.",
     "id": "ct-1189"
-  },
-  {
-    "category": "Sacraments & Liturgy",
-    "difficulty": "easy",
-    "title": "Ciborium",
-    "question": "What vessel is traditionally used to hold consecrated hosts?",
-    "answers": [
-      "Ciborium"
-    ],
-    "fact": "The pictured subject is associated with Ciborium.",
-    "id": "ct-1190"
   },
   {
     "category": "Sacraments & Liturgy",
@@ -1255,17 +1013,6 @@
   },
   {
     "category": "Liturgical Calendar",
-    "difficulty": "easy",
-    "title": "Corpus Christi procession",
-    "question": "Which Eucharistic solemnity is associated with this procession?",
-    "answers": [
-      "Corpus Christi"
-    ],
-    "fact": "The pictured subject is associated with Corpus Christi.",
-    "id": "ct-1215"
-  },
-  {
-    "category": "Liturgical Calendar",
     "difficulty": "medium",
     "title": "Candlemas",
     "question": "Which feast is associated with this blessing of candles?",
@@ -1274,17 +1021,6 @@
     ],
     "fact": "The pictured subject is associated with Candlemas.",
     "id": "ct-1216"
-  },
-  {
-    "category": "Liturgical Calendar",
-    "difficulty": "medium",
-    "title": "Tenebrae",
-    "question": "What is the name of this traditional Holy Week service?",
-    "answers": [
-      "Tenebrae"
-    ],
-    "fact": "The pictured subject is associated with Tenebrae.",
-    "id": "ct-1217"
   },
   {
     "category": "Liturgical Calendar",
@@ -1362,28 +1098,6 @@
     ],
     "fact": "The pictured subject is associated with Shepherds.",
     "id": "ct-1224"
-  },
-  {
-    "category": "Advent & Christmas",
-    "difficulty": "easy",
-    "title": "The Flight into Egypt (Giotto)",
-    "question": "To which country is the Holy Family travelling?",
-    "answers": [
-      "Egypt"
-    ],
-    "fact": "The pictured subject is associated with Egypt.",
-    "id": "ct-1225"
-  },
-  {
-    "category": "Advent & Christmas",
-    "difficulty": "medium",
-    "title": "The Visitation (Pontormo)",
-    "question": "Which relative is Mary visiting?",
-    "answers": [
-      "Elizabeth"
-    ],
-    "fact": "The pictured subject is associated with Elizabeth.",
-    "id": "ct-1226"
   },
   {
     "category": "Advent & Christmas",
