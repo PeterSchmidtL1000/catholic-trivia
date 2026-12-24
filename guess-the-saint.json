@@ -1,0 +1,907 @@
+{
+  "saints": [
+    {
+      "title": "Saint Peter",
+      "difficulty": "easy",
+      "fact": "Traditionally depicted with keys.",
+      "answers": [
+        "Peter",
+        "Simon Peter",
+        "Saint Peter"
+      ],
+      "id": "ct-1001"
+    },
+    {
+      "title": "Paul the Apostle",
+      "difficulty": "easy",
+      "fact": "Often depicted with a sword and book.",
+      "answers": [
+        "Paul",
+        "Paul of Tarsus"
+      ],
+      "id": "ct-1002"
+    },
+    {
+      "title": "Mary Magdalene",
+      "difficulty": "easy",
+      "fact": "A witness to the Resurrection.",
+      "answers": [
+        "Mary Magdalene"
+      ],
+      "id": "ct-1003"
+    },
+    {
+      "title": "Saint Joseph",
+      "difficulty": "easy",
+      "fact": "Traditionally depicted with lilies or carpentry tools.",
+      "answers": [
+        "Joseph",
+        "Saint Joseph"
+      ],
+      "id": "ct-1004"
+    },
+    {
+      "title": "Francis of Assisi",
+      "difficulty": "easy",
+      "fact": "Founded the Franciscan movement.",
+      "answers": [
+        "Francis of Assisi"
+      ],
+      "id": "ct-1005"
+    },
+    {
+      "title": "Anthony of Padua",
+      "difficulty": "easy",
+      "fact": "Often depicted holding the infant Jesus.",
+      "answers": [
+        "Anthony of Padua"
+      ],
+      "id": "ct-1006"
+    },
+    {
+      "title": "Patrick",
+      "difficulty": "easy",
+      "fact": "Associated with the evangelisation of Ireland.",
+      "answers": [
+        "Patrick"
+      ],
+      "id": "ct-1007"
+    },
+    {
+      "title": "Saint Nicholas",
+      "difficulty": "easy",
+      "fact": "His generosity inspired gift-giving traditions.",
+      "answers": [
+        "Nicholas"
+      ],
+      "id": "ct-1008"
+    },
+    {
+      "title": "Joan of Arc",
+      "difficulty": "easy",
+      "fact": "Led French troops during the Hundred Years' War.",
+      "answers": [
+        "Joan of Arc"
+      ],
+      "id": "ct-1009"
+    },
+    {
+      "title": "Thérèse of Lisieux",
+      "difficulty": "easy",
+      "fact": "Known for the Little Way.",
+      "answers": [
+        "Thérèse of Lisieux"
+      ],
+      "id": "ct-1010"
+    },
+    {
+      "title": "Teresa of Ávila",
+      "difficulty": "easy",
+      "fact": "Reformed Carmelite religious life.",
+      "answers": [
+        "Teresa of Ávila"
+      ],
+      "id": "ct-1011"
+    },
+    {
+      "title": "Mother Teresa",
+      "difficulty": "easy",
+      "fact": "Founded the Missionaries of Charity.",
+      "answers": [
+        "Teresa of Calcutta",
+        "Mother Teresa"
+      ],
+      "id": "ct-1012"
+    },
+    {
+      "title": "John Paul II",
+      "difficulty": "easy",
+      "fact": "Served as pope from 1978 to 2005.",
+      "answers": [
+        "John Paul II",
+        "John Paul 2"
+      ],
+      "id": "ct-1013"
+    },
+    {
+      "title": "Padre Pio",
+      "difficulty": "easy",
+      "fact": "A Capuchin friar from Pietrelcina.",
+      "answers": [
+        "Pio of Pietrelcina",
+        "Padre Pio"
+      ],
+      "id": "ct-1014"
+    },
+    {
+      "title": "Maximilian Kolbe",
+      "difficulty": "easy",
+      "fact": "Volunteered to die in place of another prisoner at Auschwitz.",
+      "answers": [
+        "Maximilian Kolbe"
+      ],
+      "id": "ct-1015"
+    },
+    {
+      "title": "Mary MacKillop",
+      "difficulty": "easy",
+      "fact": "Co-founded the Sisters of Saint Joseph.",
+      "answers": [
+        "Mary MacKillop"
+      ],
+      "id": "ct-1016"
+    },
+    {
+      "title": "Benedict of Nursia",
+      "difficulty": "easy",
+      "fact": "Wrote a foundational monastic rule.",
+      "answers": [
+        "Benedict of Nursia"
+      ],
+      "id": "ct-1017"
+    },
+    {
+      "title": "Augustine of Hippo",
+      "difficulty": "easy",
+      "fact": "Wrote Confessions.",
+      "answers": [
+        "Augustine of Hippo"
+      ],
+      "id": "ct-1018"
+    },
+    {
+      "title": "Thomas Aquinas",
+      "difficulty": "easy",
+      "fact": "Wrote the Summa Theologiae.",
+      "answers": [
+        "Thomas Aquinas"
+      ],
+      "id": "ct-1019"
+    },
+    {
+      "title": "Ignatius of Loyola",
+      "difficulty": "easy",
+      "fact": "Founded the Society of Jesus.",
+      "answers": [
+        "Ignatius of Loyola"
+      ],
+      "id": "ct-1020"
+    },
+    {
+      "title": "Francis Xavier",
+      "difficulty": "easy",
+      "fact": "A Jesuit missionary in Asia.",
+      "answers": [
+        "Francis Xavier"
+      ],
+      "id": "ct-1021"
+    },
+    {
+      "title": "Clare of Assisi",
+      "difficulty": "easy",
+      "fact": "Founded the Poor Clares.",
+      "answers": [
+        "Clare of Assisi"
+      ],
+      "id": "ct-1022"
+    },
+    {
+      "title": "Catherine of Siena",
+      "difficulty": "easy",
+      "fact": "A Doctor of the Church from Siena.",
+      "answers": [
+        "Catherine of Siena"
+      ],
+      "id": "ct-1023"
+    },
+    {
+      "title": "John the Baptist",
+      "difficulty": "easy",
+      "fact": "Baptised Jesus in the Jordan.",
+      "answers": [
+        "John the Baptist"
+      ],
+      "id": "ct-1024"
+    },
+    {
+      "title": "Stephen (Christian martyr)",
+      "difficulty": "easy",
+      "fact": "Traditionally recognised as the first Christian martyr.",
+      "answers": [
+        "Stephen"
+      ],
+      "id": "ct-1025"
+    },
+    {
+      "title": "George (saint)",
+      "difficulty": "easy",
+      "fact": "Often depicted with a dragon.",
+      "answers": [
+        "George"
+      ],
+      "id": "ct-1026"
+    },
+    {
+      "title": "Lucy of Syracuse",
+      "difficulty": "easy",
+      "fact": "Traditionally associated with eyesight.",
+      "answers": [
+        "Lucy",
+        "Lucia"
+      ],
+      "id": "ct-1027"
+    },
+    {
+      "title": "Saint Cecilia",
+      "difficulty": "easy",
+      "fact": "Patron of musicians.",
+      "answers": [
+        "Cecilia"
+      ],
+      "id": "ct-1028"
+    },
+    {
+      "title": "Lawrence of Rome",
+      "difficulty": "easy",
+      "fact": "Traditionally depicted with a gridiron.",
+      "answers": [
+        "Lawrence of Rome"
+      ],
+      "id": "ct-1029"
+    },
+    {
+      "title": "Jerome",
+      "difficulty": "easy",
+      "fact": "Translated much of the Bible into Latin.",
+      "answers": [
+        "Jerome"
+      ],
+      "id": "ct-1030"
+    },
+    {
+      "title": "Rita of Cascia",
+      "difficulty": "medium",
+      "fact": "Associated with roses and a thorn wound.",
+      "answers": [
+        "Rita of Cascia"
+      ],
+      "id": "ct-1031"
+    },
+    {
+      "title": "Philip Neri",
+      "difficulty": "medium",
+      "fact": "Founded the Oratory.",
+      "answers": [
+        "Philip Neri"
+      ],
+      "id": "ct-1032"
+    },
+    {
+      "title": "John Bosco",
+      "difficulty": "medium",
+      "fact": "Used performance skills to engage young people.",
+      "answers": [
+        "John Bosco"
+      ],
+      "id": "ct-1033"
+    },
+    {
+      "title": "John Vianney",
+      "difficulty": "medium",
+      "fact": "Known as the Curé of Ars.",
+      "answers": [
+        "John Vianney"
+      ],
+      "id": "ct-1034"
+    },
+    {
+      "title": "Bernadette Soubirous",
+      "difficulty": "medium",
+      "fact": "Reported apparitions at Lourdes.",
+      "answers": [
+        "Bernadette Soubirous"
+      ],
+      "id": "ct-1035"
+    },
+    {
+      "title": "Faustina Kowalska",
+      "difficulty": "medium",
+      "fact": "Associated with Divine Mercy devotion.",
+      "answers": [
+        "Faustina Kowalska"
+      ],
+      "id": "ct-1036"
+    },
+    {
+      "title": "Elizabeth of Hungary",
+      "difficulty": "medium",
+      "fact": "Known for care of the poor.",
+      "answers": [
+        "Elizabeth of Hungary"
+      ],
+      "id": "ct-1037"
+    },
+    {
+      "title": "Martin de Porres",
+      "difficulty": "medium",
+      "fact": "A Dominican lay brother often depicted with a broom.",
+      "answers": [
+        "Martin de Porres"
+      ],
+      "id": "ct-1038"
+    },
+    {
+      "title": "Martin of Tours",
+      "difficulty": "medium",
+      "fact": "Traditionally depicted sharing his cloak.",
+      "answers": [
+        "Martin of Tours"
+      ],
+      "id": "ct-1039"
+    },
+    {
+      "title": "Saint Dominic",
+      "difficulty": "medium",
+      "fact": "Founded the Order of Preachers.",
+      "answers": [
+        "Dominic"
+      ],
+      "id": "ct-1040"
+    },
+    {
+      "title": "Francis de Sales",
+      "difficulty": "medium",
+      "fact": "Wrote Introduction to the Devout Life.",
+      "answers": [
+        "Francis de Sales"
+      ],
+      "id": "ct-1041"
+    },
+    {
+      "title": "John of the Cross",
+      "difficulty": "medium",
+      "fact": "A Carmelite poet and mystic.",
+      "answers": [
+        "John of the Cross"
+      ],
+      "id": "ct-1042"
+    },
+    {
+      "title": "Hildegard of Bingen",
+      "difficulty": "medium",
+      "fact": "Composed music and wrote theological works.",
+      "answers": [
+        "Hildegard of Bingen"
+      ],
+      "id": "ct-1043"
+    },
+    {
+      "title": "Thomas More",
+      "difficulty": "medium",
+      "fact": "Served as Lord Chancellor of England.",
+      "answers": [
+        "Thomas More"
+      ],
+      "id": "ct-1044"
+    },
+    {
+      "title": "Thomas Becket",
+      "difficulty": "medium",
+      "fact": "Martyred at Canterbury Cathedral.",
+      "answers": [
+        "Thomas Becket"
+      ],
+      "id": "ct-1045"
+    },
+    {
+      "title": "Blaise of Sebaste",
+      "difficulty": "medium",
+      "fact": "Associated with the blessing of throats.",
+      "answers": [
+        "Blaise of Sebaste"
+      ],
+      "id": "ct-1046"
+    },
+    {
+      "title": "Saint Roch",
+      "difficulty": "medium",
+      "fact": "Often depicted with a dog.",
+      "answers": [
+        "Roch"
+      ],
+      "id": "ct-1047"
+    },
+    {
+      "title": "Saint Apollonia",
+      "difficulty": "medium",
+      "fact": "Patron of those suffering toothache.",
+      "answers": [
+        "Apollonia"
+      ],
+      "id": "ct-1048"
+    },
+    {
+      "title": "Catherine of Alexandria",
+      "difficulty": "medium",
+      "fact": "Traditionally depicted with a wheel.",
+      "answers": [
+        "Catherine of Alexandria"
+      ],
+      "id": "ct-1049"
+    },
+    {
+      "title": "Barbara (saint)",
+      "difficulty": "medium",
+      "fact": "Traditionally depicted with a tower.",
+      "answers": [
+        "Barbara"
+      ],
+      "id": "ct-1050"
+    },
+    {
+      "title": "Agnes of Rome",
+      "difficulty": "medium",
+      "fact": "Often depicted with a lamb.",
+      "answers": [
+        "Agnes of Rome"
+      ],
+      "id": "ct-1051"
+    },
+    {
+      "title": "Monica (saint)",
+      "difficulty": "medium",
+      "fact": "Mother of Augustine of Hippo.",
+      "answers": [
+        "Monica"
+      ],
+      "id": "ct-1052"
+    },
+    {
+      "title": "Ambrose",
+      "difficulty": "medium",
+      "fact": "Bishop of Milan and Doctor of the Church.",
+      "answers": [
+        "Ambrose"
+      ],
+      "id": "ct-1053"
+    },
+    {
+      "title": "Gregory the Great",
+      "difficulty": "medium",
+      "fact": "A pope and Doctor of the Church.",
+      "answers": [
+        "Gregory I",
+        "Gregory the Great"
+      ],
+      "id": "ct-1054"
+    },
+    {
+      "title": "Leo the Great",
+      "difficulty": "medium",
+      "fact": "A pope known for his theological writings.",
+      "answers": [
+        "Leo I",
+        "Leo the Great"
+      ],
+      "id": "ct-1055"
+    },
+    {
+      "title": "Athanasius of Alexandria",
+      "difficulty": "medium",
+      "fact": "Defended Nicene theology.",
+      "answers": [
+        "Athanasius of Alexandria"
+      ],
+      "id": "ct-1056"
+    },
+    {
+      "title": "Basil of Caesarea",
+      "difficulty": "medium",
+      "fact": "An influential Eastern monastic writer.",
+      "answers": [
+        "Basil of Caesarea"
+      ],
+      "id": "ct-1057"
+    },
+    {
+      "title": "John Chrysostom",
+      "difficulty": "medium",
+      "fact": "Known for his preaching.",
+      "answers": [
+        "John Chrysostom"
+      ],
+      "id": "ct-1058"
+    },
+    {
+      "title": "Irenaeus",
+      "difficulty": "medium",
+      "fact": "Wrote Against Heresies.",
+      "answers": [
+        "Irenaeus"
+      ],
+      "id": "ct-1059"
+    },
+    {
+      "title": "Saint Boniface",
+      "difficulty": "medium",
+      "fact": "Associated with the evangelisation of Germanic peoples.",
+      "answers": [
+        "Boniface"
+      ],
+      "id": "ct-1060"
+    },
+    {
+      "title": "Anselm of Canterbury",
+      "difficulty": "hard",
+      "fact": "Wrote Proslogion.",
+      "answers": [
+        "Anselm of Canterbury"
+      ],
+      "id": "ct-1061"
+    },
+    {
+      "title": "Bonaventure",
+      "difficulty": "hard",
+      "fact": "A Franciscan theologian.",
+      "answers": [
+        "Bonaventure"
+      ],
+      "id": "ct-1062"
+    },
+    {
+      "title": "Albertus Magnus",
+      "difficulty": "hard",
+      "fact": "A Dominican scholar and teacher of Aquinas.",
+      "answers": [
+        "Albertus Magnus"
+      ],
+      "id": "ct-1063"
+    },
+    {
+      "title": "Peter Damian",
+      "difficulty": "hard",
+      "fact": "A reforming Benedictine cardinal.",
+      "answers": [
+        "Peter Damian"
+      ],
+      "id": "ct-1064"
+    },
+    {
+      "title": "Isidore of Seville",
+      "difficulty": "hard",
+      "fact": "Compiled the Etymologies.",
+      "answers": [
+        "Isidore of Seville"
+      ],
+      "id": "ct-1065"
+    },
+    {
+      "title": "Bede",
+      "difficulty": "hard",
+      "fact": "Wrote the Ecclesiastical History of the English People.",
+      "answers": [
+        "Bede",
+        "Venerable Bede"
+      ],
+      "id": "ct-1066"
+    },
+    {
+      "title": "Cyril of Alexandria",
+      "difficulty": "hard",
+      "fact": "A major figure at the Council of Ephesus.",
+      "answers": [
+        "Cyril of Alexandria"
+      ],
+      "id": "ct-1067"
+    },
+    {
+      "title": "Cyril of Jerusalem",
+      "difficulty": "hard",
+      "fact": "Known for catechetical lectures.",
+      "answers": [
+        "Cyril of Jerusalem"
+      ],
+      "id": "ct-1068"
+    },
+    {
+      "title": "Gregory of Nazianzus",
+      "difficulty": "hard",
+      "fact": "One of the Cappadocian Fathers.",
+      "answers": [
+        "Gregory of Nazianzus"
+      ],
+      "id": "ct-1069"
+    },
+    {
+      "title": "Ephrem the Syrian",
+      "difficulty": "hard",
+      "fact": "Known for Syriac hymns.",
+      "answers": [
+        "Ephrem the Syrian"
+      ],
+      "id": "ct-1070"
+    },
+    {
+      "title": "John of Damascus",
+      "difficulty": "hard",
+      "fact": "Defended the veneration of icons.",
+      "answers": [
+        "John of Damascus"
+      ],
+      "id": "ct-1071"
+    },
+    {
+      "title": "Peter Chrysologus",
+      "difficulty": "hard",
+      "fact": "Known for concise sermons.",
+      "answers": [
+        "Peter Chrysologus"
+      ],
+      "id": "ct-1072"
+    },
+    {
+      "title": "Bernard of Clairvaux",
+      "difficulty": "hard",
+      "fact": "A Cistercian abbot.",
+      "answers": [
+        "Bernard of Clairvaux"
+      ],
+      "id": "ct-1073"
+    },
+    {
+      "title": "Peter Canisius",
+      "difficulty": "hard",
+      "fact": "A Jesuit known for catechisms.",
+      "answers": [
+        "Peter Canisius"
+      ],
+      "id": "ct-1074"
+    },
+    {
+      "title": "Robert Bellarmine",
+      "difficulty": "hard",
+      "fact": "A Jesuit cardinal and theologian.",
+      "answers": [
+        "Robert Bellarmine"
+      ],
+      "id": "ct-1075"
+    },
+    {
+      "title": "Lawrence of Brindisi",
+      "difficulty": "hard",
+      "fact": "A Capuchin preacher and Doctor of the Church.",
+      "answers": [
+        "Lawrence of Brindisi"
+      ],
+      "id": "ct-1076"
+    },
+    {
+      "title": "Alphonsus Liguori",
+      "difficulty": "hard",
+      "fact": "Founded the Redemptorists.",
+      "answers": [
+        "Alphonsus Liguori"
+      ],
+      "id": "ct-1077"
+    },
+    {
+      "title": "Louis de Montfort",
+      "difficulty": "hard",
+      "fact": "Known for Marian devotion.",
+      "answers": [
+        "Louis de Montfort"
+      ],
+      "id": "ct-1078"
+    },
+    {
+      "title": "Camillus de Lellis",
+      "difficulty": "hard",
+      "fact": "Founded a religious order caring for the sick.",
+      "answers": [
+        "Camillus de Lellis"
+      ],
+      "id": "ct-1079"
+    },
+    {
+      "title": "Vincent de Paul",
+      "difficulty": "hard",
+      "fact": "Founded the Congregation of the Mission.",
+      "answers": [
+        "Vincent de Paul"
+      ],
+      "id": "ct-1080"
+    },
+    {
+      "title": "Louise de Marillac",
+      "difficulty": "hard",
+      "fact": "Co-founded the Daughters of Charity.",
+      "answers": [
+        "Louise de Marillac"
+      ],
+      "id": "ct-1081"
+    },
+    {
+      "title": "Jane Frances de Chantal",
+      "difficulty": "hard",
+      "fact": "Co-founded the Visitation order.",
+      "answers": [
+        "Jane Frances de Chantal"
+      ],
+      "id": "ct-1082"
+    },
+    {
+      "title": "Angela Merici",
+      "difficulty": "hard",
+      "fact": "Founded the Ursulines.",
+      "answers": [
+        "Angela Merici"
+      ],
+      "id": "ct-1083"
+    },
+    {
+      "title": "Rose of Lima",
+      "difficulty": "hard",
+      "fact": "A Dominican tertiary from Peru.",
+      "answers": [
+        "Rose of Lima"
+      ],
+      "id": "ct-1084"
+    },
+    {
+      "title": "Kateri Tekakwitha",
+      "difficulty": "hard",
+      "fact": "A Mohawk Catholic saint.",
+      "answers": [
+        "Kateri Tekakwitha"
+      ],
+      "id": "ct-1085"
+    },
+    {
+      "title": "Joseph of Cupertino",
+      "difficulty": "hard",
+      "fact": "Associated with reports of levitation.",
+      "answers": [
+        "Joseph of Cupertino"
+      ],
+      "id": "ct-1086"
+    },
+    {
+      "title": "Simeon Stylites",
+      "difficulty": "hard",
+      "fact": "Lived on a pillar as an ascetic.",
+      "answers": [
+        "Simeon Stylites"
+      ],
+      "id": "ct-1087"
+    },
+    {
+      "title": "Cuthbert",
+      "difficulty": "hard",
+      "fact": "A Northumbrian bishop and hermit.",
+      "answers": [
+        "Cuthbert"
+      ],
+      "id": "ct-1088"
+    },
+    {
+      "title": "Saint Corbinian",
+      "difficulty": "hard",
+      "fact": "Associated with a bear in traditional iconography.",
+      "answers": [
+        "Corbinian"
+      ],
+      "id": "ct-1089"
+    },
+    {
+      "title": "Francis of Paola",
+      "difficulty": "hard",
+      "fact": "Founded the Minims.",
+      "answers": [
+        "Francis of Paola"
+      ],
+      "id": "ct-1090"
+    }
+  ],
+  "brains": [
+    {
+      "id": "ct-1091",
+      "saints": [
+        "ct-1001",
+        "ct-1032",
+        "ct-1063"
+      ]
+    },
+    {
+      "id": "ct-1092",
+      "saints": [
+        "ct-1004",
+        "ct-1035",
+        "ct-1066"
+      ]
+    },
+    {
+      "id": "ct-1093",
+      "saints": [
+        "ct-1007",
+        "ct-1038",
+        "ct-1069"
+      ]
+    },
+    {
+      "id": "ct-1094",
+      "saints": [
+        "ct-1010",
+        "ct-1041",
+        "ct-1072"
+      ]
+    },
+    {
+      "id": "ct-1095",
+      "saints": [
+        "ct-1013",
+        "ct-1044",
+        "ct-1075"
+      ]
+    },
+    {
+      "id": "ct-1096",
+      "saints": [
+        "ct-1016",
+        "ct-1047",
+        "ct-1078"
+      ]
+    },
+    {
+      "id": "ct-1097",
+      "saints": [
+        "ct-1019",
+        "ct-1050",
+        "ct-1081"
+      ]
+    },
+    {
+      "id": "ct-1098",
+      "saints": [
+        "ct-1022",
+        "ct-1053",
+        "ct-1084"
+      ]
+    },
+    {
+      "id": "ct-1099",
+      "saints": [
+        "ct-1025",
+        "ct-1056",
+        "ct-1087"
+      ]
+    },
+    {
+      "id": "ct-1100",
+      "saints": [
+        "ct-1028",
+        "ct-1059",
+        "ct-1090"
+      ]
+    }
+  ]
+}
