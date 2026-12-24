@@ -16923,6 +16923,1740 @@
     "verification": "reference_pending"
   },
   {
+    "id": "ct-1101",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which event in Jesus' life is depicted?",
+    "answers": [
+      "Last Supper"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg | Public domain | Leonardo da Vinci",
+    "fact": "Jesus shared a final meal with his disciples.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1101.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1103",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which apostle's calling is depicted?",
+    "answers": [
+      "Matthew"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg | CC0 | Gleb Simonov",
+    "fact": "Caravaggio painted this scene for San Luigi dei Francesi.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1103.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1104",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which biblical vessel is depicted?",
+    "answers": [
+      "Noah's Ark"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Noahs_Ark.jpg | Public domain | Edward Hicks",
+    "fact": "Genesis recounts the flood.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1104.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1106",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which king is depicted at this banquet?",
+    "answers": [
+      "Belshazzar"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt-Belsazar.jpg | Public domain | Rembrandt",
+    "fact": "Daniel interprets the writing on the wall.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1106.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1107",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which apostle is traditionally buried beneath this basilica?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg | CC BY-SA 4.0 | Alvesgaspar",
+    "fact": "The basilica stands over the traditional tomb of Peter.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1107.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1108",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle's tomb is housed in this basilica?",
+    "answers": [
+      "Paul"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:StPaul.jpg | CC BY 4.0 | StPaul.jpg",
+    "fact": "The basilica is one of Rome's four major papal basilicas.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1108.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1109",
+    "category": "Ancient Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "In which Italian city is this early Christian basilica?",
+    "answers": [
+      "Ravenna"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_of_San_Vitale.jpg | CC BY-SA 4.0 | Commonists",
+    "fact": "Its mosaics date to the sixth century.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1109.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1110",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint reported apparitions at this sanctuary?",
+    "answers": [
+      "Bernadette Soubirous"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Lourdes_basilique_vue_depuis_ch%C3%A2teau_(3).JPG | CC BY-SA 3.0 | Père Igor",
+    "fact": "The apparitions were reported in 1858.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1110.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1111",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Italian town is associated with Padre Pio's ministry and pictured here?",
+    "answers": [
+      "San Giovanni Rotondo"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:PIC_023.jpg | CC BY 3.0 | Epiovesan (Emilio Piovesan)",
+    "fact": "Padre Pio spent much of his religious life there.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1111.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1113",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is this traditional papal headpiece called?",
+    "answers": [
+      "Papal tiara"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Tiara_of_Pope_Pius_IX,_1854.jpg | Public domain | ",
+    "fact": "The tiara traditionally has three crowns.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1113.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1114",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which town is associated with this traditional papal summer residence?",
+    "answers": [
+      "Castel Gandolfo"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sudika_Castel_Gandolfo.jpg | CC BY-SA 3.0 | Sudika",
+    "fact": "It overlooks Lake Albano.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1114.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1116",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What Christian symbol is pictured?",
+    "answers": [
+      "Cross"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Latin_cross_(bold).svg | CC BY-SA 4.0 | Kwamikagami",
+    "fact": "The cross recalls Christ's death and resurrection.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1116.png"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1117",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What Greek name is given to this early Christian fish symbol?",
+    "answers": [
+      "Ichthys"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ichthus.svg | Public domain | Fibonacci",
+    "fact": "Its Greek letters form an acrostic referring to Jesus Christ.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1117.png"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1118",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is this monogram formed from two Greek letters called?",
+    "answers": [
+      "Chi Rho"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Simple_Labarum2.svg | Public domain | Dylan Lake",
+    "fact": "Chi and rho are the first letters of Christos.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1118.png"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1119",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Marian title is represented by this image?",
+    "answers": [
+      "Our Lady of Guadalupe"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Virgen_de_guadalupe1.jpg | Public domain | ",
+    "fact": "The image is associated with Juan Diego.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1119.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1120",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Marian apparition is represented by this image?",
+    "answers": [
+      "Our Lady of Fatima"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:First_Sculpture_of_Our_Lady_of_Fatima.jpg | Public domain | Bingar1234",
+    "fact": "The apparitions were reported in Portugal in 1917.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1120.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1121",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Marian apparition is represented by this image?",
+    "answers": [
+      "Our Lady of La Salette"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Eglise_de_Corps-statue-82.JPG | CC BY-SA 3.0 | Fr.Latreille",
+    "fact": "The apparition was reported in France in 1846.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1121.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1122",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which event in Acts is depicted?",
+    "answers": [
+      "Pentecost"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ingeborg_Psalter_02f_1200_(cropped).jpg | Public domain | ",
+    "fact": "Acts 2 recounts the coming of the Holy Spirit.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1122.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1123",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle's conversion is depicted?",
+    "answers": [
+      "Paul"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg | Public domain | Caravaggio",
+    "fact": "Acts recounts Saul's encounter with Christ.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1123.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1125",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is this liturgical vessel called?",
+    "answers": [
+      "Monstrance"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Grotko_Augustyn_Kordecki%27s_monstrance_01.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "It displays the consecrated host for adoration.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1125.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1126",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is this vessel used for burning incense called?",
+    "answers": [
+      "Thurible"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1470_-_Cadelnita_de_argint_aurit.jpg | Public domain | AnonymousUnknown author",
+    "fact": "It is also called a censer.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1126.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1128",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is buried in this basilica?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:BasilicaDiSanFrancescoAssisiMar262024_02.jpg | CC BY-SA 4.0 | Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+    "fact": "The basilica contains his tomb.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1128.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1129",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle is traditionally buried in this cathedral?",
+    "answers": [
+      "James the Greater"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg | CC BY-SA 4.0 | Fernando",
+    "fact": "The cathedral is a destination of the Camino.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1129.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1130",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "In which Italian city is this saint's basilica?",
+    "answers": [
+      "Padua"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sant%27Antonio_(Padua)_-_Facade.jpg | CC BY-SA 4.0 | Didier Descouens",
+    "fact": "Anthony's tomb is housed there.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1130.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1131",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "In which city is this basilica?",
+    "answers": [
+      "Barcelona"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg | CC BY-SA 4.0 | Canaan",
+    "fact": "Antoni Gaudí designed much of the basilica.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1131.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1132",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of this French island abbey?",
+    "answers": [
+      "Mont Saint Michel"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_3,_Brittany,_France_-_July_2011.jpg | Public domain | Diliff",
+    "fact": "The abbey is dedicated to Saint Michael.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1132.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1133",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of this Polish salt mine containing underground chapels?",
+    "answers": [
+      "Wieliczka"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg | CC BY-SA 4.0 | C messier",
+    "fact": "Its chapel of Saint Kinga is carved in salt.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1133.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1134",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What devotional object is pictured?",
+    "answers": [
+      "Rosary"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Rosenkranz_im_Freisinger_Di%C3%B6zesanmuseum.jpg | CC BY-SA 4.0 | Burkhard Mücke",
+    "fact": "Its beads help count prayers.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1134.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1135",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is this devotional garment called?",
+    "answers": [
+      "Scapular"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Escapulariocafe.JPG | CC BY-SA 3.0 | Sarah sofÃ­a at English Wikipedia",
+    "fact": "Small devotional scapulars derive from religious habits.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1135.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1136",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is associated with this devotional medal?",
+    "answers": [
+      "Benedict"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Benedict_Medal.jpg | CC0 | Gec00",
+    "fact": "Its inscriptions include prayers against evil.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1136.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1137",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor of the Church wrote the work pictured?",
+    "answers": [
+      "Thomas Aquinas"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Tommaso_-_Summa_theologica,_1596_-_4593718.tif | Public domain | \nTommaso : d'Aquino",
+    "fact": "The Summa is a major work of scholastic theology.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1137.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1138",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Doctor of the Church wrote the work pictured?",
+    "answers": [
+      "Augustine of Hippo"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Basel,_Universit%C3%A4tsbibliothek,_A_IV_4,_f._1r_%E2%80%93_Aurelius_Augustinus,_Confessiones.JPG | Public domain | Aurelius Augustinus",
+    "fact": "The Confessions recount Augustine's conversion.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1138.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1139",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Doctor of the Church wrote the work pictured?",
+    "answers": [
+      "Hildegard of Bingen"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_001_cropped.jpg | Public domain | Meister des Hildegardis-Codex",
+    "fact": "Scivias describes her visions.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1139.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1140",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which liturgical season is associated with this object?",
+    "answers": [
+      "Advent"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Adventskranz_5.jpg | CC BY 4.0 | Burkhard Mücke",
+    "fact": "The candles mark the Sundays before Christmas.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1140.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1141",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which liturgical observance is pictured?",
+    "answers": [
+      "Ash Wednesday"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Crossofashes.jpg | Public domain | Oxh973",
+    "fact": "It marks the beginning of Lent in the Roman rite.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1141.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1142",
+    "category": "Liturgical Calendar",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is this candle traditionally called?",
+    "answers": [
+      "Paschal candle"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Paschal_candle01.JPG | CC BY-SA 3.0 | No machine-readable author provided. Cnyborg assumed (based on copyright claims).",
+    "fact": "It is blessed at the Easter Vigil.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1142.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1143",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint pictured wrote about the restless heart finding rest in God?",
+    "answers": [
+      "Augustine of Hippo"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg | Public domain | Philippe de Champaigne",
+    "fact": "The image of the restless heart opens the Confessions.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1143.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1144",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint pictured wrote the poem beginning Nada te turbe?",
+    "answers": [
+      "Teresa of Avila"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_Jes%C3%BAs_(Museo_del_Prado).jpg | Public domain | Eduardo Balaca",
+    "fact": "The poem expresses trust in God.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1144.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1145",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint pictured is associated with the phrase faith seeking understanding?",
+    "answers": [
+      "Anselm of Canterbury"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Anselm_of_Canterbury.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "The phrase is associated with the Proslogion.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1145.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1146",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What traditional Christmas display is pictured?",
+    "answers": [
+      "Nativity scene"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:2005-12_Weihnachtskrippe.jpg | CC BY-SA 4.0 | Yvonne Bentele",
+    "fact": "It depicts the birth of Jesus.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1146.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1147",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which event in the infancy narrative is depicted?",
+    "answers": [
+      "Adoration of the Magi"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg | Public domain | Gentile da Fabriano",
+    "fact": "Matthew recounts the visit of the Magi.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1147.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1148",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "In which town is this ancient basilica?",
+    "answers": [
+      "Bethlehem"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg | CC BY 2.0 | Neil Ward",
+    "fact": "It stands over the traditional birthplace of Jesus.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1148.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1150",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which event is depicted?",
+    "answers": [
+      "Baptism of Jesus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Verrocchio_and_Leonardo,_Baptism_of_Christ,_c1470-75,_Uffizi.jpg | Public domain | Andrea del Verrocchio / Leonardo da Vinci",
+    "fact": "The pictured subject is associated with Baptism of Jesus.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1150.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1151",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which miracle is depicted?",
+    "answers": [
+      "Turning water into wine"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Marten_de_Vos_Cana.jpg | Public domain | Maerten de Vos",
+    "fact": "The pictured subject is associated with Turning water into wine.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1151.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1152",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which man is being raised from the dead?",
+    "answers": [
+      "Lazarus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_006.jpg | Public domain | \nMichelangelo Merisi da Caravaggio",
+    "fact": "The pictured subject is associated with Lazarus.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1152.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1154",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which biblical figure is represented?",
+    "answers": [
+      "David"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg | CC BY-SA 4.0 | Commonists",
+    "fact": "The pictured subject is associated with David.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1154.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1155",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which biblical leader is represented?",
+    "answers": [
+      "Moses"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Moses_(Rome).jpg | CC BY-SA 4.0 | Livioandronico2013",
+    "fact": "The pictured subject is associated with Moses.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1155.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1156",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which biblical figure is receiving life?",
+    "answers": [
+      "Adam"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:The_Creation_of_Adam_perspective_fix.jpg | Public domain | Michelangelo",
+    "fact": "The pictured subject is associated with Adam.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1156.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1159",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Roman martyr is buried in this basilica?",
+    "answers": [
+      "Lawrence"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_of_Saint_Lawrence_outside_the_Walls.jpg | CC BY-SA 4.0 | Livioandronico2013",
+    "fact": "The pictured subject is associated with Lawrence.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1159.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1161",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "In which Italian city is this basilica?",
+    "answers": [
+      "Milan"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Milan_Sant%27Ambrogio_016_4923.jpg | CC BY-SA 4.0 | Ludvig14",
+    "fact": "The pictured subject is associated with Milan.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1161.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1163",
+    "category": "Ancient Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "At the foot of which mountain is this monastery traditionally located?",
+    "answers": [
+      "Mount Sinai"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg | CC BY-SA 3.0 | Berthold Werner",
+    "fact": "The pictured subject is associated with Mount Sinai.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1163.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1166",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which missionary saint's remains are housed here?",
+    "answers": [
+      "Francis Xavier"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Francis_Xavier,_old_goa.JPG | CC BY-SA 3.0 | Sandeepsea",
+    "fact": "The pictured subject is associated with Francis Xavier.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1166.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1169",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is the name of this Vatican square?",
+    "answers": [
+      "Saint Peter's Square"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg | CC BY-SA 3.0 | Diliff",
+    "fact": "The pictured subject is associated with Saint Peter's Square.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1169.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1170",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Where do cardinals gather to elect a pope?",
+    "answers": [
+      "Sistine Chapel"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sistina-interno.jpg | CC BY-SA 3.0 | The original uploader was Snowdog at Italian Wikipedia.",
+    "fact": "The pictured subject is associated with Sistine Chapel.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1170.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1171",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Roman palace is pictured?",
+    "answers": [
+      "Lateran Palace"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Western_facade_Palazzo_del_Laterano_2006-09-07.jpg | CC BY 2.5 | Jastrow",
+    "fact": "The pictured subject is associated with Lateran Palace.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1171.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1172",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of this papal pastoral staff?",
+    "answers": [
+      "Ferula"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1985.05.12_Pope_JP_II_NL.UTRECHT_ossrom.vaticano_WIKI_Autor._38422.30112016.jpg | CC BY-SA 4.0 | L'Osservatore Romano",
+    "fact": "The pictured subject is associated with Ferula.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1172.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1173",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the traditional name of this papal ring?",
+    "answers": [
+      "Fisherman's Ring"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Annulus_piscatorius.png | Public domain | ",
+    "fact": "The pictured subject is associated with Fisherman's Ring.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1173.png"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1175",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which devotion is represented by this heart surrounded by thorns?",
+    "answers": [
+      "Sacred Heart of Jesus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sagrado_Cora%C3%A7%C3%A3o_de_Jesus_-_escola_portuguesa,_s%C3%A9culo_XIX.png | Public domain | Unidentified painter",
+    "fact": "The pictured subject is associated with Sacred Heart of Jesus.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1175.png"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1176",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which title of Christ is represented by this lamb?",
+    "answers": [
+      "Lamb of God"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Agnus_Dei_01.jpg | Public domain | Autore: Anonimo\nEdizione: Dalla Tipografia della Reverenda Camera Apostolica\nScansione: Cinnamologus\n\nDerivative work: Cinnamologus (talk)",
+    "fact": "The pictured subject is associated with Lamb of God.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1176.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1177",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Christian mystery does this icon represent?",
+    "answers": [
+      "Trinity"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg | Public domain | Andrei Rublev",
+    "fact": "The pictured subject is associated with Trinity.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1177.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1178",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which sacrament is traditionally symbolised by a pelican feeding its young with its blood?",
+    "answers": [
+      "Eucharist"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg | CC BY 2.0 | Rui Ornelas from Lisboa, Portugal",
+    "fact": "The pictured subject is associated with Eucharist.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1178.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1179",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Marian apparition is represented?",
+    "answers": [
+      "Our Lady of Lourdes"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:LdyLourd.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "The pictured subject is associated with Our Lady of Lourdes.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1179.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1180",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Irish apparition is represented?",
+    "answers": [
+      "Our Lady of Knock"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Knock_Shrine.jpg | CC BY-SA 2.0 | Paul Cowan",
+    "fact": "The pictured subject is associated with Our Lady of Knock.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1180.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1181",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Marian title is represented?",
+    "answers": [
+      "Our Lady of Mount Carmel"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Giuseppe_Cal%C3%AC,_Our_Lady_of_Mount_Carmel_(cropped).jpg | Public domain | Giuseppe Calì",
+    "fact": "The pictured subject is associated with Our Lady of Mount Carmel.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1181.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1182",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Marian icon is pictured?",
+    "answers": [
+      "Our Lady of Perpetual Help"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Nossa_Senhora_do_Perpetuo_Socorro_HD.jpg | CC BY-SA 4.0 | RufflesDeQueijo",
+    "fact": "The pictured subject is associated with Our Lady of Perpetual Help.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1182.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1183",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Polish Marian icon is pictured?",
+    "answers": [
+      "Our Lady of Czestochowa"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Obraz_Matki_Bo%C5%BCej_Cz%C4%99stochowskiej_bez_ram.jpg | Public domain | UnknownUnknown ",
+    "fact": "The pictured subject is associated with Our Lady of Czestochowa.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1183.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1186",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which apostle is depicted being freed from prison?",
+    "answers": [
+      "Peter"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Liberacion_de_San_Pedro_Murillo_1667.jpg | Public domain | Bartolomé Esteban Murillo",
+    "fact": "The pictured subject is associated with Peter.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1186.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1189",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What liturgical vessel is pictured?",
+    "answers": [
+      "Chalice"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Kelch_-_Pfarrkirche_K%C3%A4rlich,_1908.JPG | CC BY-SA 2.0 de | Lothar Spurzem",
+    "fact": "The pictured subject is associated with Chalice.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1189.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1191",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is this small liturgical plate called?",
+    "answers": [
+      "Paten"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:01preparation4.jpg | CC BY-SA 3.0 | user:Waelsch",
+    "fact": "The pictured subject is associated with Paten.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1191.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1192",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is this traditional linen vestment called?",
+    "answers": [
+      "Amice"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Amict.jpg | CC BY-SA 3.0 | Broederhugo at Dutch Wikipedia\n\nLater versions were uploaded by Ed Stevenhagen at nl.wikipedia.",
+    "fact": "The pictured subject is associated with Amice.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1192.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1193",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is this vestment used during Benediction called?",
+    "answers": [
+      "Humeral veil"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sacrament_Cardinal_Danneels.jpg | CC BY-SA 3.0 | Carolus",
+    "fact": "The pictured subject is associated with Humeral veil.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1193.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1194",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which archbishop was murdered in this cathedral in 1170?",
+    "answers": [
+      "Thomas Becket"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_-_Portal_Nave_Cross-spire.jpeg | CC BY-SA 4.0 | Hans Musil",
+    "fact": "The pictured subject is associated with Thomas Becket.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1194.jpeg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1195",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Northumbrian saint's shrine is housed here?",
+    "answers": [
+      "Cuthbert"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Durham_-_Cathedral_-_Exterior_-_01.jpg | CC BY-SA 4.0 | Benjamin Smith",
+    "fact": "The pictured subject is associated with Cuthbert.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1195.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1196",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which founder of the Poor Clares is buried here?",
+    "answers": [
+      "Clare of Assisi"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Chiara_Assisi2.jpg | Public domain | Gunnar Bach Pedersen",
+    "fact": "The pictured subject is associated with Clare of Assisi.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1196.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1197",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of this historic Burgundian abbey?",
+    "answers": [
+      "Cluny"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Cluny-Abtei-Ostfluegel-mtob.jpg | CC BY-SA 3.0 | ",
+    "fact": "The pictured subject is associated with Cluny.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1197.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1198",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which monastery founded by Benedict is pictured?",
+    "answers": [
+      "Monte Cassino"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Monte_Cassino_Abbey.jpg | CC BY-SA 4.0 | ThePhotografer",
+    "fact": "The pictured subject is associated with Monte Cassino.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1198.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1199",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "In which city is this cathedral?",
+    "answers": [
+      "Paris"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg | CC BY-SA 3.0 | P e z i",
+    "fact": "The pictured subject is associated with Paris.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1199.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1200",
+    "category": "Church History",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "In which German city is this cathedral?",
+    "answers": [
+      "Cologne"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg | CC BY-SA 3.0 de | Thomas Wolf, www.foto-tw.de",
+    "fact": "The pictured subject is associated with Cologne.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1200.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1201",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "In which modern city is this former Byzantine cathedral?",
+    "answers": [
+      "Istanbul"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg | CC BY-SA 3.0 | Arild Vågen",
+    "fact": "The pictured subject is associated with Istanbul.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1201.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1202",
+    "category": "Church History",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which French cathedral is pictured?",
+    "answers": [
+      "Chartres Cathedral"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Westfassade_Chartres.jpg | Public domain | BT",
+    "fact": "The pictured subject is associated with Chartres Cathedral.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1202.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1203",
+    "category": "Church History",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "In which Czech town is this ossuary?",
+    "answers": [
+      "Kutná Hora"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sedlec,_kaple_V%C5%A1ech_svat%C3%BDch_s_kostnic%C3%AD.JPG | CC BY-SA 3.0 | H2k4",
+    "fact": "The pictured subject is associated with Kutná Hora.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1203.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1204",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What is this devotional object called?",
+    "answers": [
+      "Crucifix"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Vit%C3%B3ria_da_Conquista._Cristo_de_Mario_Cravo._Foto-_Tatiana_Azeviche_(34731055720).jpg | CC BY-SA 2.0 | Turismo Bahia",
+    "fact": "The pictured subject is associated with Crucifix.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1204.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1205",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which devotion is represented by these scenes?",
+    "answers": [
+      "Stations of the Cross"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Normandie_Manche_Avranches3_tango7174.jpg | CC BY-SA 4.0 | Tango7174",
+    "fact": "The pictured subject is associated with Stations of the Cross.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1205.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1206",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the traditional name of this Marian medal?",
+    "answers": [
+      "Miraculous Medal"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Miraculous_medal.jpg | CC BY-SA 3.0 | Xhienne",
+    "fact": "The pictured subject is associated with Miraculous Medal.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1206.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1207",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is this vessel near a church entrance called?",
+    "answers": [
+      "Holy water font"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Gr%C3%ABnnesch_Kierch_D%C3%ABppchen.jpg | CC BY-SA 3.0 lu | Jwh",
+    "fact": "The pictured subject is associated with Holy water font.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1207.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1208",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the term for an offering made in thanksgiving for a favour received?",
+    "answers": [
+      "Ex-voto"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sankt_Servatius_auf_dem_Streichen_-_Exvoto-Tafeln.jpg | CC BY-SA 4.0 | JTSH26",
+    "fact": "The pictured subject is associated with Ex-voto.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1208.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1209",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which Doctor of the Church is depicted?",
+    "answers": [
+      "Jerome"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Saint_Jerome_in_His_Study,_1514,_NGA_6642.jpg | CC0 | Albrecht Dürer",
+    "fact": "The pictured subject is associated with Jerome.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1209.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1210",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which pope and Doctor is pictured?",
+    "answers": [
+      "Gregory the Great"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Pope_Gregory_I_illustration.jpg | Public domain | anonymous",
+    "fact": "The pictured subject is associated with Gregory the Great.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1210.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1211",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which bishop of Milan and Doctor is pictured?",
+    "answers": [
+      "Ambrose"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:AmbroseOfMilan.jpg | Public domain | ",
+    "fact": "The pictured subject is associated with Ambrose.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1211.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1212",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Franciscan Doctor is pictured?",
+    "answers": [
+      "Bonaventure"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois,_Claude_(dit_Fr%C3%A8re_Luc)_-_Saint_Bonaventure.jpg | Public domain | Claude François",
+    "fact": "The pictured subject is associated with Bonaventure.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1212.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1213",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Syriac Doctor is pictured?",
+    "answers": [
+      "Ephrem the Syrian"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ephrem_the_Syrian_(mosaic_in_Nea_Moni).jpg | Public domain | AnonymousUnknown author",
+    "fact": "The pictured subject is associated with Ephrem the Syrian.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1213.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1214",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which observance is pictured?",
+    "answers": [
+      "Palm Sunday"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Icon_03027_Vhod_Gospoden_v_Ierusalim.jpg | Public domain | \nUnknown authorUnknown author",
+    "fact": "The pictured subject is associated with Palm Sunday.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1214.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1216",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which feast is associated with this blessing of candles?",
+    "answers": [
+      "Candlemas"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_049.jpg | Public domain | Andrea Mantegna",
+    "fact": "The pictured subject is associated with Candlemas.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1216.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1218",
+    "category": "Liturgical Calendar",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of this traditional candlelit Advent Mass?",
+    "answers": [
+      "Rorate Mass"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Malbork_(DerHexer)_2010-07-14_290.jpg | CC BY-SA 3.0 | DerHexer",
+    "fact": "The pictured subject is associated with Rorate Mass.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1218.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1219",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint pictured composed the Canticle of the Creatures?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg | Public domain | Parzi",
+    "fact": "The pictured subject is associated with Francis of Assisi.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1219.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1220",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint pictured is associated with the declaration that he was the king's good servant but God's first?",
+    "answers": [
+      "Thomas More"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg | Public domain | Hans Holbein the Younger",
+    "fact": "The pictured subject is associated with Thomas More.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1220.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1221",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint pictured wrote the Dark Night of the Soul?",
+    "answers": [
+      "John of the Cross"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Zurbar%C3%A1n_(atribuido)-John_of_the_Cross-1656.jpg | Public domain | \nUnknown authorUnknown author ",
+    "fact": "The pictured subject is associated with John of the Cross.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1221.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1222",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint pictured wrote Introduction to the Devout Life?",
+    "answers": [
+      "Francis de Sales"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales,_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_(bgw19_0375)_(cropped).jpg | Public domain | Benjamin Gavaudo",
+    "fact": "The pictured subject is associated with Francis de Sales.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1222.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1223",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint pictured wrote a monastic rule beginning with an invitation to listen?",
+    "answers": [
+      "Benedict of Nursia"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Frari_(Venice)_-_Sacristy_-_triptych_by_Giovanni_Bellini_-_Saint_Benedict_of_Nursia_and_Saint_Mark.jpg | CC BY-SA 4.0 | Didier Descouens",
+    "fact": "The pictured subject is associated with Benedict of Nursia.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1223.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1224",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which visitors to the infant Jesus are depicted?",
+    "answers": [
+      "Shepherds"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:La_adoraci%C3%B3n_de_los_pastores_(El_Greco).jpg | Public domain | El Greco",
+    "fact": "The pictured subject is associated with Shepherds.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1224.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1227",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which event in Jesus' infancy is depicted?",
+    "answers": [
+      "Presentation in the Temple"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Fra_Bartolomeo_007.jpg | Public domain | Fra Bartolomeo",
+    "fact": "The pictured subject is associated with Presentation in the Temple.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1227.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1228",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "In which cathedral is this reliquary housed?",
+    "answers": [
+      "Cologne Cathedral"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Dreik%C3%B6nigsschrein.JPG | CC BY-SA 3.0 | Beckstet",
+    "fact": "The pictured subject is associated with Cologne Cathedral.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1228.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
     "id": "ct-1091",
     "category": "Guess the Saint",
     "difficulty": "hard",
