@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - '.github/workflows/saint-images.yml'
+      - 'visual-questions.json'
+      - 'scripts/source_saint_images.py'
 permissions:
   contents: write
 jobs:
