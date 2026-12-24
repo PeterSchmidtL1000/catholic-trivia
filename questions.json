@@ -15181,5 +15181,2119 @@
     "fact": "Their contributions span nearly a millennium.",
     "points": 3,
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1001",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Peter",
+      "Simon Peter",
+      "Saint Peter",
+      "St Peter",
+      "St Simon Peter",
+      "St Saint Peter",
+      "Saint Simon Peter",
+      "Saint Saint Peter"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Pope-peter_pprubens.jpg | Public domain | Peter Paul Rubens",
+    "fact": "Traditionally depicted with keys.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1001.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1002",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Paul",
+      "Paul of Tarsus",
+      "St Paul",
+      "St Paul of Tarsus",
+      "Saint Paul",
+      "Saint Paul of Tarsus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Francesco_Barbieri_-_Saint_Paul.jpg | Public domain | Guercino",
+    "fact": "Often depicted with a sword and book.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1002.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1003",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Mary Magdalene",
+      "St Mary Magdalene",
+      "Saint Mary Magdalene"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_The_Repentant_Magdalen_-_Google_Art_Project.jpg | Public domain | Philippe de Champaigne",
+    "fact": "A witness to the Resurrection.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1003.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1004",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Joseph",
+      "Saint Joseph",
+      "St Joseph",
+      "St Saint Joseph",
+      "Saint Saint Joseph"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_St_Joseph_with_the_Infant_Jesus_-_WGA19304.jpg | Public domain | Guido Reni",
+    "fact": "Traditionally depicted with lilies or carpentry tools.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1004.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1005",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Francis of Assisi",
+      "St Francis of Assisi",
+      "Saint Francis of Assisi"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg | Public domain | Parzi",
+    "fact": "Founded the Franciscan movement.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1005.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1006",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Anthony of Padua",
+      "St Anthony of Padua",
+      "Saint Anthony of Padua"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:(Venice)_Sant%27Antonio_da_Padova_by_Alvise_Vivarini_-_Correr_Museum.jpg | Public domain | Didier Descouens",
+    "fact": "Often depicted holding the infant Jesus.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1006.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1007",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Patrick",
+      "St Patrick",
+      "Saint Patrick"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Patrick_Catholic_Church_(Junction_City,_Ohio)_-_stained_glass,_Saint_Patrick_-_detail.jpg | CC BY-SA 4.0 | Nheyob",
+    "fact": "Associated with the evangelisation of Ireland.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1007.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1008",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Nicholas",
+      "St Nicholas",
+      "Saint Nicholas"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:St_Nicholas_Icon_Sinai_13th_century.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "His generosity inspired gift-giving traditions.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1008.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1009",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Joan of Arc",
+      "St Joan of Arc",
+      "Saint Joan of Arc"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_(cropped).jpg | Public domain | ",
+    "fact": "Led French troops during the Hundred Years' War.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1009.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1010",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Thérèse of Lisieux",
+      "St Thérèse of Lisieux",
+      "Saint Thérèse of Lisieux"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Teresa-de-Lisieux.jpg | Public domain | Céline Martin",
+    "fact": "Known for the Little Way.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1010.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1011",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Teresa of Ávila",
+      "St Teresa of Ávila",
+      "Saint Teresa of Ávila"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_Jes%C3%BAs_(Museo_del_Prado).jpg | Public domain | Eduardo Balaca",
+    "fact": "Reformed Carmelite religious life.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1011.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1012",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Teresa of Calcutta",
+      "Mother Teresa",
+      "St Teresa of Calcutta",
+      "St Mother Teresa",
+      "Saint Teresa of Calcutta",
+      "Saint Mother Teresa"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:MotherTeresa_090.jpg | CC BY-SA 2.0 de | Túrelio",
+    "fact": "Founded the Missionaries of Charity.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1012.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1013",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "John Paul II",
+      "John Paul 2",
+      "St John Paul II",
+      "St John Paul 2",
+      "Saint John Paul II",
+      "Saint John Paul 2"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Pope_John_Paul_II_smile.jpg | CC BY 3.0 pl | \nUnknown authorUnknown author",
+    "fact": "Served as pope from 1978 to 2005.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1013.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1014",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Pio of Pietrelcina",
+      "Padre Pio",
+      "St Pio of Pietrelcina",
+      "St Padre Pio",
+      "Saint Pio of Pietrelcina",
+      "Saint Padre Pio"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Padre_Pio_portrait.jpg | Public domain | \nThe original uploader was Manfredonia at Italian Wikipedia.",
+    "fact": "A Capuchin friar from Pietrelcina.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1014.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1015",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Maximilian Kolbe",
+      "St Maximilian Kolbe",
+      "Saint Maximilian Kolbe"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Fr.Maximilian_Kolbe_in_1936.jpg | Public domain | \nUnknown authorUnknown author",
+    "fact": "Volunteered to die in place of another prisoner at Auschwitz.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1015.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1016",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Mary MacKillop",
+      "St Mary MacKillop",
+      "Saint Mary MacKillop"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Mary_mackillop.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "Co-founded the Sisters of Saint Joseph.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1016.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1017",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Benedict of Nursia",
+      "St Benedict of Nursia",
+      "Saint Benedict of Nursia"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Frari_(Venice)_-_Sacristy_-_triptych_by_Giovanni_Bellini_-_Saint_Benedict_of_Nursia_and_Saint_Mark.jpg | CC BY-SA 4.0 | Didier Descouens",
+    "fact": "Wrote a foundational monastic rule.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1017.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1018",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Augustine of Hippo",
+      "St Augustine of Hippo",
+      "Saint Augustine of Hippo"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg | Public domain | Philippe de Champaigne",
+    "fact": "Wrote Confessions.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1018.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1019",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Thomas Aquinas",
+      "St Thomas Aquinas",
+      "Saint Thomas Aquinas"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg | Public domain | Carlo Crivelli",
+    "fact": "Wrote the Summa Theologiae.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1019.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1020",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Ignatius of Loyola",
+      "St Ignatius of Loyola",
+      "Saint Ignatius of Loyola"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:St_Ignatius_of_Loyola_(1491-1556)_Founder_of_the_Jesuits.jpg | Public domain | ",
+    "fact": "Founded the Society of Jesus.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1020.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1021",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Francis Xavier",
+      "St Francis Xavier",
+      "Saint Francis Xavier"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Franciscus_de_Xabier.jpg | Public domain | ",
+    "fact": "A Jesuit missionary in Asia.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1021.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1022",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Clare of Assisi",
+      "St Clare of Assisi",
+      "Saint Clare of Assisi"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Simone_Martini_047.jpg | Public domain | Simone Martini",
+    "fact": "Founded the Poor Clares.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1022.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1023",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Catherine of Siena",
+      "St Catherine of Siena",
+      "Saint Catherine of Siena"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Catalina_de_Siena,_Pedro_de_Villegas_Marmolejo.jpg | CC BY-SA 4.0 | Jl FilpoC",
+    "fact": "A Doctor of the Church from Siena.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1023.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1024",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "John the Baptist",
+      "St John the Baptist",
+      "Saint John the Baptist"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Accademia_-_St_John_the_Baptist_by_Titian_Cat314.jpg | Public domain | Titian",
+    "fact": "Baptised Jesus in the Jordan.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1024.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1025",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Stephen",
+      "St Stephen",
+      "Saint Stephen"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Stephen_(Carlo_Crivelli).jpg | Public domain | Carlo Crivelli",
+    "fact": "Traditionally recognised as the first Christian martyr.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1025.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1026",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "George",
+      "St George",
+      "Saint George"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Martorell_-_Sant_Jordi.jpg | Public domain | Bernat Martorell",
+    "fact": "Often depicted with a dragon.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1026.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1027",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Lucy",
+      "Lucia",
+      "St Lucy",
+      "St Lucia",
+      "Saint Lucy",
+      "Saint Lucia"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_L%C3%BAcia_de_Siracusa.png | Public domain | \nWeiszflog Irmãos",
+    "fact": "Traditionally associated with eyesight.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1027.png"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1028",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Cecilia",
+      "St Cecilia",
+      "Saint Cecilia"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Vouet,_Simon_-_Saint_Cecilia_-_c._1626.jpg | Public domain | Simon Vouet",
+    "fact": "Patron of musicians.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1028.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1029",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Lawrence of Rome",
+      "St Lawrence of Rome",
+      "Saint Lawrence of Rome"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_on_column_san_lorenzo.jpg | CC BY-SA 4.0 | Livioandronico2013",
+    "fact": "Traditionally depicted with a gridiron.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1029.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1030",
+    "category": "Guess the Saint",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Jerome",
+      "St Jerome",
+      "Saint Jerome"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_041.jpg | CC0 | Francisco de Zurbarán",
+    "fact": "Translated much of the Bible into Latin.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1030.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1031",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Rita of Cascia",
+      "St Rita of Cascia",
+      "Saint Rita of Cascia"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:S.Rita_da_Cascia.jpg | Public domain | NN",
+    "fact": "Associated with roses and a thorn wound.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1031.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1032",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Philip Neri",
+      "St Philip Neri",
+      "Saint Philip Neri"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Polo_(Venice)_-_Oratorio_del_Crocifisso_-_St._Philip_Neri_by_Giandomenico_Tiepolo.jpg | CC BY-SA 4.0 | Didier Descouens",
+    "fact": "Founded the Oratory.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1032.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1033",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "John Bosco",
+      "St John Bosco",
+      "Saint John Bosco"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:San_Giovanni_Bosco.jpg | Public domain | Carlo Felice Deasti",
+    "fact": "Used performance skills to engage young people.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1033.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1034",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "John Vianney",
+      "St John Vianney",
+      "Saint John Vianney"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sermentizon_vianney.jpg | CC BY-SA 3.0 | Romary",
+    "fact": "Known as the Curé of Ars.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1034.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1035",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Bernadette Soubirous",
+      "St Bernadette Soubirous",
+      "Saint Bernadette Soubirous"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Bernadette_Soubirous.jpg | Public domain | abbé P. Bernadou",
+    "fact": "Reported apparitions at Lourdes.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1035.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1036",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Faustina Kowalska",
+      "St Faustina Kowalska",
+      "Saint Faustina Kowalska"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Faustyna_Kowalska_portrait_(1931).jpg | Public domain | \nUnknown authorUnknown author",
+    "fact": "Associated with Divine Mercy devotion.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1036.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1037",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Elizabeth of Hungary",
+      "St Elizabeth of Hungary",
+      "Saint Elizabeth of Hungary"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Marburg_Elisabethkirche_Elisabethschrein_Elisabethfigur.jpg | CC BY-SA 4.0 | Heinrich Stürzl",
+    "fact": "Known for care of the poor.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1037.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1038",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Martin de Porres",
+      "St Martin de Porres",
+      "Saint Martin de Porres"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:San_Martin_de_Porres_huaycan.jpg | Public domain | AnonymousUnknown author",
+    "fact": "A Dominican lay brother often depicted with a broom.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1038.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1039",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Martin of Tours",
+      "St Martin of Tours",
+      "Saint Martin of Tours"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Simone_Martini_040.jpg | Public domain | Simone Martini",
+    "fact": "Traditionally depicted sharing his cloak.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1039.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1040",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Dominic",
+      "St Dominic",
+      "Saint Dominic"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:SaintDominic.jpg | Public domain | Claudio Coello",
+    "fact": "Founded the Order of Preachers.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1040.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1041",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Francis de Sales",
+      "St Francis de Sales",
+      "Saint Francis de Sales"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales,_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_(bgw19_0375)_(cropped).jpg | Public domain | Benjamin Gavaudo",
+    "fact": "Wrote Introduction to the Devout Life.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1041.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1042",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "John of the Cross",
+      "St John of the Cross",
+      "Saint John of the Cross"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Zurbar%C3%A1n_(atribuido)-John_of_the_Cross-1656.jpg | Public domain | \nUnknown authorUnknown author ",
+    "fact": "A Carmelite poet and mystic.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1042.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1043",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Hildegard of Bingen",
+      "St Hildegard of Bingen",
+      "Saint Hildegard of Bingen"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "Composed music and wrote theological works.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1043.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1044",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Thomas More",
+      "St Thomas More",
+      "Saint Thomas More"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg | Public domain | Hans Holbein the Younger",
+    "fact": "Served as Lord Chancellor of England.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1044.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1045",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Thomas Becket",
+      "St Thomas Becket",
+      "Saint Thomas Becket"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:BecketHenryII_(Thomas_Becket).jpg | Public domain | Peter of  Langtoft",
+    "fact": "Martyred at Canterbury Cathedral.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1045.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1046",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Blaise of Sebaste",
+      "St Blaise of Sebaste",
+      "Saint Blaise of Sebaste"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Blaise_Louvre_OAR504.jpg | Public domain | \nUnknown artistUnknown artist",
+    "fact": "Associated with the blessing of throats.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1046.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1047",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Roch",
+      "St Roch",
+      "Saint Roch"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Heilige_Rochus_door_Christus_aangesteld_tot_patroon_van_de_pestlijders_-_Peter_Paul_Rubens_-_Sint-Martinuskerk_Aalst.jpg | Public domain | Peter Paul Rubens",
+    "fact": "Often depicted with a dog.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1047.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1048",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Apollonia",
+      "St Apollonia",
+      "Saint Apollonia"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_035.jpg | Public domain | Francisco de Zurbarán",
+    "fact": "Patron of those suffering toothache.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1048.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1049",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Catherine of Alexandria",
+      "St Catherine of Alexandria",
+      "Saint Catherine of Alexandria"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_060.jpg | Public domain | Caravaggio",
+    "fact": "Traditionally depicted with a wheel.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1049.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1050",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Barbara",
+      "St Barbara",
+      "Saint Barbara"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Heilige_Barbara_van_Nicomedi%C3%AB,_Jan_van_Eyck,_1437,_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen,_410.jpg | CC0 | Jan van Eyck",
+    "fact": "Traditionally depicted with a tower.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1050.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1051",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Agnes of Rome",
+      "St Agnes of Rome",
+      "Saint Agnes of Rome"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Agnese_-_mosaico_Santa_Agnese_fuori_le_mura.jpg | CC BY-SA 2.0 | Parrocchia di Santa Agnese fuori le Mura",
+    "fact": "Often depicted with a lamb.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1051.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1052",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Monica",
+      "St Monica",
+      "Saint Monica"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Piero,_santa_monaca.jpg | Public domain | Piero della Francesca",
+    "fact": "Mother of Augustine of Hippo.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1052.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1053",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Ambrose",
+      "St Ambrose",
+      "Saint Ambrose"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:AmbroseOfMilan.jpg | Public domain | ",
+    "fact": "Bishop of Milan and Doctor of the Church.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1053.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1054",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Gregory I",
+      "Gregory the Great",
+      "St Gregory I",
+      "St Gregory the Great",
+      "Saint Gregory I",
+      "Saint Gregory the Great"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Pope_Gregory_I_illustration.jpg | Public domain | anonymous",
+    "fact": "A pope and Doctor of the Church.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1054.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1055",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Leo I",
+      "Leo the Great",
+      "St Leo I",
+      "St Leo the Great",
+      "Saint Leo I",
+      "Saint Leo the Great"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Herrera_mozo_San_Le%C3%B3n_magno_Lienzo._%C3%93valo._164_x_105_cm._Museo_del_Prado.png | Public domain | Francisco Herrera the Younger",
+    "fact": "A pope known for his theological writings.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1055.png"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1056",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Athanasius of Alexandria",
+      "St Athanasius of Alexandria",
+      "Saint Athanasius of Alexandria"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ikone_Athanasius_von_Alexandria.jpg | Public domain | ",
+    "fact": "Defended Nicene theology.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1056.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1057",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Basil of Caesarea",
+      "St Basil of Caesarea",
+      "Saint Basil of Caesarea"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "An influential Eastern monastic writer.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1057.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1058",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "John Chrysostom",
+      "St John Chrysostom",
+      "Saint John Chrysostom"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Johnchrysostom.jpg | Public domain | ",
+    "fact": "Known for his preaching.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1058.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1059",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Irenaeus",
+      "St Irenaeus",
+      "Saint Irenaeus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Irenaeus.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "Wrote Against Heresies.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1059.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1060",
+    "category": "Guess the Saint",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Boniface",
+      "St Boniface",
+      "Saint Boniface"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Cornelis_Bloemaert_-_S._Bonifacius.jpg | Public domain | Cornelis Bloemaert",
+    "fact": "Associated with the evangelisation of Germanic peoples.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1060.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1061",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Anselm of Canterbury",
+      "St Anselm of Canterbury",
+      "Saint Anselm of Canterbury"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Anselm_of_Canterbury.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "Wrote Proslogion.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1061.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1062",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Bonaventure",
+      "St Bonaventure",
+      "Saint Bonaventure"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois,_Claude_(dit_Fr%C3%A8re_Luc)_-_Saint_Bonaventure.jpg | Public domain | Claude François",
+    "fact": "A Franciscan theologian.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1062.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1063",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Albertus Magnus",
+      "St Albertus Magnus",
+      "Saint Albertus Magnus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:AlbertusMagnus.jpg | Public domain | Tommaso da Modena",
+    "fact": "A Dominican scholar and teacher of Aquinas.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1063.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1064",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Peter Damian",
+      "St Peter Damian",
+      "Saint Peter Damian"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Peter_Damian_bust.JPG | CC BY 2.5 | Srnec at English Wikipedia",
+    "fact": "A reforming Benedictine cardinal.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1064.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1065",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Isidore of Seville",
+      "St Isidore of Seville",
+      "Saint Isidore of Seville"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Isidore_de_S%C3%A9ville.jpg | Public domain | \nMeister des Codex 167",
+    "fact": "Compiled the Etymologies.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1065.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1066",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Bede",
+      "Venerable Bede",
+      "St Bede",
+      "St Venerable Bede",
+      "Saint Bede",
+      "Saint Venerable Bede"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:The_Venerable_Bede_translates_John_1902.jpg | Public domain | The original uploader was Timsj at English Wikipedia.",
+    "fact": "Wrote the Ecclesiastical History of the English People.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1066.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1067",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Cyril of Alexandria",
+      "St Cyril of Alexandria",
+      "Saint Cyril of Alexandria"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Cyril_of_Alexandria_at_Catedral_Ortodoxa_San_Jorge.jpg | CC BY 2.0 | Catedrales  e Iglesias/Cathedrals and Churches from Puebla de los Ángeles, Mexico",
+    "fact": "A major figure at the Council of Ephesus.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1067.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1068",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Cyril of Jerusalem",
+      "St Cyril of Jerusalem",
+      "Saint Cyril of Jerusalem"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Cyril_of_Jerusalem.jpg | Public domain | AnonymousUnknown author",
+    "fact": "Known for catechetical lectures.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1068.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1069",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Gregory of Nazianzus",
+      "St Gregory of Nazianzus",
+      "Saint Gregory of Nazianzus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sv_Gr_Bogoslov_Simonopetra_kr18v.jpg | Public domain | AnonymousUnknown author",
+    "fact": "One of the Cappadocian Fathers.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1069.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1070",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Ephrem the Syrian",
+      "St Ephrem the Syrian",
+      "Saint Ephrem the Syrian"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ephrem_the_Syrian_(mosaic_in_Nea_Moni).jpg | Public domain | AnonymousUnknown author",
+    "fact": "Known for Syriac hymns.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1070.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1071",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "John of Damascus",
+      "St John of Damascus",
+      "Saint John of Damascus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Athonite_Fresco_Icon_of_Saint_John_of_Damascus.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "Defended the veneration of icons.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1071.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1072",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Peter Chrysologus",
+      "St Peter Chrysologus",
+      "Saint Peter Chrysologus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Pedro_crisologo01.jpg | CC BY-SA 3.0 | Fcosampieri",
+    "fact": "Known for concise sermons.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1072.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1073",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Bernard of Clairvaux",
+      "St Bernard of Clairvaux",
+      "Saint Bernard of Clairvaux"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Bernhard_von_Clairvaux_(Initiale-B).jpg | Public domain | Unknown authorUnknown author",
+    "fact": "A Cistercian abbot.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1073.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1074",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Peter Canisius",
+      "St Peter Canisius",
+      "Saint Peter Canisius"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Petrus_Canisius_1600.jpg | Public domain | Dominicus Custos",
+    "fact": "A Jesuit known for catechisms.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1074.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1075",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Robert Bellarmine",
+      "St Robert Bellarmine",
+      "Saint Robert Bellarmine"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Robertus_Bellarminus,_onbekend,_schilderij,_Museum_Plantin-Moretus_(Antwerpen)_-_MPM_V_IV_110_(cropped).jpg | CC0 | \nUnknown authorUnknown author",
+    "fact": "A Jesuit cardinal and theologian.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1075.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1076",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Lawrence of Brindisi",
+      "St Lawrence of Brindisi",
+      "Saint Lawrence of Brindisi"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:San_Lorenzo_da_Brindisi.jpg | Public domain | ",
+    "fact": "A Capuchin preacher and Doctor of the Church.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1076.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1077",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Alphonsus Liguori",
+      "St Alphonsus Liguori",
+      "Saint Alphonsus Liguori"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:AlphonsusLiguori.jpg | Public domain | N.N.",
+    "fact": "Founded the Redemptorists.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1077.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1078",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Louis de Montfort",
+      "St Louis de Montfort",
+      "Saint Louis de Montfort"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Louis_de_Montfort.jpg | Public domain | Auteur inconnu, mais l'image est très vieille et l'auteur est certainement mort depuis plus de 70 ans",
+    "fact": "Known for Marian devotion.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1078.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1079",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Camillus de Lellis",
+      "St Camillus de Lellis",
+      "Saint Camillus de Lellis"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Lellis2.jpg | Public domain | Unidentified painter",
+    "fact": "Founded a religious order caring for the sick.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1079.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1080",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Vincent de Paul",
+      "St Vincent de Paul",
+      "Saint Vincent de Paul"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Vincent_de_Paul.jpg | CC BY-SA 3.0 | Oxxo (photo)",
+    "fact": "Founded the Congregation of the Mission.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1080.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1081",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Louise de Marillac",
+      "St Louise de Marillac",
+      "Saint Louise de Marillac"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Lima_Miraflores_Cathedral_Stained_Glass_Santa_Luisa.jpg | CC BY-SA 3.0 | AgainErick",
+    "fact": "Co-founded the Daughters of Charity.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1081.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1082",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Jane Frances de Chantal",
+      "St Jane Frances de Chantal",
+      "Saint Jane Frances de Chantal"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Joanna_de_Chantal.jpg | Public domain | After Philippe de Champaigne",
+    "fact": "Co-founded the Visitation order.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1082.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1083",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Angela Merici",
+      "St Angela Merici",
+      "Saint Angela Merici"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Angela_Merici.jpg | Public domain | Pietro Calzavacca (1855-1890)",
+    "fact": "Founded the Ursulines.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1083.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1084",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Rose of Lima",
+      "St Rose of Lima",
+      "Saint Rose of Lima"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:SANTA_ROSA_DE_LIMA.JPG | Public domain | Angelino Medoro",
+    "fact": "A Dominican tertiary from Peru.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1084.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1085",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Kateri Tekakwitha",
+      "St Kateri Tekakwitha",
+      "Saint Kateri Tekakwitha"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:CatherinaeTekakwithaVirginis1690.jpg | Public domain | Father Claude Chauchetière, S.J.",
+    "fact": "A Mohawk Catholic saint.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1085.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1086",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Joseph of Cupertino",
+      "St Joseph of Cupertino",
+      "Saint Joseph of Cupertino"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:San_Giuseppe_di_Copertino_18th_century_engraving.jpg | Public domain | Unknown authorUnknown author",
+    "fact": "Associated with reports of levitation.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1086.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1087",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Simeon Stylites",
+      "St Simeon Stylites",
+      "Saint Simeon Stylites"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Simeon_Stylites_icon_1465.jpg | Public domain | \nAnonymousUnknown author",
+    "fact": "Lived on a pillar as an ascetic.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1087.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1088",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Cuthbert",
+      "St Cuthbert",
+      "Saint Cuthbert"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Durham_St_Cuthbert.jpg | Public domain | ",
+    "fact": "A Northumbrian bishop and hermit.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1088.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1089",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Corbinian",
+      "St Corbinian",
+      "Saint Corbinian"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Corbinian-panel-teaching.jpg | Public domain | \nPhotograph taken by Mark Somoza",
+    "fact": "Associated with a bear in traditional iconography.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1089.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1090",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is depicted in this image?",
+    "answers": [
+      "Francis of Paola",
+      "St Francis of Paola",
+      "Saint Francis of Paola"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_de_Paula,_de_Bartolom%C3%A9_Esteban_Murillo_(Museo_del_Prado).jpg | Public domain | Bartolomé Esteban Murillo",
+    "fact": "Founded the Minims.",
+    "points": 1,
+    "images": [
+      "./saint-images/ct-1090.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1091",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Peter; Philip Neri; Albertus Magnus"
+    ],
+    "components": [
+      [
+        "Peter",
+        "Simon Peter",
+        "Saint Peter",
+        "St Peter",
+        "St Simon Peter",
+        "St Saint Peter",
+        "Saint Simon Peter",
+        "Saint Saint Peter"
+      ],
+      [
+        "Philip Neri",
+        "St Philip Neri",
+        "Saint Philip Neri"
+      ],
+      [
+        "Albertus Magnus",
+        "St Albertus Magnus",
+        "Saint Albertus Magnus"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Pope-peter_pprubens.jpg | Public domain | Peter Paul Rubens | https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Polo_(Venice)_-_Oratorio_del_Crocifisso_-_St._Philip_Neri_by_Giandomenico_Tiepolo.jpg | CC BY-SA 4.0 | Didier Descouens | https://commons.wikimedia.org/wiki/File:AlbertusMagnus.jpg | Public domain | Tommaso da Modena",
+    "fact": "Peter: Traditionally depicted with keys. Philip Neri: Founded the Oratory. Albertus Magnus: A Dominican scholar and teacher of Aquinas.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1001.jpg",
+      "./saint-images/ct-1032.jpg",
+      "./saint-images/ct-1063.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1092",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Joseph; Bernadette Soubirous; Bede"
+    ],
+    "components": [
+      [
+        "Joseph",
+        "Saint Joseph",
+        "St Joseph",
+        "St Saint Joseph",
+        "Saint Saint Joseph"
+      ],
+      [
+        "Bernadette Soubirous",
+        "St Bernadette Soubirous",
+        "Saint Bernadette Soubirous"
+      ],
+      [
+        "Bede",
+        "Venerable Bede",
+        "St Bede",
+        "St Venerable Bede",
+        "Saint Bede",
+        "Saint Venerable Bede"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_St_Joseph_with_the_Infant_Jesus_-_WGA19304.jpg | Public domain | Guido Reni | https://commons.wikimedia.org/wiki/File:Bernadette_Soubirous.jpg | Public domain | abbé P. Bernadou | https://commons.wikimedia.org/wiki/File:The_Venerable_Bede_translates_John_1902.jpg | Public domain | The original uploader was Timsj at English Wikipedia.",
+    "fact": "Joseph: Traditionally depicted with lilies or carpentry tools. Bernadette Soubirous: Reported apparitions at Lourdes. Bede: Wrote the Ecclesiastical History of the English People.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1004.jpg",
+      "./saint-images/ct-1035.jpg",
+      "./saint-images/ct-1066.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1093",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Patrick; Martin de Porres; Gregory of Nazianzus"
+    ],
+    "components": [
+      [
+        "Patrick",
+        "St Patrick",
+        "Saint Patrick"
+      ],
+      [
+        "Martin de Porres",
+        "St Martin de Porres",
+        "Saint Martin de Porres"
+      ],
+      [
+        "Gregory of Nazianzus",
+        "St Gregory of Nazianzus",
+        "Saint Gregory of Nazianzus"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Patrick_Catholic_Church_(Junction_City,_Ohio)_-_stained_glass,_Saint_Patrick_-_detail.jpg | CC BY-SA 4.0 | Nheyob | https://commons.wikimedia.org/wiki/File:San_Martin_de_Porres_huaycan.jpg | Public domain | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Sv_Gr_Bogoslov_Simonopetra_kr18v.jpg | Public domain | AnonymousUnknown author",
+    "fact": "Patrick: Associated with the evangelisation of Ireland. Martin de Porres: A Dominican lay brother often depicted with a broom. Gregory of Nazianzus: One of the Cappadocian Fathers.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1007.jpg",
+      "./saint-images/ct-1038.jpg",
+      "./saint-images/ct-1069.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1094",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Thérèse of Lisieux; Francis de Sales; Peter Chrysologus"
+    ],
+    "components": [
+      [
+        "Thérèse of Lisieux",
+        "St Thérèse of Lisieux",
+        "Saint Thérèse of Lisieux"
+      ],
+      [
+        "Francis de Sales",
+        "St Francis de Sales",
+        "Saint Francis de Sales"
+      ],
+      [
+        "Peter Chrysologus",
+        "St Peter Chrysologus",
+        "Saint Peter Chrysologus"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Teresa-de-Lisieux.jpg | Public domain | Céline Martin | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales,_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_(bgw19_0375)_(cropped).jpg | Public domain | Benjamin Gavaudo | https://commons.wikimedia.org/wiki/File:Pedro_crisologo01.jpg | CC BY-SA 3.0 | Fcosampieri",
+    "fact": "Thérèse of Lisieux: Known for the Little Way. Francis de Sales: Wrote Introduction to the Devout Life. Peter Chrysologus: Known for concise sermons.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1010.jpg",
+      "./saint-images/ct-1041.jpg",
+      "./saint-images/ct-1072.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1095",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "John Paul II; Thomas More; Robert Bellarmine"
+    ],
+    "components": [
+      [
+        "John Paul II",
+        "John Paul 2",
+        "St John Paul II",
+        "St John Paul 2",
+        "Saint John Paul II",
+        "Saint John Paul 2"
+      ],
+      [
+        "Thomas More",
+        "St Thomas More",
+        "Saint Thomas More"
+      ],
+      [
+        "Robert Bellarmine",
+        "St Robert Bellarmine",
+        "Saint Robert Bellarmine"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Pope_John_Paul_II_smile.jpg | CC BY 3.0 pl | \nUnknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg | Public domain | Hans Holbein the Younger | https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Robertus_Bellarminus,_onbekend,_schilderij,_Museum_Plantin-Moretus_(Antwerpen)_-_MPM_V_IV_110_(cropped).jpg | CC0 | \nUnknown authorUnknown author",
+    "fact": "John Paul II: Served as pope from 1978 to 2005. Thomas More: Served as Lord Chancellor of England. Robert Bellarmine: A Jesuit cardinal and theologian.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1013.jpg",
+      "./saint-images/ct-1044.jpg",
+      "./saint-images/ct-1075.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1096",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Mary MacKillop; Roch; Louis de Montfort"
+    ],
+    "components": [
+      [
+        "Mary MacKillop",
+        "St Mary MacKillop",
+        "Saint Mary MacKillop"
+      ],
+      [
+        "Roch",
+        "St Roch",
+        "Saint Roch"
+      ],
+      [
+        "Louis de Montfort",
+        "St Louis de Montfort",
+        "Saint Louis de Montfort"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Mary_mackillop.jpg | Public domain | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Heilige_Rochus_door_Christus_aangesteld_tot_patroon_van_de_pestlijders_-_Peter_Paul_Rubens_-_Sint-Martinuskerk_Aalst.jpg | Public domain | Peter Paul Rubens | https://commons.wikimedia.org/wiki/File:Louis_de_Montfort.jpg | Public domain | Auteur inconnu, mais l'image est très vieille et l'auteur est certainement mort depuis plus de 70 ans",
+    "fact": "Mary MacKillop: Co-founded the Sisters of Saint Joseph. Roch: Often depicted with a dog. Louis de Montfort: Known for Marian devotion.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1016.jpg",
+      "./saint-images/ct-1047.jpg",
+      "./saint-images/ct-1078.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1097",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Thomas Aquinas; Barbara; Louise de Marillac"
+    ],
+    "components": [
+      [
+        "Thomas Aquinas",
+        "St Thomas Aquinas",
+        "Saint Thomas Aquinas"
+      ],
+      [
+        "Barbara",
+        "St Barbara",
+        "Saint Barbara"
+      ],
+      [
+        "Louise de Marillac",
+        "St Louise de Marillac",
+        "Saint Louise de Marillac"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg | Public domain | Carlo Crivelli | https://commons.wikimedia.org/wiki/File:Heilige_Barbara_van_Nicomedi%C3%AB,_Jan_van_Eyck,_1437,_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen,_410.jpg | CC0 | Jan van Eyck | https://commons.wikimedia.org/wiki/File:Lima_Miraflores_Cathedral_Stained_Glass_Santa_Luisa.jpg | CC BY-SA 3.0 | AgainErick",
+    "fact": "Thomas Aquinas: Wrote the Summa Theologiae. Barbara: Traditionally depicted with a tower. Louise de Marillac: Co-founded the Daughters of Charity.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1019.jpg",
+      "./saint-images/ct-1050.jpg",
+      "./saint-images/ct-1081.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1098",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Clare of Assisi; Ambrose; Rose of Lima"
+    ],
+    "components": [
+      [
+        "Clare of Assisi",
+        "St Clare of Assisi",
+        "Saint Clare of Assisi"
+      ],
+      [
+        "Ambrose",
+        "St Ambrose",
+        "Saint Ambrose"
+      ],
+      [
+        "Rose of Lima",
+        "St Rose of Lima",
+        "Saint Rose of Lima"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Simone_Martini_047.jpg | Public domain | Simone Martini | https://commons.wikimedia.org/wiki/File:AmbroseOfMilan.jpg | Public domain |  | https://commons.wikimedia.org/wiki/File:SANTA_ROSA_DE_LIMA.JPG | Public domain | Angelino Medoro",
+    "fact": "Clare of Assisi: Founded the Poor Clares. Ambrose: Bishop of Milan and Doctor of the Church. Rose of Lima: A Dominican tertiary from Peru.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1022.jpg",
+      "./saint-images/ct-1053.jpg",
+      "./saint-images/ct-1084.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1099",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Stephen; Athanasius of Alexandria; Simeon Stylites"
+    ],
+    "components": [
+      [
+        "Stephen",
+        "St Stephen",
+        "Saint Stephen"
+      ],
+      [
+        "Athanasius of Alexandria",
+        "St Athanasius of Alexandria",
+        "Saint Athanasius of Alexandria"
+      ],
+      [
+        "Simeon Stylites",
+        "St Simeon Stylites",
+        "Saint Simeon Stylites"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Stephen_(Carlo_Crivelli).jpg | Public domain | Carlo Crivelli | https://commons.wikimedia.org/wiki/File:Ikone_Athanasius_von_Alexandria.jpg | Public domain |  | https://commons.wikimedia.org/wiki/File:Simeon_Stylites_icon_1465.jpg | Public domain | \nAnonymousUnknown author",
+    "fact": "Stephen: Traditionally recognised as the first Christian martyr. Athanasius of Alexandria: Defended Nicene theology. Simeon Stylites: Lived on a pillar as an ascetic.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1025.jpg",
+      "./saint-images/ct-1056.jpg",
+      "./saint-images/ct-1087.jpg"
+    ],
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1100",
+    "category": "Guess the Saint",
+    "difficulty": "hard",
+    "type": "brainbuster",
+    "question": "Identify the three saints pictured, in order.",
+    "answers": [
+      "Cecilia; Irenaeus; Francis of Paola"
+    ],
+    "components": [
+      [
+        "Cecilia",
+        "St Cecilia",
+        "Saint Cecilia"
+      ],
+      [
+        "Irenaeus",
+        "St Irenaeus",
+        "Saint Irenaeus"
+      ],
+      [
+        "Francis of Paola",
+        "St Francis of Paola",
+        "Saint Francis of Paola"
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Vouet,_Simon_-_Saint_Cecilia_-_c._1626.jpg | Public domain | Simon Vouet | https://commons.wikimedia.org/wiki/File:Saint_Irenaeus.jpg | Public domain | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:San_Francisco_de_Paula,_de_Bartolom%C3%A9_Esteban_Murillo_(Museo_del_Prado).jpg | Public domain | Bartolomé Esteban Murillo",
+    "fact": "Cecilia: Patron of musicians. Irenaeus: Wrote Against Heresies. Francis of Paola: Founded the Minims.",
+    "points": 3,
+    "images": [
+      "./saint-images/ct-1028.jpg",
+      "./saint-images/ct-1059.jpg",
+      "./saint-images/ct-1090.jpg"
+    ],
+    "verification": "reference_pending"
   }
 ]
