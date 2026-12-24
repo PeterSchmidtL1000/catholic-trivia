@@ -19028,5 +19028,2157 @@
       "./saint-images/ct-1090.jpg"
     ],
     "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1229",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who asks how she can conceive a child since she is a virgin?",
+    "answers": [
+      "Mary",
+      "St Mary",
+      "Saint Mary",
+      "Our Lady",
+      "Virgin Mary",
+      "Blessed Virgin Mary"
+    ],
+    "source": "Luke 1:34, NIV",
+    "fact": "This reference is associated with Mary. Luke 1:34, NIV.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1230",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who declares that God has looked upon the humble state of his servant?",
+    "answers": [
+      "Mary",
+      "St Mary",
+      "Saint Mary",
+      "Our Lady",
+      "Virgin Mary",
+      "Blessed Virgin Mary"
+    ],
+    "source": "Luke 1:48, NIV",
+    "fact": "This reference is associated with Mary. Luke 1:48, NIV.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1231",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who says that the Mighty One has done great things for her?",
+    "answers": [
+      "Mary",
+      "St Mary",
+      "Saint Mary",
+      "Our Lady",
+      "Virgin Mary",
+      "Blessed Virgin Mary"
+    ],
+    "source": "Luke 1:49, NIV",
+    "fact": "This reference is associated with Mary. Luke 1:49, NIV.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1232",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who tells Jesus that his father and she have been anxiously searching for him?",
+    "answers": [
+      "Mary",
+      "St Mary",
+      "Saint Mary",
+      "Our Lady",
+      "Virgin Mary",
+      "Blessed Virgin Mary"
+    ],
+    "source": "Luke 2:48, NIV",
+    "fact": "This reference is associated with Mary. Luke 2:48, NIV.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1233",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who tells Jesus that the wedding guests have no more wine?",
+    "answers": [
+      "Mary",
+      "St Mary",
+      "Saint Mary",
+      "Our Lady",
+      "Virgin Mary",
+      "Blessed Virgin Mary"
+    ],
+    "source": "John 2:3, NIV",
+    "fact": "This reference is associated with Mary. John 2:3, NIV.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1234",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who praises God for filling the hungry with good things?",
+    "answers": [
+      "Mary",
+      "St Mary",
+      "Saint Mary",
+      "Our Lady",
+      "Virgin Mary",
+      "Blessed Virgin Mary"
+    ],
+    "source": "Luke 1:53, NIV",
+    "fact": "This reference is associated with Mary. Luke 1:53, NIV.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1235",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which relative calls Mary blessed among women?",
+    "answers": [
+      "Elizabeth"
+    ],
+    "source": "Luke 1:42",
+    "fact": "Elizabeth is the answer in the context of Mary's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1236",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prophet tells Mary a sword will pierce her soul?",
+    "answers": [
+      "Simeon"
+    ],
+    "source": "Luke 2:35",
+    "fact": "Simeon is the answer in the context of Mary's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1237",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Marian title was affirmed at Ephesus in 431?",
+    "answers": [
+      "Theotokos"
+    ],
+    "source": "Council of Ephesus",
+    "fact": "Theotokos is the answer in the context of Mary's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1238",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope defined the Assumption in 1950?",
+    "answers": [
+      "Pius XII"
+    ],
+    "source": "Munificentissimus Deus",
+    "fact": "Pius XII is the answer in the context of Mary's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1239",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Who is addressed as the guardian of virgins and pillar of families in a traditional litany?",
+    "answers": [
+      "Joseph",
+      "St Joseph",
+      "Saint Joseph",
+      "St Joseph the Worker"
+    ],
+    "source": "Litany of St Joseph",
+    "fact": "This reference is associated with Joseph. Litany of St Joseph.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1240",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who is invoked as the comfort of the afflicted and hope of the sick in a traditional litany?",
+    "answers": [
+      "Joseph",
+      "St Joseph",
+      "Saint Joseph",
+      "St Joseph the Worker"
+    ],
+    "source": "Litany of St Joseph",
+    "fact": "This reference is associated with Joseph. Litany of St Joseph.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1241",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who is addressed as the diligent protector of Christ in a traditional litany?",
+    "answers": [
+      "Joseph",
+      "St Joseph",
+      "Saint Joseph",
+      "St Joseph the Worker"
+    ],
+    "source": "Litany of St Joseph",
+    "fact": "This reference is associated with Joseph. Litany of St Joseph.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1242",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who is called the glory of domestic life in a traditional litany?",
+    "answers": [
+      "Joseph",
+      "St Joseph",
+      "Saint Joseph",
+      "St Joseph the Worker"
+    ],
+    "source": "Litany of St Joseph",
+    "fact": "This reference is associated with Joseph. Litany of St Joseph.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1243",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Who is addressed as the patron of the dying in a traditional litany?",
+    "answers": [
+      "Joseph",
+      "St Joseph",
+      "Saint Joseph",
+      "St Joseph the Worker"
+    ],
+    "source": "Litany of St Joseph",
+    "fact": "This reference is associated with Joseph. Litany of St Joseph.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1244",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Who is invoked as the protector of the Holy Church in a traditional litany?",
+    "answers": [
+      "Joseph",
+      "St Joseph",
+      "Saint Joseph",
+      "St Joseph the Worker"
+    ],
+    "source": "Litany of St Joseph",
+    "fact": "This reference is associated with Joseph. Litany of St Joseph.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1245",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which evangelist records Joseph's dream about taking Mary as his wife?",
+    "answers": [
+      "Matthew"
+    ],
+    "source": "Matthew 1:20",
+    "fact": "Matthew is the answer in the context of Joseph's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1246",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which town does Joseph travel to for the census?",
+    "answers": [
+      "Bethlehem"
+    ],
+    "source": "Luke 2:4",
+    "fact": "Bethlehem is the answer in the context of Joseph's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1247",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which prophet's words about calling a son out of Egypt are applied to the Holy Family?",
+    "answers": [
+      "Hosea"
+    ],
+    "source": "Matthew 2:15; Hosea 11:1",
+    "fact": "Hosea is the answer in the context of Joseph's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1248",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope proclaimed Joseph patron of the universal Church in 1870?",
+    "answers": [
+      "Pius IX"
+    ],
+    "source": "Quemadmodum Deus",
+    "fact": "Pius IX is the answer in the context of Joseph's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1249",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint describes finding her vocation in being love within the heart of the Church?",
+    "answers": [
+      "Thérèse of Lisieux",
+      "St Thérèse of Lisieux",
+      "Saint Thérèse of Lisieux"
+    ],
+    "source": "Story of a Soul, Manuscript B",
+    "fact": "This reference is associated with Thérèse of Lisieux. Story of a Soul, Manuscript B.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1250",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint compares herself to a little bird looking toward the divine sun?",
+    "answers": [
+      "Thérèse of Lisieux",
+      "St Thérèse of Lisieux",
+      "Saint Thérèse of Lisieux"
+    ],
+    "source": "Story of a Soul, Manuscript B",
+    "fact": "This reference is associated with Thérèse of Lisieux. Story of a Soul, Manuscript B.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1251",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint describes the arms of Jesus as the lift that will raise her to heaven?",
+    "answers": [
+      "Thérèse of Lisieux",
+      "St Thérèse of Lisieux",
+      "Saint Thérèse of Lisieux"
+    ],
+    "source": "Story of a Soul, Manuscript C",
+    "fact": "This reference is associated with Thérèse of Lisieux. Story of a Soul, Manuscript C.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1252",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint explains her desire to spend heaven doing good on earth?",
+    "answers": [
+      "Thérèse of Lisieux",
+      "St Thérèse of Lisieux",
+      "Saint Thérèse of Lisieux"
+    ],
+    "source": "Last Conversations, July 1897",
+    "fact": "This reference is associated with Thérèse of Lisieux. Last Conversations, July 1897.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1253",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint describes prayer as a movement of the heart toward heaven?",
+    "answers": [
+      "Thérèse of Lisieux",
+      "St Thérèse of Lisieux",
+      "Saint Thérèse of Lisieux"
+    ],
+    "source": "Story of a Soul, Manuscript C",
+    "fact": "This reference is associated with Thérèse of Lisieux. Story of a Soul, Manuscript C.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1254",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint describes the small sacrifices of daily life as flowers offered to Jesus?",
+    "answers": [
+      "Thérèse of Lisieux",
+      "St Thérèse of Lisieux",
+      "Saint Thérèse of Lisieux"
+    ],
+    "source": "Story of a Soul, Manuscript B",
+    "fact": "This reference is associated with Thérèse of Lisieux. Story of a Soul, Manuscript B.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1255",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was the name of Thérèse's eldest sister who became Mother Agnes?",
+    "answers": [
+      "Pauline"
+    ],
+    "source": "Story of a Soul",
+    "fact": "Pauline is the answer in the context of Thérèse of Lisieux's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1256",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope did Thérèse petition for permission to enter Carmel?",
+    "answers": [
+      "Leo XIII"
+    ],
+    "source": "Story of a Soul, Manuscript A",
+    "fact": "Leo XIII is the answer in the context of Thérèse of Lisieux's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1257",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What was Thérèse's surname at birth?",
+    "answers": [
+      "Martin"
+    ],
+    "source": "Lisieux Carmel biography",
+    "fact": "Martin is the answer in the context of Thérèse of Lisieux's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1258",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope declared Thérèse a Doctor of the Church?",
+    "answers": [
+      "John Paul II"
+    ],
+    "source": "Divini Amoris Scientia",
+    "fact": "John Paul II is the answer in the context of Thérèse of Lisieux's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1259",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint answered her judges that if she was not in God's grace she hoped God would put her there?",
+    "answers": [
+      "Joan of Arc",
+      "St Joan of Arc",
+      "Saint Joan of Arc"
+    ],
+    "source": "Trial of Condemnation, 24 February 1431",
+    "fact": "This reference is associated with Joan of Arc. Trial of Condemnation, 24 February 1431.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1260",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint said that she knew neither A nor B when questioned about her education?",
+    "answers": [
+      "Joan of Arc",
+      "St Joan of Arc",
+      "Saint Joan of Arc"
+    ],
+    "source": "Trial of Condemnation, 1431",
+    "fact": "This reference is associated with Joan of Arc. Trial of Condemnation, 1431.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1261",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint told her judges she had first heard a voice at about thirteen years of age?",
+    "answers": [
+      "Joan of Arc",
+      "St Joan of Arc",
+      "Saint Joan of Arc"
+    ],
+    "source": "Trial of Condemnation, 22 February 1431",
+    "fact": "This reference is associated with Joan of Arc. Trial of Condemnation, 22 February 1431.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1262",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint said her banner was dearer to her than her sword?",
+    "answers": [
+      "Joan of Arc",
+      "St Joan of Arc",
+      "Saint Joan of Arc"
+    ],
+    "source": "Trial of Condemnation, 1431",
+    "fact": "This reference is associated with Joan of Arc. Trial of Condemnation, 1431.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1263",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint insisted that the English should depart for their own country in a letter of 1429?",
+    "answers": [
+      "Joan of Arc",
+      "St Joan of Arc",
+      "Saint Joan of Arc"
+    ],
+    "source": "Letter to the English, 22 March 1429",
+    "fact": "This reference is associated with Joan of Arc. Letter to the English, 22 March 1429.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1264",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint testified that her voices instructed her to go to France to aid its king?",
+    "answers": [
+      "Joan of Arc",
+      "St Joan of Arc",
+      "Saint Joan of Arc"
+    ],
+    "source": "Trial of Condemnation, 1431",
+    "fact": "This reference is associated with Joan of Arc. Trial of Condemnation, 1431.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1265",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which bishop presided over Joan's condemnation trial?",
+    "answers": [
+      "Pierre Cauchon"
+    ],
+    "source": "Trial of Condemnation",
+    "fact": "Pierre Cauchon is the answer in the context of Joan of Arc's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1266",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which French king was crowned at Reims with Joan present?",
+    "answers": [
+      "Charles VII"
+    ],
+    "source": "Reims coronation, 1429",
+    "fact": "Charles VII is the answer in the context of Joan of Arc's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1267",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "At which town was Joan captured in 1430?",
+    "answers": [
+      "Compiègne"
+    ],
+    "source": "Historical biography",
+    "fact": "Compiègne is the answer in the context of Joan of Arc's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1268",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope canonised Joan in 1920?",
+    "answers": [
+      "Benedict XV"
+    ],
+    "source": "Canonisation, 1920",
+    "fact": "Benedict XV is the answer in the context of Joan of Arc's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1269",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with the advice to pray, hope and not worry?",
+    "answers": [
+      "Padre Pio",
+      "St Padre Pio",
+      "Saint Padre Pio"
+    ],
+    "source": "Traditional attribution to Padre Pio",
+    "fact": "This reference is associated with Padre Pio. Traditional attribution to Padre Pio.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1270",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's correspondence with his spiritual directors is collected under the title Epistolario?",
+    "answers": [
+      "Padre Pio",
+      "St Padre Pio",
+      "Saint Padre Pio"
+    ],
+    "source": "Epistolario",
+    "fact": "This reference is associated with Padre Pio. Epistolario.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1271",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint described his experience of the wounds of Christ in a letter to Padre Benedetto in October 1918?",
+    "answers": [
+      "Padre Pio",
+      "St Padre Pio",
+      "Saint Padre Pio"
+    ],
+    "source": "Letter to Padre Benedetto, 22 October 1918",
+    "fact": "This reference is associated with Padre Pio. Letter to Padre Benedetto, 22 October 1918.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1272",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint wrote to Padre Agostino about his spiritual trials while living in Pietrelcina?",
+    "answers": [
+      "Padre Pio",
+      "St Padre Pio",
+      "Saint Padre Pio"
+    ],
+    "source": "Epistolario I",
+    "fact": "This reference is associated with Padre Pio. Epistolario I.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1273",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's letters to Raffaelina Cerase offer guidance on spiritual life?",
+    "answers": [
+      "Padre Pio",
+      "St Padre Pio",
+      "Saint Padre Pio"
+    ],
+    "source": "Epistolario II",
+    "fact": "This reference is associated with Padre Pio. Epistolario II.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1274",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote to Pope Paul VI in September 1968 expressing his loyalty and prayerful support?",
+    "answers": [
+      "Padre Pio",
+      "St Padre Pio",
+      "Saint Padre Pio"
+    ],
+    "source": "Letter to Paul VI, 12 September 1968",
+    "fact": "This reference is associated with Padre Pio. Letter to Paul VI, 12 September 1968.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1275",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was Padre Pio's birth surname?",
+    "answers": [
+      "Forgione"
+    ],
+    "source": "Vatican biography",
+    "fact": "Forgione is the answer in the context of Padre Pio's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1276",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the name of the hospital he founded?",
+    "answers": [
+      "Casa Sollievo della Sofferenza"
+    ],
+    "source": "Hospital history",
+    "fact": "Casa Sollievo della Sofferenza is the answer in the context of Padre Pio's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1277",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Franciscan branch did he join?",
+    "answers": [
+      "Capuchins"
+    ],
+    "source": "Vatican biography",
+    "fact": "Capuchins is the answer in the context of Padre Pio's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1278",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope canonised him in 2002?",
+    "answers": [
+      "John Paul II"
+    ],
+    "source": "Canonisation homily",
+    "fact": "John Paul II is the answer in the context of Padre Pio's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1279",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which visionary is addressed affectionately as the youngest of Mary's children in the Nican Mopohua?",
+    "answers": [
+      "Juan Diego",
+      "St Juan Diego",
+      "Saint Juan Diego"
+    ],
+    "source": "Nican Mopohua",
+    "fact": "This reference is associated with Juan Diego. Nican Mopohua.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1280",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which visionary asks Mary to send a more important messenger because of his lowly status?",
+    "answers": [
+      "Juan Diego",
+      "St Juan Diego",
+      "Saint Juan Diego"
+    ],
+    "source": "Nican Mopohua",
+    "fact": "This reference is associated with Juan Diego. Nican Mopohua.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1281",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which visionary reports Mary's request for a sacred house on Tepeyac?",
+    "answers": [
+      "Juan Diego",
+      "St Juan Diego",
+      "Saint Juan Diego"
+    ],
+    "source": "Nican Mopohua",
+    "fact": "This reference is associated with Juan Diego. Nican Mopohua.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1282",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which visionary hears Mary's reassurance that he is under her protection?",
+    "answers": [
+      "Juan Diego",
+      "St Juan Diego",
+      "Saint Juan Diego"
+    ],
+    "source": "Nican Mopohua",
+    "fact": "This reference is associated with Juan Diego. Nican Mopohua.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1283",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which visionary tells Mary of his uncle's serious illness?",
+    "answers": [
+      "Juan Diego",
+      "St Juan Diego",
+      "Saint Juan Diego"
+    ],
+    "source": "Nican Mopohua",
+    "fact": "This reference is associated with Juan Diego. Nican Mopohua.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1284",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which visionary is instructed to gather flowers on a hill in December?",
+    "answers": [
+      "Juan Diego",
+      "St Juan Diego",
+      "Saint Juan Diego"
+    ],
+    "source": "Nican Mopohua",
+    "fact": "This reference is associated with Juan Diego. Nican Mopohua.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1285",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was the name of Juan Diego's uncle?",
+    "answers": [
+      "Juan Bernardino"
+    ],
+    "source": "Nican Mopohua",
+    "fact": "Juan Bernardino is the answer in the context of Juan Diego's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1286",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which bishop received Juan Diego's tilma?",
+    "answers": [
+      "Juan de Zumárraga"
+    ],
+    "source": "Guadalupe tradition",
+    "fact": "Juan de Zumárraga is the answer in the context of Juan Diego's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1287",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "In which Indigenous language was the Nican Mopohua written?",
+    "answers": [
+      "Nahuatl"
+    ],
+    "source": "Nican Mopohua",
+    "fact": "Nahuatl is the answer in the context of Juan Diego's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1288",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope canonised Juan Diego in Mexico in 2002?",
+    "answers": [
+      "John Paul II"
+    ],
+    "source": "Canonisation homily",
+    "fact": "John Paul II is the answer in the context of Juan Diego's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1289",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which young saint described the Eucharist as his highway to heaven?",
+    "answers": [
+      "Carlo Acutis",
+      "St Carlo Acutis",
+      "Saint Carlo Acutis"
+    ],
+    "source": "Carlo Acutis, documented saying in beatification materials",
+    "fact": "This reference is associated with Carlo Acutis. Carlo Acutis, documented saying in beatification materials.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1290",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which young saint is associated with the saying that people are born originals but many die as photocopies?",
+    "answers": [
+      "Carlo Acutis",
+      "St Carlo Acutis",
+      "Saint Carlo Acutis"
+    ],
+    "source": "Carlo Acutis, biographical attribution",
+    "fact": "This reference is associated with Carlo Acutis. Carlo Acutis, biographical attribution.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1291",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which young saint described sadness as looking at oneself and happiness as looking toward God?",
+    "answers": [
+      "Carlo Acutis",
+      "St Carlo Acutis",
+      "Saint Carlo Acutis"
+    ],
+    "source": "Carlo Acutis, biographical attribution",
+    "fact": "This reference is associated with Carlo Acutis. Carlo Acutis, biographical attribution.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1292",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which young saint described closeness to Jesus as his programme of life?",
+    "answers": [
+      "Carlo Acutis",
+      "St Carlo Acutis",
+      "Saint Carlo Acutis"
+    ],
+    "source": "Carlo Acutis, biographical attribution",
+    "fact": "This reference is associated with Carlo Acutis. Carlo Acutis, biographical attribution.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1293",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which young saint is associated with the observation that conversion involves lifting one's gaze from oneself to God?",
+    "answers": [
+      "Carlo Acutis",
+      "St Carlo Acutis",
+      "Saint Carlo Acutis"
+    ],
+    "source": "Carlo Acutis, biographical attribution",
+    "fact": "This reference is associated with Carlo Acutis. Carlo Acutis, biographical attribution.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1294",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which young saint expressed his wish not to waste his life on things displeasing to God?",
+    "answers": [
+      "Carlo Acutis",
+      "St Carlo Acutis",
+      "Saint Carlo Acutis"
+    ],
+    "source": "Carlo Acutis, biographical attribution",
+    "fact": "This reference is associated with Carlo Acutis. Carlo Acutis, biographical attribution.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1295",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "In which city was Carlo born?",
+    "answers": [
+      "London"
+    ],
+    "source": "Vatican biography",
+    "fact": "London is the answer in the context of Carlo Acutis's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1296",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "In which Italian city is Carlo buried?",
+    "answers": [
+      "Assisi"
+    ],
+    "source": "Sanctuary of the Spoliation",
+    "fact": "Assisi is the answer in the context of Carlo Acutis's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1297",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What illness caused Carlo's death?",
+    "answers": [
+      "Leukaemia"
+    ],
+    "source": "Vatican biography",
+    "fact": "Leukaemia is the answer in the context of Carlo Acutis's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1298",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which type of miracles did Carlo catalogue online?",
+    "answers": [
+      "Eucharistic miracles"
+    ],
+    "source": "Carlo Acutis exhibition",
+    "fact": "Eucharistic miracles is the answer in the context of Carlo Acutis's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1299",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint is traditionally associated with the maxim that hatred is destructive and love alone creates?",
+    "answers": [
+      "Maximilian Kolbe",
+      "St Maximilian Kolbe",
+      "Saint Maximilian Kolbe"
+    ],
+    "source": "Maximilian Kolbe, biographical attribution",
+    "fact": "This reference is associated with Maximilian Kolbe. Maximilian Kolbe, biographical attribution.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1300",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint founded a movement whose consecration prayer offers oneself entirely to the Immaculata?",
+    "answers": [
+      "Maximilian Kolbe",
+      "St Maximilian Kolbe",
+      "Saint Maximilian Kolbe"
+    ],
+    "source": "Militia Immaculatae consecration prayer",
+    "fact": "This reference is associated with Maximilian Kolbe. Militia Immaculatae consecration prayer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1301",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote an unfinished reflection on the identity of the Immaculate Conception on the day of his arrest?",
+    "answers": [
+      "Maximilian Kolbe",
+      "St Maximilian Kolbe",
+      "Saint Maximilian Kolbe"
+    ],
+    "source": "Writing of 17 February 1941",
+    "fact": "This reference is associated with Maximilian Kolbe. Writing of 17 February 1941.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1302",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint established a publication called the Knight of the Immaculata?",
+    "answers": [
+      "Maximilian Kolbe",
+      "St Maximilian Kolbe",
+      "Saint Maximilian Kolbe"
+    ],
+    "source": "Rycerz Niepokalanej",
+    "fact": "This reference is associated with Maximilian Kolbe. Rycerz Niepokalanej.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1303",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint established a Japanese publication devoted to the Immaculata?",
+    "answers": [
+      "Maximilian Kolbe",
+      "St Maximilian Kolbe",
+      "Saint Maximilian Kolbe"
+    ],
+    "source": "Seibo no Kishi",
+    "fact": "This reference is associated with Maximilian Kolbe. Seibo no Kishi.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1304",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint identified himself as a Catholic priest when volunteering to take another prisoner's place?",
+    "answers": [
+      "Maximilian Kolbe",
+      "St Maximilian Kolbe",
+      "Saint Maximilian Kolbe"
+    ],
+    "source": "Auschwitz survivor testimony",
+    "fact": "This reference is associated with Maximilian Kolbe. Auschwitz survivor testimony.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1305",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was Kolbe's baptismal first name?",
+    "answers": [
+      "Raymond"
+    ],
+    "source": "Vatican biography",
+    "fact": "Raymond is the answer in the context of Maximilian Kolbe's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1306",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which prisoner did Kolbe volunteer to replace?",
+    "answers": [
+      "Franciszek Gajowniczek"
+    ],
+    "source": "Auschwitz testimony",
+    "fact": "Franciszek Gajowniczek is the answer in the context of Maximilian Kolbe's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1307",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Japanese city housed Kolbe's mission?",
+    "answers": [
+      "Nagasaki"
+    ],
+    "source": "Franciscan mission history",
+    "fact": "Nagasaki is the answer in the context of Maximilian Kolbe's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1308",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the Polish name of Kolbe's monastery city?",
+    "answers": [
+      "Niepokalanów"
+    ],
+    "source": "Franciscan history",
+    "fact": "Niepokalanów is the answer in the context of Maximilian Kolbe's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1309",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint describes a cosmic vision in her work Liber Divinorum Operum?",
+    "answers": [
+      "Hildegard of Bingen",
+      "St Hildegard of Bingen",
+      "Saint Hildegard of Bingen"
+    ],
+    "source": "Liber Divinorum Operum",
+    "fact": "This reference is associated with Hildegard of Bingen. Liber Divinorum Operum.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1310",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote a musical drama about the struggle between virtues and the devil?",
+    "answers": [
+      "Hildegard of Bingen",
+      "St Hildegard of Bingen",
+      "Saint Hildegard of Bingen"
+    ],
+    "source": "Ordo Virtutum",
+    "fact": "This reference is associated with Hildegard of Bingen. Ordo Virtutum.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1311",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint addressed letters of admonition to Emperor Frederick Barbarossa?",
+    "answers": [
+      "Hildegard of Bingen",
+      "St Hildegard of Bingen",
+      "Saint Hildegard of Bingen"
+    ],
+    "source": "Hildegard, Letters",
+    "fact": "This reference is associated with Hildegard of Bingen. Hildegard, Letters.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1312",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint wrote a work whose title translates as Know the Ways?",
+    "answers": [
+      "Hildegard of Bingen",
+      "St Hildegard of Bingen",
+      "Saint Hildegard of Bingen"
+    ],
+    "source": "Scivias",
+    "fact": "This reference is associated with Hildegard of Bingen. Scivias.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1313",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint compiled a collection of sacred songs called Symphonia armonie celestium revelationum?",
+    "answers": [
+      "Hildegard of Bingen",
+      "St Hildegard of Bingen",
+      "Saint Hildegard of Bingen"
+    ],
+    "source": "Symphonia",
+    "fact": "This reference is associated with Hildegard of Bingen. Symphonia.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1314",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint composed the antiphon O viridissima virga?",
+    "answers": [
+      "Hildegard of Bingen",
+      "St Hildegard of Bingen",
+      "Saint Hildegard of Bingen"
+    ],
+    "source": "Symphonia",
+    "fact": "This reference is associated with Hildegard of Bingen. Symphonia.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1315",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which pope proclaimed Hildegard a Doctor of the Church?",
+    "answers": [
+      "Benedict XVI"
+    ],
+    "source": "Apostolic letter, 2012",
+    "fact": "Benedict XVI is the answer in the context of Hildegard of Bingen's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1316",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What was the name of Hildegard's early mentor?",
+    "answers": [
+      "Jutta of Sponheim"
+    ],
+    "source": "Vita Sanctae Hildegardis",
+    "fact": "Jutta of Sponheim is the answer in the context of Hildegard of Bingen's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1317",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which monastery did Hildegard establish near Bingen?",
+    "answers": [
+      "Rupertsberg"
+    ],
+    "source": "Vita Sanctae Hildegardis",
+    "fact": "Rupertsberg is the answer in the context of Hildegard of Bingen's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1318",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What is the title of Hildegard's invented language?",
+    "answers": [
+      "Lingua Ignota"
+    ],
+    "source": "Hildegard manuscripts",
+    "fact": "Lingua Ignota is the answer in the context of Hildegard of Bingen's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1319",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint addresses his followers as lesser brothers in a rule approved in 1223?",
+    "answers": [
+      "Francis of Assisi",
+      "St Francis of Assisi",
+      "Saint Francis of Assisi"
+    ],
+    "source": "Later Rule",
+    "fact": "This reference is associated with Francis of Assisi. Later Rule.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1320",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint praises God through Sister Water in a vernacular canticle?",
+    "answers": [
+      "Francis of Assisi",
+      "St Francis of Assisi",
+      "Saint Francis of Assisi"
+    ],
+    "source": "Canticle of the Creatures",
+    "fact": "This reference is associated with Francis of Assisi. Canticle of the Creatures.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1321",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote that the Lord led him among lepers and changed bitterness into sweetness?",
+    "answers": [
+      "Francis of Assisi",
+      "St Francis of Assisi",
+      "Saint Francis of Assisi"
+    ],
+    "source": "Testament",
+    "fact": "This reference is associated with Francis of Assisi. Testament.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1322",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint instructs his brothers not to claim houses or places as their own?",
+    "answers": [
+      "Francis of Assisi",
+      "St Francis of Assisi",
+      "Saint Francis of Assisi"
+    ],
+    "source": "Later Rule, chapter 6",
+    "fact": "This reference is associated with Francis of Assisi. Later Rule, chapter 6.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1323",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint composed praises of God beginning with an address to the holy Lord as the only God?",
+    "answers": [
+      "Francis of Assisi",
+      "St Francis of Assisi",
+      "Saint Francis of Assisi"
+    ],
+    "source": "Praises of God",
+    "fact": "This reference is associated with Francis of Assisi. Praises of God.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1324",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote a blessing for Brother Leo drawing on the priestly blessing in Numbers?",
+    "answers": [
+      "Francis of Assisi",
+      "St Francis of Assisi",
+      "Saint Francis of Assisi"
+    ],
+    "source": "Blessing for Brother Leo",
+    "fact": "This reference is associated with Francis of Assisi. Blessing for Brother Leo.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1325",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "At which mountain did Francis receive the stigmata according to tradition?",
+    "answers": [
+      "La Verna"
+    ],
+    "source": "Bonaventure, Major Legend",
+    "fact": "La Verna is the answer in the context of Francis of Assisi's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1326",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which sultan did Francis meet in 1219?",
+    "answers": [
+      "Al-Kamil"
+    ],
+    "source": "Franciscan historical sources",
+    "fact": "Al-Kamil is the answer in the context of Francis of Assisi's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1327",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope approved Francis's final rule in 1223?",
+    "answers": [
+      "Honorius III"
+    ],
+    "source": "Solet annuere",
+    "fact": "Honorius III is the answer in the context of Francis of Assisi's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1328",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What was Francis's father's occupation?",
+    "answers": [
+      "Cloth merchant"
+    ],
+    "source": "Thomas of Celano, First Life",
+    "fact": "Cloth merchant is the answer in the context of Francis of Assisi's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1329",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint instructs that guests should be received as Christ?",
+    "answers": [
+      "Benedict of Nursia",
+      "St Benedict of Nursia",
+      "Saint Benedict of Nursia"
+    ],
+    "source": "Rule of Benedict, chapter 53",
+    "fact": "This reference is associated with Benedict of Nursia. Rule of Benedict, chapter 53.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1330",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint directs that nothing should take precedence over the Work of God?",
+    "answers": [
+      "Benedict of Nursia",
+      "St Benedict of Nursia",
+      "Saint Benedict of Nursia"
+    ],
+    "source": "Rule of Benedict, chapter 43",
+    "fact": "This reference is associated with Benedict of Nursia. Rule of Benedict, chapter 43.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1331",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint calls idleness the enemy of the soul?",
+    "answers": [
+      "Benedict of Nursia",
+      "St Benedict of Nursia",
+      "Saint Benedict of Nursia"
+    ],
+    "source": "Rule of Benedict, chapter 48",
+    "fact": "This reference is associated with Benedict of Nursia. Rule of Benedict, chapter 48.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1332",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint tells monks to treat monastery utensils as sacred vessels of the altar?",
+    "answers": [
+      "Benedict of Nursia",
+      "St Benedict of Nursia",
+      "Saint Benedict of Nursia"
+    ],
+    "source": "Rule of Benedict, chapter 31",
+    "fact": "This reference is associated with Benedict of Nursia. Rule of Benedict, chapter 31.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1333",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint describes twelve degrees of humility?",
+    "answers": [
+      "Benedict of Nursia",
+      "St Benedict of Nursia",
+      "Saint Benedict of Nursia"
+    ],
+    "source": "Rule of Benedict, chapter 7",
+    "fact": "This reference is associated with Benedict of Nursia. Rule of Benedict, chapter 7.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1334",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint calls his rule a school for the service of the Lord?",
+    "answers": [
+      "Benedict of Nursia",
+      "St Benedict of Nursia",
+      "Saint Benedict of Nursia"
+    ],
+    "source": "Rule of Benedict, Prologue",
+    "fact": "This reference is associated with Benedict of Nursia. Rule of Benedict, Prologue.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1335",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which pope wrote the principal early account of Benedict's life?",
+    "answers": [
+      "Gregory the Great"
+    ],
+    "source": "Dialogues, book II",
+    "fact": "Gregory the Great is the answer in the context of Benedict of Nursia's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1336",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which cave settlement is associated with Benedict's early hermit life?",
+    "answers": [
+      "Subiaco"
+    ],
+    "source": "Dialogues, book II",
+    "fact": "Subiaco is the answer in the context of Benedict of Nursia's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1337",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "What is the name of Benedict's sister?",
+    "answers": [
+      "Scholastica"
+    ],
+    "source": "Dialogues, book II",
+    "fact": "Scholastica is the answer in the context of Benedict of Nursia's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1338",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which office in Benedict's Rule manages the monastery's material goods?",
+    "answers": [
+      "Cellarer"
+    ],
+    "source": "Rule of Benedict, chapter 31",
+    "fact": "Cellarer is the answer in the context of Benedict of Nursia's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1339",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint describes the soul as a castle made of diamond or clear crystal?",
+    "answers": [
+      "Teresa of Ávila",
+      "St Teresa of Ávila",
+      "Saint Teresa of Ávila"
+    ],
+    "source": "Interior Castle, First Mansions",
+    "fact": "This reference is associated with Teresa of Ávila. Interior Castle, First Mansions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1340",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint describes mental prayer as an intimate sharing between friends?",
+    "answers": [
+      "Teresa of Ávila",
+      "St Teresa of Ávila",
+      "Saint Teresa of Ávila"
+    ],
+    "source": "Life, chapter 8",
+    "fact": "This reference is associated with Teresa of Ávila. Life, chapter 8.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1341",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint uses four ways of watering a garden to explain stages of prayer?",
+    "answers": [
+      "Teresa of Ávila",
+      "St Teresa of Ávila",
+      "Saint Teresa of Ávila"
+    ],
+    "source": "Life, chapters 11–18",
+    "fact": "This reference is associated with Teresa of Ávila. Life, chapters 11–18.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1342",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint compares spiritual transformation to a silkworm becoming a butterfly?",
+    "answers": [
+      "Teresa of Ávila",
+      "St Teresa of Ávila",
+      "Saint Teresa of Ávila"
+    ],
+    "source": "Interior Castle, Fifth Mansions",
+    "fact": "This reference is associated with Teresa of Ávila. Interior Castle, Fifth Mansions.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1343",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint wrote a work explaining the Our Father for her sisters?",
+    "answers": [
+      "Teresa of Ávila",
+      "St Teresa of Ávila",
+      "Saint Teresa of Ávila"
+    ],
+    "source": "Way of Perfection",
+    "fact": "This reference is associated with Teresa of Ávila. Way of Perfection.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1344",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote a book recounting the establishment of her reformed convents?",
+    "answers": [
+      "Teresa of Ávila",
+      "St Teresa of Ávila",
+      "Saint Teresa of Ávila"
+    ],
+    "source": "Book of Foundations",
+    "fact": "This reference is associated with Teresa of Ávila. Book of Foundations.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1345",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was the name of Teresa's first reformed convent in Ávila?",
+    "answers": [
+      "St Joseph's"
+    ],
+    "source": "Life, chapter 36",
+    "fact": "St Joseph's is the answer in the context of Teresa of Ávila's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1346",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Carmelite saint collaborated with Teresa in reforming the friars?",
+    "answers": [
+      "John of the Cross"
+    ],
+    "source": "Book of Foundations",
+    "fact": "John of the Cross is the answer in the context of Teresa of Ávila's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1347",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "In which town did Teresa die?",
+    "answers": [
+      "Alba de Tormes"
+    ],
+    "source": "Carmelite biography",
+    "fact": "Alba de Tormes is the answer in the context of Teresa of Ávila's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1348",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope proclaimed Teresa a Doctor of the Church in 1970?",
+    "answers": [
+      "Paul VI"
+    ],
+    "source": "Proclamation, 1970",
+    "fact": "Paul VI is the answer in the context of Teresa of Ávila's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1349",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which pope described the human person as the primary route the Church must travel?",
+    "answers": [
+      "John Paul II",
+      "St John Paul II",
+      "Saint John Paul II"
+    ],
+    "source": "Redemptor Hominis, 14",
+    "fact": "This reference is associated with John Paul II. Redemptor Hominis, 14.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1350",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope wrote an encyclical on the relationship between faith and reason?",
+    "answers": [
+      "John Paul II",
+      "St John Paul II",
+      "Saint John Paul II"
+    ],
+    "source": "Fides et Ratio",
+    "fact": "This reference is associated with John Paul II. Fides et Ratio.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1351",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope wrote an encyclical on the splendour of moral truth?",
+    "answers": [
+      "John Paul II",
+      "St John Paul II",
+      "Saint John Paul II"
+    ],
+    "source": "Veritatis Splendor",
+    "fact": "This reference is associated with John Paul II. Veritatis Splendor.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1352",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope wrote an apostolic letter on the dignity and vocation of women?",
+    "answers": [
+      "John Paul II",
+      "St John Paul II",
+      "Saint John Paul II"
+    ],
+    "source": "Mulieris Dignitatem",
+    "fact": "This reference is associated with John Paul II. Mulieris Dignitatem.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1353",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which pope wrote an encyclical on the value and inviolability of human life?",
+    "answers": [
+      "John Paul II",
+      "St John Paul II",
+      "Saint John Paul II"
+    ],
+    "source": "Evangelium Vitae",
+    "fact": "This reference is associated with John Paul II. Evangelium Vitae.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1354",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope wrote an apostolic letter proposing the mysteries of light for the Rosary?",
+    "answers": [
+      "John Paul II",
+      "St John Paul II",
+      "Saint John Paul II"
+    ],
+    "source": "Rosarium Virginis Mariae",
+    "fact": "This reference is associated with John Paul II. Rosarium Virginis Mariae.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1355",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "In which Polish town was John Paul II born?",
+    "answers": [
+      "Wadowice"
+    ],
+    "source": "Vatican biography",
+    "fact": "Wadowice is the answer in the context of John Paul II's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1356",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "What was his surname before becoming pope?",
+    "answers": [
+      "Wojtyła"
+    ],
+    "source": "Vatican biography",
+    "fact": "Wojtyła is the answer in the context of John Paul II's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1357",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which Polish city did he serve as archbishop before his election?",
+    "answers": [
+      "Kraków"
+    ],
+    "source": "Vatican biography",
+    "fact": "Kraków is the answer in the context of John Paul II's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1358",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope canonised him in 2014?",
+    "answers": [
+      "Francis"
+    ],
+    "source": "Canonisation homily",
+    "fact": "Francis is the answer in the context of John Paul II's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1359",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "Which saint's surviving sermons are organised around Sundays and feast days?",
+    "answers": [
+      "Anthony of Padua",
+      "St Anthony of Padua",
+      "Saint Anthony of Padua"
+    ],
+    "source": "Sermones Dominicales et Festivi",
+    "fact": "This reference is associated with Anthony of Padua. Sermones Dominicales et Festivi.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1360",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint wrote a collection of sermons known in Latin as Sermones Dominicales?",
+    "answers": [
+      "Anthony of Padua",
+      "St Anthony of Padua",
+      "Saint Anthony of Padua"
+    ],
+    "source": "Sermones Dominicales",
+    "fact": "This reference is associated with Anthony of Padua. Sermones Dominicales.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1361",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint received a letter from Francis permitting him to teach theology provided prayer was not extinguished?",
+    "answers": [
+      "Anthony of Padua",
+      "St Anthony of Padua",
+      "Saint Anthony of Padua"
+    ],
+    "source": "Francis of Assisi, Letter to Anthony",
+    "fact": "This reference is associated with Anthony of Padua. Francis of Assisi, Letter to Anthony.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1362",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint's preaching is associated with the traditional story of fish gathering to listen?",
+    "answers": [
+      "Anthony of Padua",
+      "St Anthony of Padua",
+      "Saint Anthony of Padua"
+    ],
+    "source": "Assidua tradition and later Franciscan legends",
+    "fact": "This reference is associated with Anthony of Padua. Assidua tradition and later Franciscan legends.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1363",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which saint is addressed in the medieval responsory beginning Si quaeris miracula?",
+    "answers": [
+      "Anthony of Padua",
+      "St Anthony of Padua",
+      "Saint Anthony of Padua"
+    ],
+    "source": "Responsory attributed to Julian of Speyer",
+    "fact": "This reference is associated with Anthony of Padua. Responsory attributed to Julian of Speyer.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1364",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which saint's sermons repeatedly interpret Scripture through moral and allegorical readings?",
+    "answers": [
+      "Anthony of Padua",
+      "St Anthony of Padua",
+      "Saint Anthony of Padua"
+    ],
+    "source": "Sermones Dominicales et Festivi",
+    "fact": "This reference is associated with Anthony of Padua. Sermones Dominicales et Festivi.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1365",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "type": "standard",
+    "question": "What was Anthony's baptismal first name?",
+    "answers": [
+      "Fernando"
+    ],
+    "source": "Franciscan biography",
+    "fact": "Fernando is the answer in the context of Anthony of Padua's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1366",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which Portuguese city was Anthony born in?",
+    "answers": [
+      "Lisbon"
+    ],
+    "source": "Franciscan biography",
+    "fact": "Lisbon is the answer in the context of Anthony of Padua's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1367",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "type": "standard",
+    "question": "Which religious order did Anthony belong to before joining the Franciscans?",
+    "answers": [
+      "Augustinian Canons"
+    ],
+    "source": "Assidua",
+    "fact": "Augustinian Canons is the answer in the context of Anthony of Padua's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
+  },
+  {
+    "id": "ct-1368",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "type": "standard",
+    "question": "Which pope declared Anthony a Doctor of the Church?",
+    "answers": [
+      "Pius XII"
+    ],
+    "source": "Exulta Lusitania, 1946",
+    "fact": "Pius XII is the answer in the context of Anthony of Padua's life or tradition.",
+    "points": 1,
+    "verification": "reference_pending"
   }
 ]
