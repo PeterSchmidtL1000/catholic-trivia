@@ -17,6 +17,8 @@ def clean(s):
 out=ROOT/'saint-images'
 out.mkdir(exist_ok=True)
 ready={}
+visual=json.loads((ROOT/'visual-questions.json').read_text())
+manifest['saints'].extend(visual)
 for s in manifest['saints']:
     try:
         p=api('en.wikipedia.org',{'action':'query','titles':s['title'],'redirects':1,'prop':'pageprops'})['query']['pages'][0]
@@ -36,7 +38,7 @@ for s in manifest['saints']:
             if ext not in ('.jpg','.jpeg','.png','.webp'): continue
             path=out/(s['id']+ext)
             path.write_bytes(get(url))
-            ready[s['id']]={'id':s['id'],'category':'Guess the Saint','difficulty':s['difficulty'],'type':'standard','question':'Which saint is depicted in this image?','answers':list(dict.fromkeys(s['answers']+['St '+x for x in s['answers']]+['Saint '+x for x in s['answers']])),'source':info['descriptionurl']+' | '+license+' | '+val('Artist'),'fact':s['fact'],'points':1,'images':['./saint-images/'+path.name],'verification':'reference_pending'}
+            ready[s['id']]={'id':s['id'],'category':s.get('category','Guess the Saint'),'difficulty':s['difficulty'],'type':'standard','question':s.get('question','Which saint is depicted in this image?'),'answers':list(dict.fromkeys(s['answers']+([] if 'category' in s else ['St '+x for x in s['answers']]+['Saint '+x for x in s['answers']]))),'source':info['descriptionurl']+' | '+license+' | '+val('Artist'),'fact':s['fact'],'points':1,'images':['./saint-images/'+path.name],'verification':'reference_pending'}
             break
         time.sleep(.5)
     except Exception as e: print(s['title'],str(e))
@@ -47,6 +49,6 @@ for b in manifest['brains']:
     questions.append({'id':b['id'],'category':'Guess the Saint','difficulty':'hard','type':'brainbuster','question':'Identify the three saints pictured, in order.','answers':['; '.join(q['answers'][0] for q in items)],'components':[q['answers'] for q in items],'source':' | '.join(q['source'] for q in items),'fact':' '.join(q['answers'][0]+': '+q['fact'] for q in items),'points':3,'images':[q['images'][0] for q in items],'verification':'reference_pending'})
 print('Resolved',len(questions),'of 100 questions')
 if len(questions)<85: raise SystemExit('Too few images resolved; no question bank update published.')
-bank=[q for q in bank if q['category']!='Guess the Saint']
+bank=[q for q in bank if q['id'] not in {x['id'] for x in questions}]
 if set(q['id'] for q in bank)&set(q['id'] for q in questions): raise SystemExit('Question ID collision')
 (ROOT/'questions.json').write_text(json.dumps(bank+questions,ensure_ascii=False,indent=2)+'\n')
