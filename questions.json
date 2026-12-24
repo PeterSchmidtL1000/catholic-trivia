@@ -149,9 +149,8 @@
   },
   {
     "category": "Marian Devotion",
-    "question": "What is the name of the prayer beginning Hail Mary, full of grace?",
+    "question": "What is the Latin name of the prayer beginning ‘Hail Mary, full of grace’?",
     "answers": [
-      "Hail Mary",
       "Ave Maria"
     ],
     "source": "CCC 2676",
@@ -1194,10 +1193,8 @@
   },
   {
     "category": "Prayers & Traditions",
-    "question": "What prayer begins Our Father, who art in heaven?",
+    "question": "What is the Latin name of the prayer Jesus taught his disciples, beginning ‘Our Father, who art in heaven’?",
     "answers": [
-      "Our Father",
-      "Lord's Prayer",
       "Pater Noster"
     ],
     "source": "Matthew 6:9–13",
@@ -2168,10 +2165,9 @@
   {
     "id": "ct-0142",
     "category": "Catechism",
-    "question": "What virtue enables us to love God above all things and our neighbour for God's sake?",
+    "question": "Which theological virtue is described in the Catechism as loving God above all things and our neighbour for God's sake?",
     "answers": [
-      "Charity",
-      "Love"
+      "Charity"
     ],
     "source": "CCC 1822",
     "fact": "Charity is a theological virtue.",
@@ -2298,7 +2294,7 @@
   {
     "id": "ct-0151",
     "category": "Liturgical Calendar",
-    "question": "Which solemnity honours Peter and Paul on 29 June?",
+    "question": "Which two apostles share a solemnity on 29 June?",
     "answers": [
       "Saints Peter and Paul",
       "Peter and Paul"
@@ -3136,7 +3132,7 @@
     "category": "Sacraments & Liturgy",
     "difficulty": "easy",
     "type": "standard",
-    "question": "Which sacrament is also called Penance or Reconciliation?",
+    "question": "Which sacrament involves confessing sins to a priest and receiving absolution?",
     "answers": [
       "Confession",
       "Sacrament of Penance",
@@ -3412,7 +3408,7 @@
     "category": "Medieval Saints",
     "difficulty": "medium",
     "type": "standard",
-    "question": "Which saint was a king of France and is known as Louis IX?",
+    "question": "Which canonised French king led the Seventh and Eighth Crusades?",
     "answers": [
       "Louis of France",
       "Louis IX",
@@ -3443,7 +3439,7 @@
     "category": "Modern Saints",
     "difficulty": "medium",
     "type": "standard",
-    "question": "Which saint founded the Salesians of Don Bosco?",
+    "question": "Which Italian priest founded a religious congregation dedicated to educating young people, named in honour of Francis de Sales?",
     "answers": [
       "John Bosco",
       "Don Bosco",
@@ -4458,7 +4454,7 @@
     "category": "Church History",
     "difficulty": "medium",
     "type": "standard",
-    "question": "In which city was the Council of Trent principally held?",
+    "question": "In which northern Italian city did the major Catholic reform council that opened in 1545 principally meet?",
     "answers": [
       "Trent",
       "Trento"
@@ -5953,7 +5949,7 @@
     "category": "Gospels",
     "difficulty": "easy",
     "type": "standard",
-    "question": "What animal is the subject of the parable of the lost sheep?",
+    "question": "In Jesus' parable, a shepherd leaves ninety-nine animals to search for one missing animal. What kind of animal is it?",
     "answers": [
       "Sheep"
     ],
@@ -5967,7 +5963,7 @@
     "category": "Gospels",
     "difficulty": "medium",
     "type": "standard",
-    "question": "Which disciple was a tax collector according to Matthew 9?",
+    "question": "Which of the Twelve Apostles was a tax collector before following Jesus?",
     "answers": [
       "Matthew"
     ],
@@ -8249,7 +8245,7 @@
     "category": "Modern Saints",
     "difficulty": "medium",
     "type": "standard",
-    "question": "Which saint founded the Congregation of the Sisters of Charity of Saint Jeanne Antide Thouret?",
+    "question": "Which French religious sister founded the Sisters of Charity at Besançon in 1799?",
     "answers": [
       "Jeanne Antide Thouret"
     ],
@@ -9019,9 +9015,9 @@
     "category": "Prayers & Traditions",
     "difficulty": "easy",
     "type": "standard",
-    "question": "What is the name of the short prayer Glory be to the Father?",
+    "question": "What is the Latin name of the short Trinitarian prayer beginning ‘Glory be to the Father’?",
     "answers": [
-      "Glory Be"
+      "Gloria Patri"
     ],
     "source": "Liturgy of the Hours",
     "fact": "It is a doxology praising the Trinity.",
@@ -10318,10 +10314,10 @@
     "category": "Catholic Quotes",
     "difficulty": "medium",
     "type": "standard",
-    "question": "Which biblical writer described everything as meaningless at the opening of Ecclesiastes?",
+    "question": "What title is given to the speaker who declares earthly pursuits meaningless in the opening of Ecclesiastes?",
     "answers": [
       "Qoheleth",
-      "Ecclesiastes",
+      "Koheleth",
       "Teacher",
       "Preacher"
     ],
@@ -10872,7 +10868,7 @@
     "category": "Advent & Christmas",
     "difficulty": "easy",
     "type": "standard",
-    "question": "What town is named in O Little Town of Bethlehem?",
+    "question": "Which town is described as having dark streets illuminated by an everlasting light in a carol by Phillips Brooks?",
     "answers": [
       "Bethlehem"
     ],
@@ -10886,7 +10882,7 @@
     "category": "Advent & Christmas",
     "difficulty": "easy",
     "type": "standard",
-    "question": "Which carol begins Silent night, holy night?",
+    "question": "Which Christmas carol contains the line ‘All is calm, all is bright’?",
     "answers": [
       "Silent Night"
     ],
@@ -11012,7 +11008,7 @@
     "category": "Advent & Christmas",
     "difficulty": "easy",
     "type": "standard",
-    "question": "Which carol asks what child is sleeping on Mary's lap?",
+    "question": "Which Christmas carol contains the line ‘Whom angels greet with anthems sweet’?",
     "answers": [
       "What Child Is This"
     ],
@@ -11040,7 +11036,7 @@
     "category": "Advent & Christmas",
     "difficulty": "easy",
     "type": "standard",
-    "question": "Which carol begins Joy to the world?",
+    "question": "Which Christmas carol contains the line ‘Let earth receive her King’?",
     "answers": [
       "Joy to the World"
     ],
@@ -11124,7 +11120,7 @@
     "category": "Advent & Christmas",
     "difficulty": "easy",
     "type": "standard",
-    "question": "Which carol begins Hark! the herald angels sing?",
+    "question": "Which Christmas carol contains the line ‘Peace on earth and mercy mild’?",
     "answers": [
       "Hark the Herald Angels Sing"
     ],
@@ -11152,12 +11148,15 @@
     "category": "Advent & Christmas",
     "difficulty": "easy",
     "type": "standard",
-    "question": "What is the name of the angelic greeting prayer beginning Hail Mary?",
+    "question": "Which two biblical figures speak the greetings that form the opening part of the Hail Mary?",
     "answers": [
-      "Hail Mary"
+      "Gabriel and Elizabeth",
+      "Elizabeth and Gabriel",
+      "Angel Gabriel and Elizabeth",
+      "Elizabeth and Angel Gabriel"
     ],
-    "source": "Luke 1:28,42; Catholic tradition",
-    "fact": "Its first part draws on two greetings in Luke.",
+    "source": "Luke 1:28, 42",
+    "fact": "Gabriel greets Mary at the Annunciation, and Elizabeth blesses her at the Visitation.",
     "points": 1,
     "verification": "reference_pending"
   },
@@ -11460,7 +11459,7 @@
     "category": "Advent & Christmas",
     "difficulty": "medium",
     "type": "standard",
-    "question": "Which carol was originally a poem by Christina Rossetti about a bleak winter?",
+    "question": "Which Christmas carol by Christina Rossetti describes snow falling on snow?",
     "answers": [
       "In the Bleak Midwinter"
     ],
@@ -11838,7 +11837,7 @@
     "category": "Advent & Christmas",
     "difficulty": "hard",
     "type": "standard",
-    "question": "What is the name of the traditional Christmas proclamation announcing Christ's birth in the chronology of salvation history?",
+    "question": "What is the traditional proclamation of Christ's birth, which places the Nativity within the chronology of world history, commonly called?",
     "answers": [
       "Christmas Proclamation"
     ],
@@ -13081,12 +13080,12 @@
     "category": "Medieval Saints",
     "difficulty": "hard",
     "type": "standard",
-    "question": "Which saint's preserved body is venerated at the Church of Saint Zita in Lucca?",
+    "question": "Which patron saint of domestic servants has a preserved body venerated in the Basilica of San Frediano in Lucca?",
     "answers": [
       "Zita"
     ],
     "source": "Basilica of San Frediano, Lucca",
-    "fact": "Zita was a domestic servant and is associated with household workers.",
+    "fact": "Her preserved body is venerated in the Basilica of San Frediano in Lucca.",
     "points": 1,
     "verification": "reference_pending"
   },
