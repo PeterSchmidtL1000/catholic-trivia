@@ -526,5 +526,885 @@
       "Bethlehem"
     ],
     "fact": "It stands over the traditional birthplace of Jesus."
+  },
+  {
+    "category": "Gospels",
+    "difficulty": "easy",
+    "title": "The Annunciation (Fra Angelico)",
+    "question": "Which event is depicted?",
+    "answers": [
+      "Annunciation"
+    ],
+    "fact": "The pictured subject is associated with Annunciation.",
+    "id": "ct-1149"
+  },
+  {
+    "category": "Gospels",
+    "difficulty": "easy",
+    "title": "The Baptism of Christ (Verrocchio and Leonardo)",
+    "question": "Which event is depicted?",
+    "answers": [
+      "Baptism of Jesus"
+    ],
+    "fact": "The pictured subject is associated with Baptism of Jesus.",
+    "id": "ct-1150"
+  },
+  {
+    "category": "Gospels",
+    "difficulty": "medium",
+    "title": "The Wedding at Cana",
+    "question": "Which miracle is depicted?",
+    "answers": [
+      "Turning water into wine"
+    ],
+    "fact": "The pictured subject is associated with Turning water into wine.",
+    "id": "ct-1151"
+  },
+  {
+    "category": "Gospels",
+    "difficulty": "medium",
+    "title": "The Raising of Lazarus (Caravaggio)",
+    "question": "Which man is being raised from the dead?",
+    "answers": [
+      "Lazarus"
+    ],
+    "fact": "The pictured subject is associated with Lazarus.",
+    "id": "ct-1152"
+  },
+  {
+    "category": "Gospels",
+    "difficulty": "hard",
+    "title": "The Supper at Emmaus (Caravaggio, London)",
+    "question": "Which village is associated with this encounter?",
+    "answers": [
+      "Emmaus"
+    ],
+    "fact": "The pictured subject is associated with Emmaus.",
+    "id": "ct-1153"
+  },
+  {
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "title": "David (Michelangelo)",
+    "question": "Which biblical figure is represented?",
+    "answers": [
+      "David"
+    ],
+    "fact": "The pictured subject is associated with David.",
+    "id": "ct-1154"
+  },
+  {
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "title": "Moses (Michelangelo)",
+    "question": "Which biblical leader is represented?",
+    "answers": [
+      "Moses"
+    ],
+    "fact": "The pictured subject is associated with Moses.",
+    "id": "ct-1155"
+  },
+  {
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "title": "The Creation of Adam",
+    "question": "Which biblical figure is receiving life?",
+    "answers": [
+      "Adam"
+    ],
+    "fact": "The pictured subject is associated with Adam.",
+    "id": "ct-1156"
+  },
+  {
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "title": "Jacob Wrestling with the Angel (Delacroix)",
+    "question": "Which patriarch is depicted wrestling?",
+    "answers": [
+      "Jacob"
+    ],
+    "fact": "The pictured subject is associated with Jacob.",
+    "id": "ct-1157"
+  },
+  {
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "title": "The Judgment of Solomon (Poussin)",
+    "question": "Which king is depicted judging a dispute?",
+    "answers": [
+      "Solomon"
+    ],
+    "fact": "The pictured subject is associated with Solomon.",
+    "id": "ct-1158"
+  },
+  {
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "title": "Basilica of San Lorenzo fuori le Mura",
+    "question": "Which Roman martyr is buried in this basilica?",
+    "answers": [
+      "Lawrence"
+    ],
+    "fact": "The pictured subject is associated with Lawrence.",
+    "id": "ct-1159"
+  },
+  {
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "title": "Basilica of Saint Clement",
+    "question": "Which early pope is this Roman basilica named after?",
+    "answers": [
+      "Clement I"
+    ],
+    "fact": "The pictured subject is associated with Clement I.",
+    "id": "ct-1160"
+  },
+  {
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "title": "Basilica of Sant'Ambrogio",
+    "question": "In which Italian city is this basilica?",
+    "answers": [
+      "Milan"
+    ],
+    "fact": "The pictured subject is associated with Milan.",
+    "id": "ct-1161"
+  },
+  {
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "title": "Catacombs of Saint Callixtus",
+    "question": "In which city are these ancient burial chambers?",
+    "answers": [
+      "Rome"
+    ],
+    "fact": "The pictured subject is associated with Rome.",
+    "id": "ct-1162"
+  },
+  {
+    "category": "Ancient Saints",
+    "difficulty": "hard",
+    "title": "Saint Catherine's Monastery",
+    "question": "At the foot of which mountain is this monastery traditionally located?",
+    "answers": [
+      "Mount Sinai"
+    ],
+    "fact": "The pictured subject is associated with Mount Sinai.",
+    "id": "ct-1163"
+  },
+  {
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "title": "Basilica of Lisieux",
+    "question": "Which Carmelite saint is honoured by this basilica?",
+    "answers": [
+      "Thérèse of Lisieux"
+    ],
+    "fact": "The pictured subject is associated with Thérèse of Lisieux.",
+    "id": "ct-1164"
+  },
+  {
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "title": "Mother House of the Missionaries of Charity",
+    "question": "In which Indian city is this religious house?",
+    "answers": [
+      "Kolkata"
+    ],
+    "fact": "The pictured subject is associated with Kolkata.",
+    "id": "ct-1165"
+  },
+  {
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "title": "Basilica of Bom Jesus",
+    "question": "Which missionary saint's remains are housed here?",
+    "answers": [
+      "Francis Xavier"
+    ],
+    "fact": "The pictured subject is associated with Francis Xavier.",
+    "id": "ct-1166"
+  },
+  {
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "title": "Sanctuary of Divine Mercy (Kraków)",
+    "question": "Which saint is particularly associated with this sanctuary?",
+    "answers": [
+      "Faustina Kowalska"
+    ],
+    "fact": "The pictured subject is associated with Faustina Kowalska.",
+    "id": "ct-1167"
+  },
+  {
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "title": "Valdocco",
+    "question": "Which saint founded his oratory in this Turin neighbourhood?",
+    "answers": [
+      "John Bosco"
+    ],
+    "fact": "The pictured subject is associated with John Bosco.",
+    "id": "ct-1168"
+  },
+  {
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "title": "Saint Peter's Square",
+    "question": "What is the name of this Vatican square?",
+    "answers": [
+      "Saint Peter's Square"
+    ],
+    "fact": "The pictured subject is associated with Saint Peter's Square.",
+    "id": "ct-1169"
+  },
+  {
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "title": "Sistine Chapel",
+    "question": "Where do cardinals gather to elect a pope?",
+    "answers": [
+      "Sistine Chapel"
+    ],
+    "fact": "The pictured subject is associated with Sistine Chapel.",
+    "id": "ct-1170"
+  },
+  {
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "title": "Lateran Palace",
+    "question": "Which Roman palace is pictured?",
+    "answers": [
+      "Lateran Palace"
+    ],
+    "fact": "The pictured subject is associated with Lateran Palace.",
+    "id": "ct-1171"
+  },
+  {
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "title": "Papal ferula",
+    "question": "What is the name of this papal pastoral staff?",
+    "answers": [
+      "Ferula"
+    ],
+    "fact": "The pictured subject is associated with Ferula.",
+    "id": "ct-1172"
+  },
+  {
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "title": "Fisherman's Ring",
+    "question": "What is the traditional name of this papal ring?",
+    "answers": [
+      "Fisherman's Ring"
+    ],
+    "fact": "The pictured subject is associated with Fisherman's Ring.",
+    "id": "ct-1173"
+  },
+  {
+    "category": "Catechism",
+    "difficulty": "easy",
+    "title": "Anchor (symbol)",
+    "question": "Which theological virtue is traditionally represented by this symbol?",
+    "answers": [
+      "Hope"
+    ],
+    "fact": "The pictured subject is associated with Hope.",
+    "id": "ct-1174"
+  },
+  {
+    "category": "Catechism",
+    "difficulty": "easy",
+    "title": "Sacred Heart",
+    "question": "Which devotion is represented by this heart surrounded by thorns?",
+    "answers": [
+      "Sacred Heart of Jesus"
+    ],
+    "fact": "The pictured subject is associated with Sacred Heart of Jesus.",
+    "id": "ct-1175"
+  },
+  {
+    "category": "Catechism",
+    "difficulty": "medium",
+    "title": "Lamb of God",
+    "question": "Which title of Christ is represented by this lamb?",
+    "answers": [
+      "Lamb of God"
+    ],
+    "fact": "The pictured subject is associated with Lamb of God.",
+    "id": "ct-1176"
+  },
+  {
+    "category": "Catechism",
+    "difficulty": "medium",
+    "title": "Trinity (Andrei Rublev)",
+    "question": "Which Christian mystery does this icon represent?",
+    "answers": [
+      "Trinity"
+    ],
+    "fact": "The pictured subject is associated with Trinity.",
+    "id": "ct-1177"
+  },
+  {
+    "category": "Catechism",
+    "difficulty": "hard",
+    "title": "Pelican in her piety",
+    "question": "Which sacrament is traditionally symbolised by a pelican feeding its young with its blood?",
+    "answers": [
+      "Eucharist"
+    ],
+    "fact": "The pictured subject is associated with Eucharist.",
+    "id": "ct-1178"
+  },
+  {
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "title": "Our Lady of Lourdes",
+    "question": "Which Marian apparition is represented?",
+    "answers": [
+      "Our Lady of Lourdes"
+    ],
+    "fact": "The pictured subject is associated with Our Lady of Lourdes.",
+    "id": "ct-1179"
+  },
+  {
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "title": "Our Lady of Knock",
+    "question": "Which Irish apparition is represented?",
+    "answers": [
+      "Our Lady of Knock"
+    ],
+    "fact": "The pictured subject is associated with Our Lady of Knock.",
+    "id": "ct-1180"
+  },
+  {
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "title": "Our Lady of Mount Carmel",
+    "question": "Which Marian title is represented?",
+    "answers": [
+      "Our Lady of Mount Carmel"
+    ],
+    "fact": "The pictured subject is associated with Our Lady of Mount Carmel.",
+    "id": "ct-1181"
+  },
+  {
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "title": "Our Lady of Perpetual Help",
+    "question": "Which Marian icon is pictured?",
+    "answers": [
+      "Our Lady of Perpetual Help"
+    ],
+    "fact": "The pictured subject is associated with Our Lady of Perpetual Help.",
+    "id": "ct-1182"
+  },
+  {
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "title": "Our Lady of Czestochowa",
+    "question": "Which Polish Marian icon is pictured?",
+    "answers": [
+      "Our Lady of Czestochowa"
+    ],
+    "fact": "The pictured subject is associated with Our Lady of Czestochowa.",
+    "id": "ct-1183"
+  },
+  {
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "title": "Saint Paul in Prison (Rembrandt)",
+    "question": "Which apostle is depicted in prison?",
+    "answers": [
+      "Paul"
+    ],
+    "fact": "The pictured subject is associated with Paul.",
+    "id": "ct-1184"
+  },
+  {
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "title": "Saint Peter Healing the Sick with His Shadow",
+    "question": "Which apostle is depicted healing with his shadow?",
+    "answers": [
+      "Peter"
+    ],
+    "fact": "The pictured subject is associated with Peter.",
+    "id": "ct-1185"
+  },
+  {
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "title": "The Liberation of Saint Peter",
+    "question": "Which apostle is depicted being freed from prison?",
+    "answers": [
+      "Peter"
+    ],
+    "fact": "The pictured subject is associated with Peter.",
+    "id": "ct-1186"
+  },
+  {
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "title": "Ananias and Sapphira (painting)",
+    "question": "Which married couple is associated with this scene from Acts?",
+    "answers": [
+      "Ananias and Sapphira"
+    ],
+    "fact": "The pictured subject is associated with Ananias and Sapphira.",
+    "id": "ct-1187"
+  },
+  {
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "title": "Saint Paul Preaching at Athens (Raphael)",
+    "question": "In which city is this sermon set?",
+    "answers": [
+      "Athens"
+    ],
+    "fact": "The pictured subject is associated with Athens.",
+    "id": "ct-1188"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "title": "Chalice",
+    "question": "What liturgical vessel is pictured?",
+    "answers": [
+      "Chalice"
+    ],
+    "fact": "The pictured subject is associated with Chalice.",
+    "id": "ct-1189"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "title": "Ciborium",
+    "question": "What vessel is traditionally used to hold consecrated hosts?",
+    "answers": [
+      "Ciborium"
+    ],
+    "fact": "The pictured subject is associated with Ciborium.",
+    "id": "ct-1190"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "title": "Paten",
+    "question": "What is this small liturgical plate called?",
+    "answers": [
+      "Paten"
+    ],
+    "fact": "The pictured subject is associated with Paten.",
+    "id": "ct-1191"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "title": "Amice",
+    "question": "What is this traditional linen vestment called?",
+    "answers": [
+      "Amice"
+    ],
+    "fact": "The pictured subject is associated with Amice.",
+    "id": "ct-1192"
+  },
+  {
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "title": "Humeral veil",
+    "question": "What is this vestment used during Benediction called?",
+    "answers": [
+      "Humeral veil"
+    ],
+    "fact": "The pictured subject is associated with Humeral veil.",
+    "id": "ct-1193"
+  },
+  {
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "title": "Canterbury Cathedral",
+    "question": "Which archbishop was murdered in this cathedral in 1170?",
+    "answers": [
+      "Thomas Becket"
+    ],
+    "fact": "The pictured subject is associated with Thomas Becket.",
+    "id": "ct-1194"
+  },
+  {
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "title": "Durham Cathedral",
+    "question": "Which Northumbrian saint's shrine is housed here?",
+    "answers": [
+      "Cuthbert"
+    ],
+    "fact": "The pictured subject is associated with Cuthbert.",
+    "id": "ct-1195"
+  },
+  {
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "title": "Basilica of Saint Clare",
+    "question": "Which founder of the Poor Clares is buried here?",
+    "answers": [
+      "Clare of Assisi"
+    ],
+    "fact": "The pictured subject is associated with Clare of Assisi.",
+    "id": "ct-1196"
+  },
+  {
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "title": "Abbey of Cluny",
+    "question": "What is the name of this historic Burgundian abbey?",
+    "answers": [
+      "Cluny"
+    ],
+    "fact": "The pictured subject is associated with Cluny.",
+    "id": "ct-1197"
+  },
+  {
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "title": "Abbey of Monte Cassino",
+    "question": "Which monastery founded by Benedict is pictured?",
+    "answers": [
+      "Monte Cassino"
+    ],
+    "fact": "The pictured subject is associated with Monte Cassino.",
+    "id": "ct-1198"
+  },
+  {
+    "category": "Church History",
+    "difficulty": "easy",
+    "title": "Notre-Dame de Paris",
+    "question": "In which city is this cathedral?",
+    "answers": [
+      "Paris"
+    ],
+    "fact": "The pictured subject is associated with Paris.",
+    "id": "ct-1199"
+  },
+  {
+    "category": "Church History",
+    "difficulty": "easy",
+    "title": "Cologne Cathedral",
+    "question": "In which German city is this cathedral?",
+    "answers": [
+      "Cologne"
+    ],
+    "fact": "The pictured subject is associated with Cologne.",
+    "id": "ct-1200"
+  },
+  {
+    "category": "Church History",
+    "difficulty": "medium",
+    "title": "Hagia Sophia",
+    "question": "In which modern city is this former Byzantine cathedral?",
+    "answers": [
+      "Istanbul"
+    ],
+    "fact": "The pictured subject is associated with Istanbul.",
+    "id": "ct-1201"
+  },
+  {
+    "category": "Church History",
+    "difficulty": "medium",
+    "title": "Chartres Cathedral",
+    "question": "Which French cathedral is pictured?",
+    "answers": [
+      "Chartres Cathedral"
+    ],
+    "fact": "The pictured subject is associated with Chartres Cathedral.",
+    "id": "ct-1202"
+  },
+  {
+    "category": "Church History",
+    "difficulty": "hard",
+    "title": "Sedlec Ossuary",
+    "question": "In which Czech town is this ossuary?",
+    "answers": [
+      "Kutná Hora"
+    ],
+    "fact": "The pictured subject is associated with Kutná Hora.",
+    "id": "ct-1203"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "title": "Crucifix",
+    "question": "What is this devotional object called?",
+    "answers": [
+      "Crucifix"
+    ],
+    "fact": "The pictured subject is associated with Crucifix.",
+    "id": "ct-1204"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "title": "Stations of the Cross",
+    "question": "Which devotion is represented by these scenes?",
+    "answers": [
+      "Stations of the Cross"
+    ],
+    "fact": "The pictured subject is associated with Stations of the Cross.",
+    "id": "ct-1205"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "title": "Miraculous Medal",
+    "question": "What is the traditional name of this Marian medal?",
+    "answers": [
+      "Miraculous Medal"
+    ],
+    "fact": "The pictured subject is associated with Miraculous Medal.",
+    "id": "ct-1206"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "title": "Holy water font",
+    "question": "What is this vessel near a church entrance called?",
+    "answers": [
+      "Holy water font"
+    ],
+    "fact": "The pictured subject is associated with Holy water font.",
+    "id": "ct-1207"
+  },
+  {
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "title": "Ex-voto",
+    "question": "What is the term for an offering made in thanksgiving for a favour received?",
+    "answers": [
+      "Ex-voto"
+    ],
+    "fact": "The pictured subject is associated with Ex-voto.",
+    "id": "ct-1208"
+  },
+  {
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "title": "Saint Jerome in His Study (Dürer)",
+    "question": "Which Doctor of the Church is depicted?",
+    "answers": [
+      "Jerome"
+    ],
+    "fact": "The pictured subject is associated with Jerome.",
+    "id": "ct-1209"
+  },
+  {
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "title": "Saint Gregory the Great",
+    "question": "Which pope and Doctor is pictured?",
+    "answers": [
+      "Gregory the Great"
+    ],
+    "fact": "The pictured subject is associated with Gregory the Great.",
+    "id": "ct-1210"
+  },
+  {
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "title": "Saint Ambrose",
+    "question": "Which bishop of Milan and Doctor is pictured?",
+    "answers": [
+      "Ambrose"
+    ],
+    "fact": "The pictured subject is associated with Ambrose.",
+    "id": "ct-1211"
+  },
+  {
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "title": "Saint Bonaventure",
+    "question": "Which Franciscan Doctor is pictured?",
+    "answers": [
+      "Bonaventure"
+    ],
+    "fact": "The pictured subject is associated with Bonaventure.",
+    "id": "ct-1212"
+  },
+  {
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "title": "Saint Ephrem the Syrian",
+    "question": "Which Syriac Doctor is pictured?",
+    "answers": [
+      "Ephrem the Syrian"
+    ],
+    "fact": "The pictured subject is associated with Ephrem the Syrian.",
+    "id": "ct-1213"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "title": "Palm Sunday",
+    "question": "Which observance is pictured?",
+    "answers": [
+      "Palm Sunday"
+    ],
+    "fact": "The pictured subject is associated with Palm Sunday.",
+    "id": "ct-1214"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "title": "Corpus Christi procession",
+    "question": "Which Eucharistic solemnity is associated with this procession?",
+    "answers": [
+      "Corpus Christi"
+    ],
+    "fact": "The pictured subject is associated with Corpus Christi.",
+    "id": "ct-1215"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "title": "Candlemas",
+    "question": "Which feast is associated with this blessing of candles?",
+    "answers": [
+      "Candlemas"
+    ],
+    "fact": "The pictured subject is associated with Candlemas.",
+    "id": "ct-1216"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "title": "Tenebrae",
+    "question": "What is the name of this traditional Holy Week service?",
+    "answers": [
+      "Tenebrae"
+    ],
+    "fact": "The pictured subject is associated with Tenebrae.",
+    "id": "ct-1217"
+  },
+  {
+    "category": "Liturgical Calendar",
+    "difficulty": "hard",
+    "title": "Rorate Mass",
+    "question": "What is the name of this traditional candlelit Advent Mass?",
+    "answers": [
+      "Rorate Mass"
+    ],
+    "fact": "The pictured subject is associated with Rorate Mass.",
+    "id": "ct-1218"
+  },
+  {
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "title": "Francis of Assisi",
+    "question": "Which saint pictured composed the Canticle of the Creatures?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "fact": "The pictured subject is associated with Francis of Assisi.",
+    "id": "ct-1219"
+  },
+  {
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "title": "Thomas More",
+    "question": "Which saint pictured is associated with the declaration that he was the king's good servant but God's first?",
+    "answers": [
+      "Thomas More"
+    ],
+    "fact": "The pictured subject is associated with Thomas More.",
+    "id": "ct-1220"
+  },
+  {
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "title": "John of the Cross",
+    "question": "Which saint pictured wrote the Dark Night of the Soul?",
+    "answers": [
+      "John of the Cross"
+    ],
+    "fact": "The pictured subject is associated with John of the Cross.",
+    "id": "ct-1221"
+  },
+  {
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "title": "Francis de Sales",
+    "question": "Which saint pictured wrote Introduction to the Devout Life?",
+    "answers": [
+      "Francis de Sales"
+    ],
+    "fact": "The pictured subject is associated with Francis de Sales.",
+    "id": "ct-1222"
+  },
+  {
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "title": "Benedict of Nursia",
+    "question": "Which saint pictured wrote a monastic rule beginning with an invitation to listen?",
+    "answers": [
+      "Benedict of Nursia"
+    ],
+    "fact": "The pictured subject is associated with Benedict of Nursia.",
+    "id": "ct-1223"
+  },
+  {
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "title": "The Adoration of the Shepherds (El Greco)",
+    "question": "Which visitors to the infant Jesus are depicted?",
+    "answers": [
+      "Shepherds"
+    ],
+    "fact": "The pictured subject is associated with Shepherds.",
+    "id": "ct-1224"
+  },
+  {
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "title": "The Flight into Egypt (Giotto)",
+    "question": "To which country is the Holy Family travelling?",
+    "answers": [
+      "Egypt"
+    ],
+    "fact": "The pictured subject is associated with Egypt.",
+    "id": "ct-1225"
+  },
+  {
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "title": "The Visitation (Pontormo)",
+    "question": "Which relative is Mary visiting?",
+    "answers": [
+      "Elizabeth"
+    ],
+    "fact": "The pictured subject is associated with Elizabeth.",
+    "id": "ct-1226"
+  },
+  {
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "title": "Presentation of Jesus in the Temple",
+    "question": "Which event in Jesus' infancy is depicted?",
+    "answers": [
+      "Presentation in the Temple"
+    ],
+    "fact": "The pictured subject is associated with Presentation in the Temple.",
+    "id": "ct-1227"
+  },
+  {
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "title": "Shrine of the Three Kings",
+    "question": "In which cathedral is this reliquary housed?",
+    "answers": [
+      "Cologne Cathedral"
+    ],
+    "fact": "The pictured subject is associated with Cologne Cathedral.",
+    "id": "ct-1228"
   }
 ]
