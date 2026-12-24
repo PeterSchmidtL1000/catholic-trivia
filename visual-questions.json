@@ -1,0 +1,530 @@
+[
+  {
+    "id": "ct-1101",
+    "category": "Gospels",
+    "difficulty": "easy",
+    "title": "The Last Supper",
+    "question": "Which event in Jesus' life is depicted?",
+    "answers": [
+      "Last Supper"
+    ],
+    "fact": "Jesus shared a final meal with his disciples."
+  },
+  {
+    "id": "ct-1102",
+    "category": "Gospels",
+    "difficulty": "medium",
+    "title": "The Transfiguration (Raphael)",
+    "question": "Which event in the Gospels is depicted in the upper portion of this painting?",
+    "answers": [
+      "Transfiguration"
+    ],
+    "fact": "Jesus appeared in glory with Moses and Elijah."
+  },
+  {
+    "id": "ct-1103",
+    "category": "Gospels",
+    "difficulty": "hard",
+    "title": "The Calling of Saint Matthew (Caravaggio)",
+    "question": "Which apostle's calling is depicted?",
+    "answers": [
+      "Matthew"
+    ],
+    "fact": "Caravaggio painted this scene for San Luigi dei Francesi."
+  },
+  {
+    "id": "ct-1104",
+    "category": "Old Testament",
+    "difficulty": "easy",
+    "title": "Noah's Ark",
+    "question": "Which biblical vessel is depicted?",
+    "answers": [
+      "Noah's Ark"
+    ],
+    "fact": "Genesis recounts the flood."
+  },
+  {
+    "id": "ct-1105",
+    "category": "Old Testament",
+    "difficulty": "medium",
+    "title": "The Sacrifice of Isaac (Caravaggio)",
+    "question": "Which son of Abraham is depicted on the altar?",
+    "answers": [
+      "Isaac"
+    ],
+    "fact": "Genesis 22 recounts the binding of Isaac."
+  },
+  {
+    "id": "ct-1106",
+    "category": "Old Testament",
+    "difficulty": "hard",
+    "title": "Belshazzar's Feast (Rembrandt)",
+    "question": "Which king is depicted at this banquet?",
+    "answers": [
+      "Belshazzar"
+    ],
+    "fact": "Daniel interprets the writing on the wall."
+  },
+  {
+    "id": "ct-1107",
+    "category": "Ancient Saints",
+    "difficulty": "easy",
+    "title": "Saint Peter's Basilica",
+    "question": "Which apostle is traditionally buried beneath this basilica?",
+    "answers": [
+      "Peter"
+    ],
+    "fact": "The basilica stands over the traditional tomb of Peter."
+  },
+  {
+    "id": "ct-1108",
+    "category": "Ancient Saints",
+    "difficulty": "medium",
+    "title": "Basilica of Saint Paul Outside the Walls",
+    "question": "Which apostle's tomb is housed in this basilica?",
+    "answers": [
+      "Paul"
+    ],
+    "fact": "The basilica is one of Rome's four major papal basilicas."
+  },
+  {
+    "id": "ct-1109",
+    "category": "Ancient Saints",
+    "difficulty": "hard",
+    "title": "Basilica of San Vitale",
+    "question": "In which Italian city is this early Christian basilica?",
+    "answers": [
+      "Ravenna"
+    ],
+    "fact": "Its mosaics date to the sixth century."
+  },
+  {
+    "id": "ct-1110",
+    "category": "Modern Saints",
+    "difficulty": "easy",
+    "title": "Sanctuary of Our Lady of Lourdes",
+    "question": "Which saint reported apparitions at this sanctuary?",
+    "answers": [
+      "Bernadette Soubirous"
+    ],
+    "fact": "The apparitions were reported in 1858."
+  },
+  {
+    "id": "ct-1111",
+    "category": "Modern Saints",
+    "difficulty": "medium",
+    "title": "San Giovanni Rotondo",
+    "question": "Which Italian town is associated with Padre Pio's ministry and pictured here?",
+    "answers": [
+      "San Giovanni Rotondo"
+    ],
+    "fact": "Padre Pio spent much of his religious life there."
+  },
+  {
+    "id": "ct-1112",
+    "category": "Modern Saints",
+    "difficulty": "hard",
+    "title": "Basilica of the Sacred Heart of Jesus (Paray-le-Monial)",
+    "question": "Which French town is associated with the visions of Margaret Mary Alacoque and this basilica?",
+    "answers": [
+      "Paray-le-Monial"
+    ],
+    "fact": "The town is a centre of Sacred Heart devotion."
+  },
+  {
+    "id": "ct-1113",
+    "category": "Popes & Papacy",
+    "difficulty": "easy",
+    "title": "Papal tiara",
+    "question": "What is this traditional papal headpiece called?",
+    "answers": [
+      "Papal tiara"
+    ],
+    "fact": "The tiara traditionally has three crowns."
+  },
+  {
+    "id": "ct-1114",
+    "category": "Popes & Papacy",
+    "difficulty": "medium",
+    "title": "Castel Gandolfo",
+    "question": "Which town is associated with this traditional papal summer residence?",
+    "answers": [
+      "Castel Gandolfo"
+    ],
+    "fact": "It overlooks Lake Albano."
+  },
+  {
+    "id": "ct-1115",
+    "category": "Popes & Papacy",
+    "difficulty": "hard",
+    "title": "Palace of the Popes",
+    "question": "In which French city is this former papal palace?",
+    "answers": [
+      "Avignon"
+    ],
+    "fact": "Several fourteenth-century popes resided there."
+  },
+  {
+    "id": "ct-1116",
+    "category": "Catechism",
+    "difficulty": "easy",
+    "title": "Christian cross",
+    "question": "What Christian symbol is pictured?",
+    "answers": [
+      "Cross"
+    ],
+    "fact": "The cross recalls Christ's death and resurrection."
+  },
+  {
+    "id": "ct-1117",
+    "category": "Catechism",
+    "difficulty": "medium",
+    "title": "Ichthys",
+    "question": "What Greek name is given to this early Christian fish symbol?",
+    "answers": [
+      "Ichthys"
+    ],
+    "fact": "Its Greek letters form an acrostic referring to Jesus Christ."
+  },
+  {
+    "id": "ct-1118",
+    "category": "Catechism",
+    "difficulty": "hard",
+    "title": "Chi Rho",
+    "question": "What is this monogram formed from two Greek letters called?",
+    "answers": [
+      "Chi Rho"
+    ],
+    "fact": "Chi and rho are the first letters of Christos."
+  },
+  {
+    "id": "ct-1119",
+    "category": "Marian Devotion",
+    "difficulty": "easy",
+    "title": "Our Lady of Guadalupe",
+    "question": "Which Marian title is represented by this image?",
+    "answers": [
+      "Our Lady of Guadalupe"
+    ],
+    "fact": "The image is associated with Juan Diego."
+  },
+  {
+    "id": "ct-1120",
+    "category": "Marian Devotion",
+    "difficulty": "medium",
+    "title": "Our Lady of Fátima",
+    "question": "Which Marian apparition is represented by this image?",
+    "answers": [
+      "Our Lady of Fatima"
+    ],
+    "fact": "The apparitions were reported in Portugal in 1917."
+  },
+  {
+    "id": "ct-1121",
+    "category": "Marian Devotion",
+    "difficulty": "hard",
+    "title": "Our Lady of La Salette",
+    "question": "Which Marian apparition is represented by this image?",
+    "answers": [
+      "Our Lady of La Salette"
+    ],
+    "fact": "The apparition was reported in France in 1846."
+  },
+  {
+    "id": "ct-1122",
+    "category": "Acts & Epistles",
+    "difficulty": "easy",
+    "title": "Pentecost",
+    "question": "Which event in Acts is depicted?",
+    "answers": [
+      "Pentecost"
+    ],
+    "fact": "Acts 2 recounts the coming of the Holy Spirit."
+  },
+  {
+    "id": "ct-1123",
+    "category": "Acts & Epistles",
+    "difficulty": "medium",
+    "title": "Conversion on the Way to Damascus",
+    "question": "Which apostle's conversion is depicted?",
+    "answers": [
+      "Paul"
+    ],
+    "fact": "Acts recounts Saul's encounter with Christ."
+  },
+  {
+    "id": "ct-1124",
+    "category": "Acts & Epistles",
+    "difficulty": "hard",
+    "title": "The Stoning of Saint Stephen (Rembrandt)",
+    "question": "Which early Christian martyr is depicted?",
+    "answers": [
+      "Stephen"
+    ],
+    "fact": "Acts 7 recounts his death."
+  },
+  {
+    "id": "ct-1125",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "easy",
+    "title": "Monstrance",
+    "question": "What is this liturgical vessel called?",
+    "answers": [
+      "Monstrance"
+    ],
+    "fact": "It displays the consecrated host for adoration."
+  },
+  {
+    "id": "ct-1126",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "medium",
+    "title": "Thurible",
+    "question": "What is this vessel used for burning incense called?",
+    "answers": [
+      "Thurible"
+    ],
+    "fact": "It is also called a censer."
+  },
+  {
+    "id": "ct-1127",
+    "category": "Sacraments & Liturgy",
+    "difficulty": "hard",
+    "title": "Maniple (vestment)",
+    "question": "What is this traditional liturgical vestment called?",
+    "answers": [
+      "Maniple"
+    ],
+    "fact": "It was traditionally worn on the left forearm."
+  },
+  {
+    "id": "ct-1128",
+    "category": "Medieval Saints",
+    "difficulty": "easy",
+    "title": "Basilica of Saint Francis of Assisi",
+    "question": "Which saint is buried in this basilica?",
+    "answers": [
+      "Francis of Assisi"
+    ],
+    "fact": "The basilica contains his tomb."
+  },
+  {
+    "id": "ct-1129",
+    "category": "Medieval Saints",
+    "difficulty": "medium",
+    "title": "Santiago de Compostela Cathedral",
+    "question": "Which apostle is traditionally buried in this cathedral?",
+    "answers": [
+      "James the Greater"
+    ],
+    "fact": "The cathedral is a destination of the Camino."
+  },
+  {
+    "id": "ct-1130",
+    "category": "Medieval Saints",
+    "difficulty": "hard",
+    "title": "Basilica of Saint Anthony of Padua",
+    "question": "In which Italian city is this saint's basilica?",
+    "answers": [
+      "Padua"
+    ],
+    "fact": "Anthony's tomb is housed there."
+  },
+  {
+    "id": "ct-1131",
+    "category": "Church History",
+    "difficulty": "easy",
+    "title": "Sagrada Família",
+    "question": "In which city is this basilica?",
+    "answers": [
+      "Barcelona"
+    ],
+    "fact": "Antoni Gaudí designed much of the basilica."
+  },
+  {
+    "id": "ct-1132",
+    "category": "Church History",
+    "difficulty": "medium",
+    "title": "Mont-Saint-Michel",
+    "question": "What is the name of this French island abbey?",
+    "answers": [
+      "Mont Saint Michel"
+    ],
+    "fact": "The abbey is dedicated to Saint Michael."
+  },
+  {
+    "id": "ct-1133",
+    "category": "Church History",
+    "difficulty": "hard",
+    "title": "Wieliczka Salt Mine",
+    "question": "What is the name of this Polish salt mine containing underground chapels?",
+    "answers": [
+      "Wieliczka"
+    ],
+    "fact": "Its chapel of Saint Kinga is carved in salt."
+  },
+  {
+    "id": "ct-1134",
+    "category": "Prayers & Traditions",
+    "difficulty": "easy",
+    "title": "Rosary",
+    "question": "What devotional object is pictured?",
+    "answers": [
+      "Rosary"
+    ],
+    "fact": "Its beads help count prayers."
+  },
+  {
+    "id": "ct-1135",
+    "category": "Prayers & Traditions",
+    "difficulty": "medium",
+    "title": "Scapular",
+    "question": "What is this devotional garment called?",
+    "answers": [
+      "Scapular"
+    ],
+    "fact": "Small devotional scapulars derive from religious habits."
+  },
+  {
+    "id": "ct-1136",
+    "category": "Prayers & Traditions",
+    "difficulty": "hard",
+    "title": "Saint Benedict Medal",
+    "question": "Which saint is associated with this devotional medal?",
+    "answers": [
+      "Benedict"
+    ],
+    "fact": "Its inscriptions include prayers against evil."
+  },
+  {
+    "id": "ct-1137",
+    "category": "Doctors of the Church",
+    "difficulty": "easy",
+    "title": "Summa Theologica",
+    "question": "Which Doctor of the Church wrote the work pictured?",
+    "answers": [
+      "Thomas Aquinas"
+    ],
+    "fact": "The Summa is a major work of scholastic theology."
+  },
+  {
+    "id": "ct-1138",
+    "category": "Doctors of the Church",
+    "difficulty": "medium",
+    "title": "Confessions (Augustine)",
+    "question": "Which Doctor of the Church wrote the work pictured?",
+    "answers": [
+      "Augustine of Hippo"
+    ],
+    "fact": "The Confessions recount Augustine's conversion."
+  },
+  {
+    "id": "ct-1139",
+    "category": "Doctors of the Church",
+    "difficulty": "hard",
+    "title": "Scivias",
+    "question": "Which Doctor of the Church wrote the work pictured?",
+    "answers": [
+      "Hildegard of Bingen"
+    ],
+    "fact": "Scivias describes her visions."
+  },
+  {
+    "id": "ct-1140",
+    "category": "Liturgical Calendar",
+    "difficulty": "easy",
+    "title": "Advent wreath",
+    "question": "Which liturgical season is associated with this object?",
+    "answers": [
+      "Advent"
+    ],
+    "fact": "The candles mark the Sundays before Christmas."
+  },
+  {
+    "id": "ct-1141",
+    "category": "Liturgical Calendar",
+    "difficulty": "medium",
+    "title": "Ash Wednesday",
+    "question": "Which liturgical observance is pictured?",
+    "answers": [
+      "Ash Wednesday"
+    ],
+    "fact": "It marks the beginning of Lent in the Roman rite."
+  },
+  {
+    "id": "ct-1142",
+    "category": "Liturgical Calendar",
+    "difficulty": "hard",
+    "title": "Paschal candle",
+    "question": "What is this candle traditionally called?",
+    "answers": [
+      "Paschal candle"
+    ],
+    "fact": "It is blessed at the Easter Vigil."
+  },
+  {
+    "id": "ct-1143",
+    "category": "Catholic Quotes",
+    "difficulty": "easy",
+    "title": "Augustine of Hippo",
+    "question": "Which saint pictured wrote about the restless heart finding rest in God?",
+    "answers": [
+      "Augustine of Hippo"
+    ],
+    "fact": "The image of the restless heart opens the Confessions."
+  },
+  {
+    "id": "ct-1144",
+    "category": "Catholic Quotes",
+    "difficulty": "medium",
+    "title": "Teresa of Ávila",
+    "question": "Which saint pictured wrote the poem beginning Nada te turbe?",
+    "answers": [
+      "Teresa of Avila"
+    ],
+    "fact": "The poem expresses trust in God."
+  },
+  {
+    "id": "ct-1145",
+    "category": "Catholic Quotes",
+    "difficulty": "hard",
+    "title": "Anselm of Canterbury",
+    "question": "Which saint pictured is associated with the phrase faith seeking understanding?",
+    "answers": [
+      "Anselm of Canterbury"
+    ],
+    "fact": "The phrase is associated with the Proslogion."
+  },
+  {
+    "id": "ct-1146",
+    "category": "Advent & Christmas",
+    "difficulty": "easy",
+    "title": "Nativity scene",
+    "question": "What traditional Christmas display is pictured?",
+    "answers": [
+      "Nativity scene"
+    ],
+    "fact": "It depicts the birth of Jesus."
+  },
+  {
+    "id": "ct-1147",
+    "category": "Advent & Christmas",
+    "difficulty": "medium",
+    "title": "Adoration of the Magi (Gentile da Fabriano)",
+    "question": "Which event in the infancy narrative is depicted?",
+    "answers": [
+      "Adoration of the Magi"
+    ],
+    "fact": "Matthew recounts the visit of the Magi."
+  },
+  {
+    "id": "ct-1148",
+    "category": "Advent & Christmas",
+    "difficulty": "hard",
+    "title": "Basilica of the Nativity",
+    "question": "In which town is this ancient basilica?",
+    "answers": [
+      "Bethlehem"
+    ],
+    "fact": "It stands over the traditional birthplace of Jesus."
+  }
+]
